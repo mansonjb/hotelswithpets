@@ -3,7 +3,7 @@
   "name": "Verona",
   "country": "Italy",
   "flag": "🇮🇹",
-  "lastUpdated": "2026-04-23",
+  "lastUpdated": "2026-11-22",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Verona",
@@ -136,9 +136,132 @@
       "introDe": "Verona folgt dem italienischen Ansatz für Hunde in der Gastronomie: Die Al-fresco-Kultur ist die Norm, und die meisten Terrassenrestaurants heißen wohlerzogene Hunde ohne zu zögern willkommen. Achten Sie auf das Schild „animali ammessi\" an der Tür, oder fragen Sie einfach, das Personal ist fast immer entgegenkommend. Die Veroneser Gastroszene dreht sich um lokale Weine (Amarone, Valpolicella, Soave) und deftige Küche, und die zahlreichen Weinbars der Stadt sind besonders hundefreundlich. Von der historischen Altstadt rund um die Piazza Erbe bis zum ruhigeren Viertel Veronetta finden Sie eine Fülle hundefreundlicher Angebote.",
       "introNl": "Verona volgt de Italiaanse aanpak voor honden bij het eten: de al-frescocultuur is de norm, en de meeste terrasrestaurants heten goed opgevoede honden zonder aarzelen welkom. Let op het bordje \"animali ammessi\" bij de deur, of vraag het gewoon, het personeel is bijna altijd meegaand. De horecascene van Verona draait om lokale wijnen (Amarone, Valpolicella, Soave) en stevige keuken, en de talrijke wijnbars van de stad zijn bijzonder hondvriendelijk. Van de historische binnenstad rond de Piazza Erbe tot de rustigere wijk Veronetta vind je overal hondvriendelijk aanbod.",
       "introIt": "Verona segue l'approccio italiano ai cani a tavola: la cultura del dehors è la norma, e la maggior parte dei ristoranti con terrazza accoglie senza esitazioni i cani ben educati. Cerca il cartello \"animali ammessi\" all'ingresso, oppure chiedi semplicemente, il personale quasi sempre acconsente. La scena gastronomica veronese ruota attorno ai vini locali (Amarone, Valpolicella, Soave) e a una cucina sostanziosa, e i numerosi wine bar della città sono particolarmente accoglienti per i cani. Dal centro storico intorno a Piazza Erbe al quartiere più tranquillo di Veronetta, troverai ovunque opzioni pet-friendly.",
-      "faqsDe": [],
-      "faqsNl": [],
-      "faqsIt": []
+      "faqsDe": [
+        {
+          "q": "Sind die Restaurants von Verona hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: in Italien ist ein ruhiger angeleinter Hund im Freien weithin willkommen, vor allem rund um die Piazza delle Erbe und die Piazza Bra an der Arena. Im Innenraum seltener, aber nicht selten, bestätige es bei der Reservierung."
+        },
+        {
+          "q": "Wo isst man in Verona am besten mit Hund?",
+          "a": "Die Terrassen rund um die Piazza delle Erbe und die Piazza Bra an der Arena sind am einfachsten für einen Außentisch mit Hund, mitten in der Stadt."
+        },
+        {
+          "q": "Darf mein Hund in Verona mit ins Restaurant?",
+          "a": "Manchmal, mehr als in Spanien: manche Osterie und Trattorie lassen einen kleinen ruhigen Hund hinein, nach Ermessen des Wirts. Garantiert ist es nie, ruf vorher an, wenn du drinnen sitzen musst."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Verona?",
+          "a": "Früher ist ruhiger und kühler für die Pfoten auf dem Stein im Sommer. Ziele auf einen Außentisch an einem schattigen Platz und halte den Hund bei dir, abseits der Servicewege."
+        }
+      ],
+      "faqsNl": [
+        {
+          "q": "Zijn de restaurants van Verona hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: in Italië is een rustige aangelijnde hond buiten ruim welkom, vooral rond de Piazza delle Erbe en de Piazza Bra bij de Arena. Binnen minder gebruikelijk maar niet zeldzaam, bevestig het bij het reserveren."
+        },
+        {
+          "q": "Waar kun je het best met een hond eten in Verona?",
+          "a": "De terrassen rond de Piazza delle Erbe en de Piazza Bra bij de Arena zijn het makkelijkst voor een buitentafel met hond, in het hart van de stad."
+        },
+        {
+          "q": "Mag mijn hond binnen in een restaurant in Verona?",
+          "a": "Soms, meer dan in Spanje: sommige osterie en trattorie laten een kleine, rustige hond binnen toe, naar keuze van de uitbater. Gegarandeerd is het nooit, bel vooraf als je binnen moet zitten."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Verona?",
+          "a": "Vroeger is rustiger en koeler voor de pootjes op steen in de zomer. Mik op een buitentafel op een schaduwrijk plein en houd de hond bij je, weg van de looppaden van de bediening."
+        }
+      ],
+      "faqsIt": [
+        {
+          "q": "I ristoranti di Verona accettano i cani?",
+          "a": "In terrazza di solito sì: in Italia un cane tranquillo al guinzaglio è ampiamente benvenuto all'aperto, soprattutto intorno a Piazza delle Erbe e Piazza Bra vicino all'Arena. All'interno meno comune ma non raro, conferma al momento della prenotazione."
+        },
+        {
+          "q": "Dove mangiare con un cane a Verona?",
+          "a": "Le terrazze intorno a Piazza delle Erbe e Piazza Bra vicino all'Arena sono le più facili per un tavolo all'aperto con un cane, nel cuore della città."
+        },
+        {
+          "q": "Il mio cane può entrare in un ristorante a Verona?",
+          "a": "A volte, più che in Spagna: alcune osterie e trattorie ammettono un cane piccolo e tranquillo dentro, a discrezione del gestore. Non è mai garantito, telefona prima se devi sederti dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Verona?",
+          "a": "Prima è più tranquillo e più fresco per le zampe sulla pietra in estate. Punta a un tavolo all'aperto in una piazza ombreggiata e tieni il cane vicino a te, lontano dai passaggi del servizio."
+        }
+      ],
+      "faqsEn": [
+        {
+          "q": "Are Verona's restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes: a calm leashed dog is widely welcome at an outdoor table in Italy, especially around the Piazza delle Erbe and the Piazza Bra by the Arena. Inside is less common but not rare, so confirm when you book."
+        },
+        {
+          "q": "Where is best to eat with a dog in Verona?",
+          "a": "The terraces around the Piazza delle Erbe and the Piazza Bra by the Arena are the easiest places for an outdoor table with a dog, in the heart of the city."
+        },
+        {
+          "q": "Can my dog come inside a restaurant in Verona?",
+          "a": "Sometimes, more than in Spain: some osterie and trattorie allow a small, calm dog indoors at the owner's discretion. It is never guaranteed, so call ahead if you need to sit inside."
+        },
+        {
+          "q": "Best time to dine with a dog in Verona?",
+          "a": "Earlier is calmer and cooler for paws on stone in summer. Aim for an outdoor table in a shaded square and keep your dog settled beside you, away from the service paths."
+        }
+      ],
+      "faqsFr": [
+        {
+          "q": "Les restaurants de Verona acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: en Italie, un chien calme en laisse est largement bienvenu en extérieur, surtout autour de la Piazza delle Erbe et la Piazza Bra près des Arènes. En salle, c'est moins courant mais pas rare, confirmez à la réservation."
+        },
+        {
+          "q": "Où manger avec un chien à Verona?",
+          "a": "Les terrasses autour de la Piazza delle Erbe et la Piazza Bra près des Arènes sont les plus faciles pour une table en extérieur avec un chien, au cœur de la ville."
+        },
+        {
+          "q": "Mon chien peut-il entrer dans un restaurant à Verona?",
+          "a": "Parfois, plus qu'en Espagne: certaines osterie et trattorie acceptent un petit chien calme en salle, au gré du gérant. Ce n'est jamais garanti, appelez à l'avance si vous devez vous asseoir à l'intérieur."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Verona?",
+          "a": "Plus tôt, c'est plus calme et plus frais pour les coussinets sur la pierre en été. Visez une table en extérieur sur une place ombragée et gardez le chien installé près de vous, loin des passages de service."
+        }
+      ],
+      "faqsEs": [
+        {
+          "q": "¿Los restaurantes de Verona admiten perros?",
+          "a": "En las terrazas normalmente sí: en Italia, un perro tranquilo con correa es muy bienvenido al aire libre, sobre todo alrededor de la Piazza delle Erbe y la Piazza Bra junto a la Arena. En el interior es menos habitual pero no raro, confírmalo al reservar."
+        },
+        {
+          "q": "¿Dónde comer con perro en Verona?",
+          "a": "Las terrazas alrededor de la Piazza delle Erbe y la Piazza Bra junto a la Arena son lo más fácil para una mesa al aire libre con un perro, en el corazón de la ciudad."
+        },
+        {
+          "q": "¿Puede entrar mi perro en un restaurante de Verona?",
+          "a": "A veces, más que en España: algunas osterie y trattorie admiten un perro pequeño y tranquilo dentro, a criterio del dueño. Nunca está garantizado, llama antes si necesitas sentarte dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Verona?",
+          "a": "Pronto es más tranquilo y más fresco para las almohadillas sobre la piedra en verano. Busca una mesa al aire libre en una plaza con sombra y mantén al perro junto a ti, lejos de los pasos del servicio."
+        }
+      ],
+      "faqsPt": [
+        {
+          "q": "Os restaurantes de Verona aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: em Itália, um cão calmo com trela é muito bem-vindo ao ar livre, sobretudo à volta de a Piazza delle Erbe e a Piazza Bra junto à Arena. No interior é menos comum mas não raro, confirme ao reservar."
+        },
+        {
+          "q": "Onde comer com cão em Verona?",
+          "a": "As esplanadas à volta de a Piazza delle Erbe e a Piazza Bra junto à Arena são o mais fácil para uma mesa ao ar livre com um cão, no coração da cidade."
+        },
+        {
+          "q": "O meu cão pode entrar num restaurante em Verona?",
+          "a": "Às vezes, mais do que em Espanha: algumas osterie e trattorie admitem um cão pequeno e calmo lá dentro, ao critério do dono. Nunca é garantido, ligue antes se precisar de se sentar dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Verona?",
+          "a": "Cedo é mais tranquilo e mais fresco para as patas na pedra no verão. Procure uma mesa ao ar livre numa praça com sombra e mantenha o cão junto de si, longe das passagens do serviço."
+        }
+      ]
     },
     "parks": {
       "titleEn": "Dog-Friendly Parks & Green Spaces in Verona",

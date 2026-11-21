@@ -3,7 +3,7 @@
   "name": "Turin",
   "country": "Italy",
   "flag": "🇮🇹",
-  "lastUpdated": "2026-04-24",
+  "lastUpdated": "2026-11-22",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Turin",
@@ -145,44 +145,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Are dogs allowed inside Turin restaurants?",
-          "a": "Yes. Italian law permits dogs in food venues by default unless the owner posts a 'no dogs' sign. Most historic cafés and trattorie welcome leashed dogs, especially at arcade tables."
+          "q": "Are Turin's restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes: a calm leashed dog is widely welcome at an outdoor table in Italy, especially around the arcaded Piazza San Carlo and the Quadrilatero. Inside is less common but not rare, so confirm when you book."
         },
         {
-          "q": "Do Turinese cafés have water bowls?",
-          "a": "Traditional cafés routinely keep a bowl at the entrance or bring one on request. Ask for 'una ciotola d'acqua' or 'acqua per il cane'."
+          "q": "Where is best to eat with a dog in Turin?",
+          "a": "The terraces around the arcaded Piazza San Carlo and the Quadrilatero are the easiest places for an outdoor table with a dog, in the heart of the city."
         },
         {
-          "q": "Which neighbourhoods are the most dog-friendly for dining?",
-          "a": "San Salvario (hip bars, easy terraces), Quadrilatero Romano (historic cafés under porticoes), and the Piazza Vittorio area (broad arcades with river views)."
+          "q": "Can my dog come inside a restaurant in Turin?",
+          "a": "Sometimes, more than in Spain: some osterie and trattorie allow a small, calm dog indoors at the owner's discretion. It is never guaranteed, so call ahead if you need to sit inside."
+        },
+        {
+          "q": "Best time to dine with a dog in Turin?",
+          "a": "Earlier is calmer and cooler for paws on stone in summer. Aim for an outdoor table in a shaded square and keep your dog settled beside you, away from the service paths."
         }
       ],
       "faqsFr": [
         {
-          "q": "Les chiens sont-ils autorisés dans les restaurants de Turin ?",
-          "a": "Oui. La loi italienne permet les chiens dans les établissements de restauration par défaut, sauf pancarte contraire. La plupart des cafés historiques et trattorie accueillent les chiens en laisse, notamment aux tables sous arcades."
+          "q": "Les restaurants de Turin acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: en Italie, un chien calme en laisse est largement bienvenu en extérieur, surtout autour de la Piazza San Carlo sous arcades et le Quadrilatero. En salle, c'est moins courant mais pas rare, confirmez à la réservation."
         },
         {
-          "q": "Les cafés turinois ont-ils des gamelles d'eau ?",
-          "a": "Les cafés traditionnels en laissent à l'entrée ou en apportent sur demande. Demandez 'una ciotola d'acqua' ou 'acqua per il cane'."
+          "q": "Où manger avec un chien à Turin?",
+          "a": "Les terrasses autour de la Piazza San Carlo sous arcades et le Quadrilatero sont les plus faciles pour une table en extérieur avec un chien, au cœur de la ville."
         },
         {
-          "q": "Quels quartiers sont les plus dog-friendly pour se restaurer ?",
-          "a": "San Salvario (bars hipster, terrasses faciles), Quadrilatero Romano (cafés historiques sous arcades) et les environs de la Piazza Vittorio (vastes arcades avec vue sur le fleuve)."
+          "q": "Mon chien peut-il entrer dans un restaurant à Turin?",
+          "a": "Parfois, plus qu'en Espagne: certaines osterie et trattorie acceptent un petit chien calme en salle, au gré du gérant. Ce n'est jamais garanti, appelez à l'avance si vous devez vous asseoir à l'intérieur."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Turin?",
+          "a": "Plus tôt, c'est plus calme et plus frais pour les coussinets sur la pierre en été. Visez une table en extérieur sur une place ombragée et gardez le chien installé près de vous, loin des passages de service."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Se admiten perros en los restaurantes de Turín?",
-          "a": "Sí. La ley italiana permite perros en los locales de restauración por defecto salvo cartel contrario. La mayoría de los cafés históricos y trattorie admiten perros con correa, especialmente en mesas bajo pórticos."
+          "q": "¿Los restaurantes de Turin admiten perros?",
+          "a": "En las terrazas normalmente sí: en Italia, un perro tranquilo con correa es muy bienvenido al aire libre, sobre todo alrededor de la Piazza San Carlo con soportales y el Quadrilatero. En el interior es menos habitual pero no raro, confírmalo al reservar."
         },
         {
-          "q": "¿Los cafés turineses tienen bol de agua?",
-          "a": "Los cafés tradicionales suelen dejar uno en la entrada o lo traen a petición. Pide 'una ciotola d'acqua' o 'acqua per il cane'."
+          "q": "¿Dónde comer con perro en Turin?",
+          "a": "Las terrazas alrededor de la Piazza San Carlo con soportales y el Quadrilatero son lo más fácil para una mesa al aire libre con un perro, en el corazón de la ciudad."
         },
         {
-          "q": "¿Qué barrios son los más dog-friendly para comer?",
-          "a": "San Salvario (bares hipster, terrazas fáciles), Quadrilatero Romano (cafés históricos bajo pórticos) y los alrededores de Piazza Vittorio (amplios pórticos con vistas al río)."
+          "q": "¿Puede entrar mi perro en un restaurante de Turin?",
+          "a": "A veces, más que en España: algunas osterie y trattorie admiten un perro pequeño y tranquilo dentro, a criterio del dueño. Nunca está garantizado, llama antes si necesitas sentarte dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Turin?",
+          "a": "Pronto es más tranquilo y más fresco para las almohadillas sobre la piedra en verano. Busca una mesa al aire libre en una plaza con sombra y mantén al perro junto a ti, lejos de los pasos del servicio."
         }
       ],
       "titlePt": "Restaurantes pet-friendly em Turim",
@@ -194,16 +206,20 @@
       ],
       "faqsPt": [
         {
-          "q": "Os cães são permitidos dentro dos restaurantes de Turim?",
-          "a": "Sim. A lei italiana autoriza cães nos espaços de restauração por defeito, a menos que o proprietário afixe um aviso de proibição. A maioria dos cafés históricos e das trattorie aceita cães com trela, sobretudo nas mesas sob os pórticos."
+          "q": "Os restaurantes de Turin aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: em Itália, um cão calmo com trela é muito bem-vindo ao ar livre, sobretudo à volta de a Piazza San Carlo com arcadas e o Quadrilatero. No interior é menos comum mas não raro, confirme ao reservar."
         },
         {
-          "q": "Os cafés turineses têm tigelas de água?",
-          "a": "Os cafés tradicionais costumam manter uma tigela à entrada ou trazem-na a pedido. Peça 'una ciotola d'acqua' ou 'acqua per il cane'."
+          "q": "Onde comer com cão em Turin?",
+          "a": "As esplanadas à volta de a Piazza San Carlo com arcadas e o Quadrilatero são o mais fácil para uma mesa ao ar livre com um cão, no coração da cidade."
         },
         {
-          "q": "Que bairros são os mais pet-friendly para comer?",
-          "a": "San Salvario (bares modernos, esplanadas fáceis), Quadrilatero Romano (cafés históricos sob os pórticos) e a zona da Piazza Vittorio (pórticos amplos com vista para o rio)."
+          "q": "O meu cão pode entrar num restaurante em Turin?",
+          "a": "Às vezes, mais do que em Espanha: algumas osterie e trattorie admitem um cão pequeno e calmo lá dentro, ao critério do dono. Nunca é garantido, ligue antes se precisar de se sentar dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Turin?",
+          "a": "Cedo é mais tranquilo e mais fresco para as patas na pedra no verão. Procure uma mesa ao ar livre numa praça com sombra e mantenha o cão junto de si, longe das passagens do serviço."
         }
       ],
       "titleDe": "Hundefreundliche Restaurants in Turin",
@@ -214,44 +230,56 @@
       "introIt": "La cultura dei caffè di Torino è tra le più antiche d'Italia, i portici barocchi di Via Po e del Quadrilatero Romano ti riparano dalla pioggia e dal sole estivo, e la maggior parte dei caffè storici accetta cani al guinzaglio ai tavoli esterni. La legge italiana consente per default i cani nei ristoranti, a meno che un cartello non indichi il contrario.",
       "faqsDe": [
         {
-          "q": "Sind Hunde in Restaurants in Turin drinnen erlaubt?",
-          "a": "Ja. Das italienische Recht erlaubt Hunde in Gastronomiebetrieben standardmäßig, sofern der Betreiber kein Schild mit 'keine Hunde' aufstellt. Die meisten historischen Cafés und Trattorien heißen angeleinte Hunde willkommen, besonders an Tischen unter den Arkaden."
+          "q": "Sind die Restaurants von Turin hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: in Italien ist ein ruhiger angeleinter Hund im Freien weithin willkommen, vor allem rund um die Arkaden-Piazza San Carlo und das Quadrilatero. Im Innenraum seltener, aber nicht selten, bestätige es bei der Reservierung."
         },
         {
-          "q": "Haben Turiner Cafés Wassernäpfe?",
-          "a": "Traditionelle Cafés halten routinemäßig einen Napf am Eingang bereit oder bringen auf Nachfrage einen. Fragen Sie nach 'una ciotola d'acqua' oder 'acqua per il cane'."
+          "q": "Wo isst man in Turin am besten mit Hund?",
+          "a": "Die Terrassen rund um die Arkaden-Piazza San Carlo und das Quadrilatero sind am einfachsten für einen Außentisch mit Hund, mitten in der Stadt."
         },
         {
-          "q": "Welche Stadtviertel sind zum Essen am hundefreundlichsten?",
-          "a": "San Salvario (angesagte Bars, unkomplizierte Terrassen), Quadrilatero Romano (historische Cafés unter Arkaden) und die Gegend um die Piazza Vittorio (breite Arkaden mit Flussblick)."
+          "q": "Darf mein Hund in Turin mit ins Restaurant?",
+          "a": "Manchmal, mehr als in Spanien: manche Osterie und Trattorie lassen einen kleinen ruhigen Hund hinein, nach Ermessen des Wirts. Garantiert ist es nie, ruf vorher an, wenn du drinnen sitzen musst."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Turin?",
+          "a": "Früher ist ruhiger und kühler für die Pfoten auf dem Stein im Sommer. Ziele auf einen Außentisch an einem schattigen Platz und halte den Hund bei dir, abseits der Servicewege."
         }
       ],
       "faqsNl": [
         {
-          "q": "Zijn honden binnen welkom in restaurants in Turijn?",
-          "a": "Ja. De Italiaanse wet staat honden in horecazaken standaard toe, tenzij de uitbater een bordje 'geen honden' plaatst. De meeste historische cafés en trattoria's heten aangelijnde honden welkom, zeker aan tafels onder de arcades."
+          "q": "Zijn de restaurants van Turin hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: in Italië is een rustige aangelijnde hond buiten ruim welkom, vooral rond het Piazza San Carlo met zuilengangen en het Quadrilatero. Binnen minder gebruikelijk maar niet zeldzaam, bevestig het bij het reserveren."
         },
         {
-          "q": "Hebben cafés in Turijn waterbakjes?",
-          "a": "Traditionele cafés houden standaard een bakje bij de ingang klaar of brengen er een op verzoek. Vraag naar 'una ciotola d'acqua' of 'acqua per il cane'."
+          "q": "Waar kun je het best met een hond eten in Turin?",
+          "a": "De terrassen rond het Piazza San Carlo met zuilengangen en het Quadrilatero zijn het makkelijkst voor een buitentafel met hond, in het hart van de stad."
         },
         {
-          "q": "Welke wijken zijn het meest hondvriendelijk om te eten?",
-          "a": "San Salvario (trendy bars, ongedwongen terrassen), Quadrilatero Romano (historische cafés onder de arcades) en de buurt rond de Piazza Vittorio (brede arcades met rivierzicht)."
+          "q": "Mag mijn hond binnen in een restaurant in Turin?",
+          "a": "Soms, meer dan in Spanje: sommige osterie en trattorie laten een kleine, rustige hond binnen toe, naar keuze van de uitbater. Gegarandeerd is het nooit, bel vooraf als je binnen moet zitten."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Turin?",
+          "a": "Vroeger is rustiger en koeler voor de pootjes op steen in de zomer. Mik op een buitentafel op een schaduwrijk plein en houd de hond bij je, weg van de looppaden van de bediening."
         }
       ],
       "faqsIt": [
         {
-          "q": "I cani sono ammessi all'interno dei ristoranti a Torino?",
-          "a": "Sì. La legge italiana consente per default i cani nei locali, a meno che il gestore non esponga un cartello \"vietato ai cani\". La maggior parte dei caffè storici e delle trattorie accoglie cani al guinzaglio, soprattutto ai tavoli sotto i portici."
+          "q": "I ristoranti di Turin accettano i cani?",
+          "a": "In terrazza di solito sì: in Italia un cane tranquillo al guinzaglio è ampiamente benvenuto all'aperto, soprattutto intorno a la Piazza San Carlo con i portici e il Quadrilatero. All'interno meno comune ma non raro, conferma al momento della prenotazione."
         },
         {
-          "q": "I caffè di Torino hanno ciotole d'acqua?",
-          "a": "I caffè tradizionali tengono di default una ciotola vicino all'ingresso oppure te la portano su richiesta. Chiedi \"una ciotola d'acqua\" o \"acqua per il cane\"."
+          "q": "Dove mangiare con un cane a Turin?",
+          "a": "Le terrazze intorno a la Piazza San Carlo con i portici e il Quadrilatero sono le più facili per un tavolo all'aperto con un cane, nel cuore della città."
         },
         {
-          "q": "Quali quartieri sono più a misura di cane per mangiare fuori?",
-          "a": "San Salvario (bar alla moda, terrazze informali), Quadrilatero Romano (caffè storici sotto i portici) e la zona intorno a Piazza Vittorio (portici ampi con vista sul fiume)."
+          "q": "Il mio cane può entrare in un ristorante a Turin?",
+          "a": "A volte, più che in Spagna: alcune osterie e trattorie ammettono un cane piccolo e tranquillo dentro, a discrezione del gestore. Non è mai garantito, telefona prima se devi sederti dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Turin?",
+          "a": "Prima è più tranquillo e più fresco per le zampe sulla pietra in estate. Punta a un tavolo all'aperto in una piazza ombreggiata e tieni il cane vicino a te, lontano dai passaggi del servizio."
         }
       ]
     },

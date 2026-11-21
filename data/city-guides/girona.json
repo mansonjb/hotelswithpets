@@ -3,7 +3,7 @@
   "name": "Girona",
   "country": "Spain",
   "flag": "🇪🇸",
-  "lastUpdated": "2026-07-01",
+  "lastUpdated": "2026-11-22",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Girona",
@@ -152,58 +152,74 @@
       ],
       "faqsEn": [
         {
-          "q": "Are dogs allowed inside restaurants in Girona?",
-          "a": "Often yes, at the owner's discretion: Catalan law lets each venue decide, and Girona's food scene is notably welcoming. Terraces are near-universal; interiors frequently admit calm, leashed dogs, sometimes with a small-size condition."
+          "q": "Are Girona's restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes, as across Spain a calm leashed dog is welcome at an outdoor table, especially around the Rambla de la Llibertat and the old town by the Onyar river. Indoors is far less common. Confirm with the venue when you book."
         },
         {
-          "q": "Do I need to book ahead when dining with a dog?",
-          "a": "Yes, it is the local norm. Mention the dog when reserving; popular spots like Girum or Dit i Fet explicitly ask for it."
+          "q": "Where is best to eat with a dog in Girona?",
+          "a": "The terraces around the Rambla de la Llibertat and the old town by the Onyar river are the easiest places to find an outdoor table that suits a dog, in the heart of the city."
         },
         {
-          "q": "Is there anywhere signature to eat near the Onyar with a dog?",
-          "a": "The Placa de la Independencia arcades, one bridge from the painted Onyar houses, concentrate historic terraces including Casa Marieta, all comfortable with dogs."
+          "q": "Can my dog come inside a restaurant in Girona?",
+          "a": "Usually not; Spanish restaurants generally keep dogs on the outdoor terrace for food-hygiene reasons. In cold or wet weather call ahead, as a few places allow a small, calm dog indoors."
+        },
+        {
+          "q": "Best time to dine with a dog in Girona?",
+          "a": "Earlier is calmer, and in summer cooler for paws on stone. Spanish terraces fill late, so an earlier table gives your dog more space and a quieter setting."
         }
       ],
       "faqsFr": [
         {
-          "q": "Les chiens sont-ils admis à l'intérieur des restaurants à Gérone ?",
-          "a": "Souvent oui, à la discrétion du patron : la loi catalane laisse chaque établissement décider, et la scène gastronomique de Gérone est particulièrement accueillante. Les terrasses sont quasi systématiques ; les intérieurs admettent fréquemment les chiens calmes en laisse, parfois avec une condition de petite taille."
+          "q": "Les restaurants de Girona acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: comme partout en Espagne, un chien calme en laisse est bienvenu en extérieur, surtout autour de la Rambla de la Llibertat et la vieille ville au bord de l'Onyar. En salle, c'est bien plus rare. Confirmez à la réservation."
         },
         {
-          "q": "Faut-il réserver quand on dîne avec un chien ?",
-          "a": "Oui, c'est la norme locale. Mentionnez le chien à la réservation ; des adresses courues comme Girum ou Dit i Fet le demandent explicitement."
+          "q": "Où manger avec un chien à Girona?",
+          "a": "Les terrasses autour de la Rambla de la Llibertat et la vieille ville au bord de l'Onyar sont les plus faciles pour une table en extérieur adaptée à un chien, au cœur de la ville."
         },
         {
-          "q": "Où manger d'emblématique près de l'Onyar avec un chien ?",
-          "a": "Les arcades de la Placa de la Independencia, à un pont des maisons colorées de l'Onyar, concentrent les terrasses historiques dont Casa Marieta, toutes à l'aise avec les chiens."
+          "q": "Mon chien peut-il entrer dans un restaurant à Girona?",
+          "a": "En général non; les restaurants espagnols gardent les chiens en terrasse pour l'hygiène. Par temps froid ou pluvieux, appelez à l'avance: quelques lieux acceptent un petit chien calme en salle."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Girona?",
+          "a": "Plus tôt, c'est plus calme et, en été, plus frais pour les coussinets sur la pierre. Les terrasses espagnoles se remplissent tard, une table plus tôt offre plus d'espace."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Se permiten perros dentro de los restaurantes en Girona?",
-          "a": "A menudo sí, a criterio del dueño: la ley catalana deja decidir a cada local, y la escena gastronómica de Girona es notablemente acogedora. Las terrazas son casi universales; los interiores admiten con frecuencia perros tranquilos con correa, a veces con condición de tamaño pequeño."
+          "q": "¿Los restaurantes de Girona admiten perros?",
+          "a": "En las terrazas normalmente sí: como en toda España, un perro tranquilo con correa es bienvenido al aire libre, sobre todo alrededor de la Rambla de la Llibertat y el casco antiguo junto al Onyar. En el interior es mucho menos habitual. Confírmalo al reservar."
         },
         {
-          "q": "¿Hay que reservar para comer con perro?",
-          "a": "Sí, es la norma local. Avisa del perro al reservar; sitios populares como Girum o Dit i Fet lo piden explícitamente."
+          "q": "¿Dónde comer con perro en Girona?",
+          "a": "Las terrazas alrededor de la Rambla de la Llibertat y el casco antiguo junto al Onyar son lo más fácil para una mesa al aire libre que venga bien a un perro, en el corazón de la ciudad."
         },
         {
-          "q": "¿Dónde comer algo emblemático cerca del Onyar con perro?",
-          "a": "Los arcos de la Placa de la Independencia, a un puente de las casas pintadas del Onyar, concentran terrazas históricas como Casa Marieta, todas cómodas con perros."
+          "q": "¿Puede entrar mi perro en un restaurante de Girona?",
+          "a": "Normalmente no; los restaurantes españoles suelen mantener a los perros en la terraza por higiene. Con frío o lluvia, llama antes: algunos sitios admiten un perro pequeño y tranquilo dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Girona?",
+          "a": "Pronto es más tranquilo y, en verano, más fresco para las almohadillas sobre la piedra. Las terrazas españolas se llenan tarde, una mesa más temprana da más espacio."
         }
       ],
       "faqsPt": [
         {
-          "q": "Os cães podem entrar nos restaurantes em Girona?",
-          "a": "Muitas vezes sim, ao critério do dono: a lei catalã deixa cada local decidir, e a cena gastronómica de Girona é notavelmente acolhedora. As esplanadas são quase universais; os interiores aceitam com frequência cães calmos com trela, por vezes com condição de tamanho pequeno."
+          "q": "Os restaurantes de Girona aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: como em toda a Espanha, um cão calmo com trela é bem-vindo ao ar livre, sobretudo à volta de a Rambla de la Llibertat e o centro histórico junto ao Onyar. No interior é muito menos comum. Confirme ao reservar."
         },
         {
-          "q": "É preciso reservar para comer com cão?",
-          "a": "Sim, é a norma local. Avise do cão ao reservar; locais populares como o Girum ou o Dit i Fet pedem-no explicitamente."
+          "q": "Onde comer com cão em Girona?",
+          "a": "As esplanadas à volta de a Rambla de la Llibertat e o centro histórico junto ao Onyar são o mais fácil para uma mesa ao ar livre adequada a um cão, no coração da cidade."
         },
         {
-          "q": "Onde comer algo emblemático perto do Onyar com cão?",
-          "a": "As arcadas da Placa de la Independencia, a uma ponte das casas pintadas do Onyar, concentram esplanadas históricas como a Casa Marieta, todas confortáveis com cães."
+          "q": "O meu cão pode entrar num restaurante em Girona?",
+          "a": "Normalmente não; os restaurantes espanhóis costumam manter os cães na esplanada por higiene. Com frio ou chuva, ligue antes: alguns locais admitem um cão pequeno e calmo lá dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Girona?",
+          "a": "Cedo é mais tranquilo e, no verão, mais fresco para as patas na pedra. As esplanadas espanholas enchem tarde, uma mesa mais cedo dá mais espaço."
         }
       ],
       "titleDe": "Hundefreundliche Restaurants in Girona",
@@ -214,44 +230,56 @@
       "introIt": "Girona supera di gran lunga i suoi 103.000 abitanti a tavola: è la città dei fratelli Roca, e la scena pet friendly ha seguito il boom gastronomico. Le guide locali contano oltre 40 locali che accettano cani, dalle sale catalane secolari sulla Plaça de la Independència ai caffè specialty nel Barri Vell. Prenotare e menzionare il tuo cane è prassi comune; le terrazze sono aperte di default, e molti locali fanno entrare anche i cani tranquilli al guinzaglio all'interno.",
       "faqsDe": [
         {
-          "q": "Sind Hunde in Restaurants in Girona drinnen erlaubt?",
-          "a": "Oft ja, nach Ermessen des Inhabers: Das katalanische Recht überlässt jedem Lokal die Entscheidung, und Gironas Gastronomieszene ist bemerkenswert einladend. Terrassen sind fast überall zugänglich; in Innenräumen werden häufig ruhige, angeleinte Hunde zugelassen, manchmal unter der Bedingung geringer Größe."
+          "q": "Sind die Restaurants von Girona hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: wie überall in Spanien ist ein ruhiger angeleinter Hund im Freien willkommen, vor allem rund um die Rambla de la Llibertat und die Altstadt am Fluss Onyar. Im Innenraum deutlich seltener. Bestätige es bei der Reservierung."
         },
         {
-          "q": "Muss ich im Voraus buchen, wenn ich mit Hund essen gehe?",
-          "a": "Ja, das ist hier üblich. Erwähnen Sie den Hund bei der Reservierung; beliebte Lokale wie Girum oder Dit i Fet fragen ausdrücklich danach."
+          "q": "Wo isst man in Girona am besten mit Hund?",
+          "a": "Die Terrassen rund um die Rambla de la Llibertat und die Altstadt am Fluss Onyar sind am einfachsten für einen Außentisch mit Hund, mitten in der Stadt."
         },
         {
-          "q": "Gibt es einen besonderen Ort zum Essen mit Hund nahe dem Onyar?",
-          "a": "Die Arkaden der Placa de la Independencia, eine Brücke von den bemalten Onyar-Häusern entfernt, versammeln historische Terrassen, darunter Casa Marieta, die alle hundefreundlich sind."
+          "q": "Darf mein Hund in Girona mit ins Restaurant?",
+          "a": "Meist nicht; spanische Restaurants halten Hunde aus Hygienegründen auf der Terrasse. Bei Kälte oder Regen ruf vorher an: einige Orte lassen einen kleinen ruhigen Hund hinein."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Girona?",
+          "a": "Früher ist ruhiger und im Sommer kühler für die Pfoten auf dem Stein. Spanische Terrassen füllen sich spät, ein früherer Tisch gibt mehr Platz."
         }
       ],
       "faqsNl": [
         {
-          "q": "Zijn honden binnen toegestaan in restaurants in Girona?",
-          "a": "Vaak wel, naar goeddunken van de eigenaar: de Catalaanse wet laat de beslissing aan elke zaak, en Girona's horecascene is opvallend gastvrij. Terrassen zijn vrijwel overal toegankelijk; binnen worden rustige, aangelijnde honden vaak toegelaten, soms onder voorwaarde van een kleine maat."
+          "q": "Zijn de restaurants van Girona hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: zoals overal in Spanje is een rustige aangelijnde hond buiten welkom, vooral rond de Rambla de la Llibertat en de oude stad bij de Onyar. Binnen veel minder gebruikelijk. Bevestig het bij het reserveren."
         },
         {
-          "q": "Moet ik van tevoren reserveren als ik met hond ga eten?",
-          "a": "Ja, dat is hier gebruikelijk. Vermeld jouw hond bij het reserveren; populaire zaken zoals Girum of Dit i Fet vragen er expliciet naar."
+          "q": "Waar kun je het best met een hond eten in Girona?",
+          "a": "De terrassen rond de Rambla de la Llibertat en de oude stad bij de Onyar zijn het makkelijkst voor een buitentafel met hond, in het hart van de stad."
         },
         {
-          "q": "Is er een bijzondere plek om met hond te eten bij de Onyar?",
-          "a": "De arcades van de Placa de la Independencia, een brug van de beschilderde Onyar-huizen vandaan, verzamelen historische terrassen, waaronder Casa Marieta, die allemaal hondvriendelijk zijn."
+          "q": "Mag mijn hond binnen in een restaurant in Girona?",
+          "a": "Meestal niet; Spaanse restaurants houden honden om hygiëne buiten op het terras. Bij kou of regen bel vooraf: enkele plekken laten een kleine, rustige hond binnen."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Girona?",
+          "a": "Vroeger is rustiger en in de zomer koeler voor de pootjes op steen. Spaanse terrassen lopen laat vol, een vroegere tafel geeft meer ruimte."
         }
       ],
       "faqsIt": [
         {
-          "q": "I cani sono ammessi dentro ai ristoranti di Girona?",
-          "a": "Spesso sì, a discrezione del proprietario: la legge catalana lascia la decisione a ogni locale, e la scena gastronomica di Girona è straordinariamente accogliente. Le terrazze sono accessibili quasi ovunque; dentro, i cani tranquilli al guinzaglio vengono spesso accettati, a volte con la condizione di una taglia piccola."
+          "q": "I ristoranti di Girona accettano i cani?",
+          "a": "In terrazza di solito sì: come in tutta la Spagna, un cane tranquillo al guinzaglio è benvenuto all'aperto, soprattutto intorno a la Rambla de la Llibertat e il centro storico lungo l'Onyar. All'interno molto meno comune. Conferma al momento della prenotazione."
         },
         {
-          "q": "Devo prenotare in anticipo se vado a mangiare con il cane?",
-          "a": "Sì, è prassi comune qui. Menziona il tuo cane quando prenoti; locali popolari come Girum o Dit i Fet lo chiedono esplicitamente."
+          "q": "Dove mangiare con un cane a Girona?",
+          "a": "Le terrazze intorno a la Rambla de la Llibertat e il centro storico lungo l'Onyar sono le più facili per un tavolo all'aperto con un cane, nel cuore della città."
         },
         {
-          "q": "C'è un posto speciale per mangiare con il cane vicino all'Onyar?",
-          "a": "I portici della Plaça de la Independència, a un ponte dalle case colorate sull'Onyar, raccolgono terrazze storiche, tra cui Casa Marieta, tutte pet friendly."
+          "q": "Il mio cane può entrare in un ristorante a Girona?",
+          "a": "Di solito no; i ristoranti spagnoli tengono i cani in terrazza per igiene. Col freddo o la pioggia telefona prima: alcuni locali ammettono un cane piccolo e tranquillo dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Girona?",
+          "a": "Prima è più tranquillo e, d'estate, più fresco per le zampe sulla pietra. Le terrazze spagnole si riempiono tardi, un tavolo più presto dà più spazio."
         }
       ]
     },

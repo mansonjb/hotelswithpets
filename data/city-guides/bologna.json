@@ -3,7 +3,7 @@
   "name": "Bologna",
   "country": "Italy",
   "flag": "🇮🇹",
-  "lastUpdated": "2026-04-19",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Bologna",
@@ -69,32 +69,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Are dogs legally allowed in restaurants in Bologna?",
-          "a": "Yes, Bologna's Urban Fauna Protection Regulations explicitly permit dogs and cats in all public establishments, including restaurants. Individual owners can still decline, but the law is on your side."
+          "q": "Are Bologna's restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes: a calm leashed dog is widely welcome at an outdoor table in Italy, especially around the Piazza Maggiore and the portico-lined Quadrilatero. Inside the dining room is less common, so confirm the terrace policy when you book."
         },
         {
-          "q": "Which Bologna restaurants specifically welcome dogs?",
-          "a": "Trattoria Boni (Via Don Luigi Sturzo) and Trattoria Dal Biassanot are the most well-known formally dog-welcoming trattorias. DogWelcome.it lists 34+ restaurants in Bologna that have formally registered as dog-admitting."
+          "q": "Where is best to eat with a dog in Bologna?",
+          "a": "The terraces around the Piazza Maggiore and the portico-lined Quadrilatero are the easiest places to find an outdoor table that suits a dog, in the heart of the city."
+        },
+        {
+          "q": "Can my dog come inside a restaurant in Bologna?",
+          "a": "Sometimes, more than in Spain: some Italian osterie and trattorie allow a small, calm dog indoors at the owner's discretion. It is never guaranteed, so call ahead if you need to sit inside."
+        },
+        {
+          "q": "Best time to dine with a dog in Bologna?",
+          "a": "Earlier is calmer and cooler for paws on the portico stone in summer. Bologna's porticoes also give shade and shelter, handy with a dog in rain or heat."
         }
       ],
       "faqsFr": [
         {
-          "q": "Les chiens sont-ils légalement autorisés dans les restaurants à Bologne ?",
-          "a": "Oui, le Règlement de protection de la faune urbaine de Bologne autorise explicitement les chiens et les chats dans tous les établissements publics, restaurants inclus. Les propriétaires peuvent toujours refuser, mais la loi est de votre côté."
+          "q": "Les restaurants de Bologna acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: en Italie, un chien calme en laisse est largement bienvenu en extérieur, surtout autour de la Piazza Maggiore et le Quadrilatero sous ses arcades. En salle, c'est moins courant, confirmez la politique de la terrasse à la réservation."
         },
         {
-          "q": "Quels restaurants de Bologne accueillent spécifiquement les chiens ?",
-          "a": "Trattoria Boni (Via Don Luigi Sturzo) et Trattoria Dal Biassanot sont les trattorias les plus connues formellement dog-friendly. DogWelcome.it liste 34+ restaurants à Bologne ayant formellement enregistré leur politique d'admission des animaux."
+          "q": "Où manger avec un chien à Bologna?",
+          "a": "Les terrasses autour de la Piazza Maggiore et le Quadrilatero sous ses arcades sont les plus faciles pour une table en extérieur adaptée à un chien, au cœur de la ville."
+        },
+        {
+          "q": "Mon chien peut-il entrer dans un restaurant à Bologna?",
+          "a": "Parfois, plus qu'en Espagne: certaines osterie et trattorie acceptent un petit chien calme en salle, au gré du gérant. Ce n'est jamais garanti, appelez à l'avance si vous devez vous asseoir à l'intérieur."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Bologna?",
+          "a": "Plus tôt, c'est plus calme et plus frais pour les coussinets sur la pierre des portiques en été. Les portiques de Bologna offrent aussi ombre et abri, pratiques avec un chien sous la pluie ou la chaleur."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Los perros están legalmente permitidos en los restaurantes de Bolonia?",
-          "a": "Sí: el Reglamento Municipal de Protección de la Fauna Urbana de Bolonia permite explícitamente perros y gatos en todos los establecimientos públicos, incluidos los restaurantes. Los propietarios individuales pueden seguir negándose, pero la ley está de tu parte."
+          "q": "¿Los restaurantes de Bologna admiten perros?",
+          "a": "En las terrazas normalmente sí: en Italia, un perro tranquilo con correa es muy bienvenido al aire libre, sobre todo alrededor de la Piazza Maggiore y el Quadrilatero bajo soportales. En el interior es menos habitual, confirma la política de la terraza al reservar."
         },
         {
-          "q": "¿Qué restaurantes de Bolonia acogen específicamente a los perros?",
-          "a": "Trattoria Boni (Via Don Luigi Sturzo) y Trattoria Dal Biassanot son las trattorias más conocidas formalmente acogedoras para perros. DogWelcome.it lista 34+ restaurantes en Bolonia que se han registrado formalmente como admitidores de animales."
+          "q": "¿Dónde comer con perro en Bologna?",
+          "a": "Las terrazas alrededor de la Piazza Maggiore y el Quadrilatero bajo soportales son lo más fácil para una mesa al aire libre que venga bien a un perro, en el corazón de la ciudad."
+        },
+        {
+          "q": "¿Puede entrar mi perro en un restaurante de Bologna?",
+          "a": "A veces, más que en España: algunas osterie y trattorie admiten un perro pequeño y tranquilo dentro, a criterio del dueño. Nunca está garantizado, llama antes si necesitas sentarte dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Bologna?",
+          "a": "Pronto es más tranquilo y más fresco para las almohadillas sobre la piedra de los pórticos en verano. Los pórticos de Bologna dan sombra y abrigo, útiles con un perro bajo la lluvia o el calor."
         }
       ],
       "titlePt": "Restaurantes pet-friendly em Bolonha",
@@ -106,12 +130,20 @@
       ],
       "faqsPt": [
         {
-          "q": "Os cães são legalmente admitidos nos restaurantes de Bolonha?",
-          "a": "Sim. O Regulamento de Proteção da Fauna Urbana de Bolonha autoriza explicitamente cães e gatos em todos os estabelecimentos públicos, incluindo restaurantes. Cada proprietário pode ainda assim recusar, mas a lei fica do seu lado."
+          "q": "Os restaurantes de Bologna aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: em Itália, um cão calmo com trela é muito bem-vindo ao ar livre, sobretudo à volta de a Piazza Maggiore e o Quadrilatero sob as arcadas. No interior é menos comum, confirme a política da esplanada ao reservar."
         },
         {
-          "q": "Que restaurantes de Bolonha acolhem especificamente cães?",
-          "a": "A Trattoria Boni (Via Don Luigi Sturzo) e a Trattoria Dal Biassanot são as trattorias formalmente acolhedoras de cães mais conhecidas. O DogWelcome.it lista mais de 34 restaurantes em Bolonha que se registaram formalmente como aceitando cães."
+          "q": "Onde comer com cão em Bologna?",
+          "a": "As esplanadas à volta de a Piazza Maggiore e o Quadrilatero sob as arcadas são o mais fácil para uma mesa ao ar livre adequada a um cão, no coração da cidade."
+        },
+        {
+          "q": "O meu cão pode entrar num restaurante em Bologna?",
+          "a": "Às vezes, mais do que em Espanha: algumas osterie e trattorie admitem um cão pequeno e calmo lá dentro, ao critério do dono. Nunca é garantido, ligue antes se precisar de se sentar dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Bologna?",
+          "a": "Cedo é mais tranquilo e mais fresco para as patas na pedra dos pórticos no verão. Os pórticos de Bologna dão sombra e abrigo, úteis com um cão à chuva ou ao calor."
         }
       ],
       "titleDe": "Haustierfreundliche Restaurants in Bologna",
@@ -122,32 +154,56 @@
       "introIt": "Le ordinanze di Bologna per la tutela della fauna urbana ammettono esplicitamente cani e gatti in tutti i locali pubblici, ristoranti compresi. Questo rende Bologna una delle città legalmente più pet-friendly d'Italia per mangiare fuori. Le trattorie bolognesi tradizionali, con i loro interni rustici e il servizio rilassato, sono particolarmente adatte ai cani, aspettati lunghi pranzi a base di pasta durante i quali un cane tranquillo sdraiato passa del tutto inosservato. La città conta 34 ristoranti registrati esplicitamente come 'cani ammessi', ma in pratica molti più locali accettano i cani senza pubblicizzarlo formalmente. I quartieri migliori sono la zona universitaria (vicino a Via Zamboni) e il quartiere Saragozza.",
       "faqsDe": [
         {
-          "q": "Sind Hunde in Restaurants in Bologna gesetzlich erlaubt?",
-          "a": "Ja, Bolognas Verordnungen zum Schutz der Stadtfauna erlauben Hunde und Katzen ausdrücklich in allen öffentlichen Einrichtungen, einschließlich Restaurants. Einzelne Inhaber können dennoch ablehnen, aber das Gesetz ist auf Ihrer Seite."
+          "q": "Sind die Restaurants von Bologna hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: in Italien ist ein ruhiger angeleinter Hund im Freien weithin willkommen, vor allem rund um die Piazza Maggiore und das Arkaden-Quadrilatero. Im Innenraum seltener, bestätige die Terrassenregel bei der Reservierung."
         },
         {
-          "q": "Welche Restaurants in Bologna heißen Hunde ausdrücklich willkommen?",
-          "a": "Trattoria Boni (Via Don Luigi Sturzo) und Trattoria Dal Biassanot sind die bekanntesten formell hundefreundlichen Trattorien. DogWelcome.it listet 34+ Restaurants in Bologna, die sich formell als hundezulassend registriert haben."
+          "q": "Wo isst man in Bologna am besten mit Hund?",
+          "a": "Die Terrassen rund um die Piazza Maggiore und das Arkaden-Quadrilatero sind am einfachsten für einen Außentisch mit Hund, mitten in der Stadt."
+        },
+        {
+          "q": "Darf mein Hund in Bologna mit ins Restaurant?",
+          "a": "Manchmal, mehr als in Spanien: manche Osterie und Trattorie lassen einen kleinen ruhigen Hund hinein, nach Ermessen des Wirts. Garantiert ist es nie, ruf vorher an, wenn du drinnen sitzen musst."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Bologna?",
+          "a": "Früher ist ruhiger und kühler für die Pfoten auf dem Portikus-Stein im Sommer. Die Arkaden von Bologna geben zudem Schatten und Schutz, praktisch mit Hund bei Regen oder Hitze."
         }
       ],
       "faqsNl": [
         {
-          "q": "Zijn honden wettelijk toegestaan in restaurants in Bologna?",
-          "a": "Ja, de verordeningen van Bologna ter bescherming van de stadsfauna staan honden en katten uitdrukkelijk toe in alle openbare gelegenheden, restaurants inbegrepen. Individuele eigenaren kunnen het nog steeds weigeren, maar de wet staat aan jouw kant."
+          "q": "Zijn de restaurants van Bologna hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: in Italië is een rustige aangelijnde hond buiten ruim welkom, vooral rond de Piazza Maggiore en het Quadrilatero onder de zuilengangen. Binnen minder gebruikelijk, bevestig het terrasbeleid bij het reserveren."
         },
         {
-          "q": "Welke restaurants in Bologna heten honden uitdrukkelijk welkom?",
-          "a": "Trattoria Boni (Via Don Luigi Sturzo) en Trattoria Dal Biassanot zijn de bekendste formeel hondvriendelijke trattoria's. DogWelcome.it vermeldt 34+ restaurants in Bologna die zich formeel als hondentoelatend hebben geregistreerd."
+          "q": "Waar kun je het best met een hond eten in Bologna?",
+          "a": "De terrassen rond de Piazza Maggiore en het Quadrilatero onder de zuilengangen zijn het makkelijkst voor een buitentafel met hond, in het hart van de stad."
+        },
+        {
+          "q": "Mag mijn hond binnen in een restaurant in Bologna?",
+          "a": "Soms, meer dan in Spanje: sommige osterie en trattorie laten een kleine, rustige hond binnen toe, naar keuze van de uitbater. Gegarandeerd is het nooit, bel vooraf als je binnen moet zitten."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Bologna?",
+          "a": "Vroeger is rustiger en koeler voor de pootjes op de portiekstenen in de zomer. De zuilengangen van Bologna geven ook schaduw en beschutting, handig met een hond bij regen of hitte."
         }
       ],
       "faqsIt": [
         {
-          "q": "I cani sono legalmente ammessi nei ristoranti a Bologna?",
-          "a": "Sì, le ordinanze di Bologna per la tutela della fauna urbana ammettono esplicitamente cani e gatti in tutti i locali pubblici, ristoranti compresi. I singoli gestori possono comunque rifiutarsi, ma la legge è dalla tua parte."
+          "q": "I ristoranti di Bologna accettano i cani?",
+          "a": "In terrazza di solito sì: in Italia un cane tranquillo al guinzaglio è ampiamente benvenuto all'aperto, soprattutto intorno a Piazza Maggiore e il Quadrilatero dei portici. All'interno meno comune, conferma la politica della terrazza al momento della prenotazione."
         },
         {
-          "q": "Quali ristoranti a Bologna accolgono esplicitamente i cani?",
-          "a": "Trattoria Boni (Via Don Luigi Sturzo) e Trattoria Dal Biassanot sono le trattorie formalmente pet-friendly più conosciute. DogWelcome.it elenca oltre 34 ristoranti a Bologna registrati formalmente come ammessi ai cani."
+          "q": "Dove mangiare con un cane a Bologna?",
+          "a": "Le terrazze intorno a Piazza Maggiore e il Quadrilatero dei portici sono le più facili per un tavolo all'aperto con un cane, nel cuore della città."
+        },
+        {
+          "q": "Il mio cane può entrare in un ristorante a Bologna?",
+          "a": "A volte, più che in Spagna: alcune osterie e trattorie ammettono un cane piccolo e tranquillo dentro, a discrezione del gestore. Non è mai garantito, telefona prima se devi sederti dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Bologna?",
+          "a": "Prima è più tranquillo e più fresco per le zampe sulla pietra dei portici in estate. I portici di Bologna danno anche ombra e riparo, comodi con un cane sotto la pioggia o il caldo."
         }
       ]
     },

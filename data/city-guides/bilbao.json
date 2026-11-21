@@ -3,7 +3,7 @@
   "name": "Bilbao",
   "country": "Spain",
   "flag": "🇪🇸",
-  "lastUpdated": "2026-04-21",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Bilbao",
@@ -145,44 +145,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Are dogs allowed inside restaurants and pintxos bars in Bilbao?",
-          "a": "Yes, many are. Basque Country Tourism officially lists 13+ Bilbao venues that welcome all dog sizes indoors. Look for the dog-friendly certification sticker on the door, or check the official Basque tourism dog guide before visiting."
+          "q": "Are Bilbao's restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes, as across Spain a calm leashed dog is welcome at an outdoor table, especially around the Casco Viejo old town and the riverside Abando. Indoors is far less common. Confirm with the venue when you book."
         },
         {
-          "q": "Which area of Bilbao has the most dog-friendly restaurants?",
-          "a": "Heros Kalea in the Abando district and the Nervión riverside (Abandoibarra) have the highest density of dog-friendly dining. The Casco Viejo is also good for terrace spots near the river."
+          "q": "Where is best to eat with a dog in Bilbao?",
+          "a": "The terraces around the Casco Viejo old town and the riverside Abando are the easiest places to find an outdoor table that suits a dog, and they put you in the heart of the city."
         },
         {
-          "q": "Do pintxos bars in Bilbao serve water for dogs?",
-          "a": "Many do, especially if you ask. 'Agua para el perro, por favor' will get you a bowl in most places. The culture is relaxed and staff are accustomed to dogs accompanying their owners."
+          "q": "Can my dog come inside a restaurant in Bilbao?",
+          "a": "Usually not; Spanish restaurants generally keep dogs on the outdoor terrace for food-hygiene reasons. In cold or wet weather, call ahead, as a few places allow a small, calm dog indoors."
+        },
+        {
+          "q": "Best time to dine with a dog in Bilbao?",
+          "a": "Earlier is calmer, and in summer cooler for paws on stone. Spanish terraces fill late, so an earlier table gives your dog more space and a quieter setting."
         }
       ],
       "faqsFr": [
         {
-          "q": "Les chiens sont-ils admis dans les restaurants et bars à pintxos de Bilbao ?",
-          "a": "Oui, beaucoup l'acceptent. L'office du tourisme du Pays Basque liste officiellement 13+ établissements à Bilbao qui accueillent les chiens de toutes tailles en intérieur. Cherchez l'autocollant dog-friendly sur la porte ou consultez le guide canin officiel avant de partir."
+          "q": "Les restaurants de Bilbao acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: comme partout en Espagne, un chien calme en laisse est bienvenu en extérieur, surtout autour de le Casco Viejo et les quais d'Abando. En salle, c'est bien plus rare. Confirmez à la réservation."
         },
         {
-          "q": "Quel quartier de Bilbao a le plus de restaurants dog-friendly ?",
-          "a": "Heros Kalea dans le quartier Abando et les berges du Nervión (Abandoibarra) ont la plus forte densité de restaurants dog-friendly. Le Casco Viejo est aussi intéressant pour les terrasses près du fleuve."
+          "q": "Où manger avec un chien à Bilbao?",
+          "a": "Les terrasses autour de le Casco Viejo et les quais d'Abando sont les plus faciles pour une table en extérieur adaptée à un chien, au cœur de la ville."
         },
         {
-          "q": "Les bars à pintxos de Bilbao servent-ils de l'eau pour les chiens ?",
-          "a": "Beaucoup oui, surtout si vous demandez. 'Agua para el perro, por favor' vous obtiendra une gamelle dans la plupart des endroits. La culture est détendue et le personnel est habitué aux chiens."
+          "q": "Mon chien peut-il entrer dans un restaurant à Bilbao?",
+          "a": "En général non; les restaurants espagnols gardent les chiens en terrasse pour l'hygiène. Par temps froid ou pluvieux, appelez à l'avance: quelques lieux acceptent un petit chien calme en salle."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Bilbao?",
+          "a": "Plus tôt, c'est plus calme et, en été, plus frais pour les coussinets sur la pierre. Les terrasses espagnoles se remplissent tard, une table plus tôt offre plus d'espace."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Se admiten perros dentro de los restaurantes y bares de pintxos de Bilbao?",
-          "a": "Sí, muchos los aceptan. Turismo del País Vasco lista oficialmente más de 13 establecimientos en Bilbao que admiten perros de todos los tamaños en interior. Busca el adhesivo dog-friendly en la puerta o consulta la guía canina oficial antes de tu visita."
+          "q": "¿Los restaurantes de Bilbao admiten perros?",
+          "a": "En las terrazas normalmente sí: como en toda España, un perro tranquilo con correa es bienvenido al aire libre, sobre todo alrededor de el Casco Viejo y la ría de Abando. En el interior es mucho menos habitual. Confírmalo al reservar."
         },
         {
-          "q": "¿Qué zona de Bilbao tiene más restaurantes dog-friendly?",
-          "a": "Heros Kalea en el barrio de Abando y las orillas del Nervión (Abandoibarra) tienen la mayor densidad de restaurantes dog-friendly. El Casco Viejo también es bueno para terrazas cerca del río."
+          "q": "¿Dónde comer con perro en Bilbao?",
+          "a": "Las terrazas alrededor de el Casco Viejo y la ría de Abando son lo más fácil para una mesa al aire libre que venga bien a un perro, y te sitúan en el corazón de la ciudad."
         },
         {
-          "q": "¿Los bares de pintxos de Bilbao sirven agua para perros?",
-          "a": "Muchos sí, especialmente si lo pides. 'Agua para el perro, por favor' te conseguirá un cuenco en la mayoría de los sitios. El ambiente es relajado y el personal está acostumbrado a ver perros con sus dueños."
+          "q": "¿Puede entrar mi perro en un restaurante de Bilbao?",
+          "a": "Normalmente no; los restaurantes españoles suelen mantener a los perros en la terraza por higiene. Con frío o lluvia, llama antes: algunos sitios admiten un perro pequeño y tranquilo dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Bilbao?",
+          "a": "Pronto es más tranquilo y, en verano, más fresco para las almohadillas sobre la piedra. Las terrazas españolas se llenan tarde, una mesa más temprana da más espacio."
         }
       ],
       "titlePt": "Restaurantes pet-friendly em Bilbao",
@@ -194,16 +206,20 @@
       ],
       "faqsPt": [
         {
-          "q": "Se admitem cães dentro dois restaurantes e bares de pintxos de Bilbao?",
-          "a": "Sí, muitos os aceitam. Turismo do País Vasco lista oficialmente mais de 13 establecimientos en Bilbao que admitem cães de todos os tamanhos en interior. Busca o adhesivo pet-friendly na puerta o consulta a guía canina oficial antes de tu visita."
+          "q": "Os restaurantes de Bilbao aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: como em toda a Espanha, um cão calmo com trela é bem-vindo ao ar livre, sobretudo à volta de o Casco Viejo e a ria de Abando. No interior é muito menos comum. Confirme ao reservar."
         },
         {
-          "q": "Qué zona de Bilbao tem mais restaurantes pet-friendly?",
-          "a": "Heros Kalea no bairro de Abando e as margens do Nervión (Abandoibarra) têm a mayor densidad de restaurantes pet-friendly. O Casco Viejo também é bueno para esplanadas cerca do rio."
+          "q": "Onde comer com cão em Bilbao?",
+          "a": "As esplanadas à volta de o Casco Viejo e a ria de Abando são o mais fácil para uma mesa ao ar livre adequada a um cão, e colocam-no no coração da cidade."
         },
         {
-          "q": "Os bares de pintxos de Bilbao sirven água para cães?",
-          "a": "Muitos sim, sobretudo se pedir. «Agua para el perro, por favor» costuma render-lhe uma taça na maioria dos sítios. O ambiente é descontraído e o pessoal encontra-se habituado a ver cães a acompanhar os donos."
+          "q": "O meu cão pode entrar num restaurante em Bilbao?",
+          "a": "Normalmente não; os restaurantes espanhóis costumam manter os cães na esplanada por higiene. Com frio ou chuva, ligue antes: alguns locais admitem um cão pequeno e calmo lá dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Bilbao?",
+          "a": "Cedo é mais tranquilo e, no verão, mais fresco para as patas na pedra. As esplanadas espanholas enchem tarde, uma mesa mais cedo dá mais espaço."
         }
       ],
       "titleDe": "Hundefreundliche Restaurants in Bilbao",
@@ -214,44 +230,56 @@
       "introIt": "La cultura dei pintxos di Bilbao è straordinariamente pet-friendly, l'ente del turismo basco elenca ufficialmente più di una dozzina di locali a Bilbao che accolgono cani di ogni taglia all'interno. Il quartiere intorno ad Abando e la riva del Nervión hanno la concentrazione più alta di indirizzi davvero pet-friendly, dove un cane ben educato è normale quanto il txakoli della sera.",
       "faqsDe": [
         {
-          "q": "Sind Hunde in Restaurants und Pintxos-Bars in Bilbao erlaubt?",
-          "a": "Ja, viele erlauben das. Das Fremdenverkehrsamt des Baskenlandes listet offiziell über 13 Lokale in Bilbao, die Hunde jeder Größe im Innenbereich willkommen heißen. Achten Sie auf den Aufkleber mit der Hundefreundlichkeits-Zertifizierung an der Tür oder prüfen Sie vor dem Besuch den offiziellen baskischen Hundereiseführer."
+          "q": "Sind die Restaurants von Bilbao hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: wie überall in Spanien ist ein ruhiger angeleinter Hund im Freien willkommen, vor allem rund um die Altstadt Casco Viejo und das Flussufer Abando. Im Innenraum deutlich seltener. Bestätige es bei der Reservierung."
         },
         {
-          "q": "In welchem Viertel Bilbaos gibt es die meisten hundefreundlichen Restaurants?",
-          "a": "Die Heros Kalea im Stadtteil Abando und das Nervión-Flussufer (Abandoibarra) weisen die höchste Dichte an hundefreundlicher Gastronomie auf. Auch die Casco Viejo eignet sich gut für Terrassenplätze in Flussnähe."
+          "q": "Wo isst man in Bilbao am besten mit Hund?",
+          "a": "Die Terrassen rund um die Altstadt Casco Viejo und das Flussufer Abando sind am einfachsten für einen Außentisch mit Hund und setzen dich mitten in die Stadt."
         },
         {
-          "q": "Servieren Pintxos-Bars in Bilbao Wasser für Hunde?",
-          "a": "Viele tun das, besonders wenn man danach fragt. 'Agua para el perro, por favor' bringt Ihnen an den meisten Orten einen Napf. Die Kultur ist entspannt, und das Personal ist es gewohnt, dass Hunde ihre Besitzer begleiten."
+          "q": "Darf mein Hund in Bilbao mit ins Restaurant?",
+          "a": "Meist nicht; spanische Restaurants halten Hunde aus Hygienegründen auf der Terrasse. Bei Kälte oder Regen ruf vorher an: einige Orte lassen einen kleinen ruhigen Hund hinein."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Bilbao?",
+          "a": "Früher ist ruhiger und im Sommer kühler für die Pfoten auf dem Stein. Spanische Terrassen füllen sich spät, ein früherer Tisch gibt mehr Platz."
         }
       ],
       "faqsNl": [
         {
-          "q": "Zijn honden toegestaan in restaurants en pintxosbars in Bilbao?",
-          "a": "Ja, veel staan dat toe. Het Baskische toeristenbureau vermeldt officieel meer dan 13 zaken in Bilbao die honden van elk formaat binnen welkom heten. Let op de sticker met de hondvriendelijkheidscertificering bij de deur, of check voor je bezoek de officiële Baskische hondenreisgids."
+          "q": "Zijn de restaurants van Bilbao hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: zoals overal in Spanje is een rustige aangelijnde hond buiten welkom, vooral rond de oude stad Casco Viejo en de rivieroever Abando. Binnen veel minder gebruikelijk. Bevestig het bij het reserveren."
         },
         {
-          "q": "In welke wijk van Bilbao vind je de meeste hondvriendelijke restaurants?",
-          "a": "De Heros Kalea in de wijk Abando en de oever van de Nervión (Abandoibarra) hebben de hoogste dichtheid aan hondvriendelijke horeca. Ook de Casco Viejo is goed geschikt voor terrasplekken dicht bij de rivier."
+          "q": "Waar kun je het best met een hond eten in Bilbao?",
+          "a": "De terrassen rond de oude stad Casco Viejo en de rivieroever Abando zijn het makkelijkst voor een buitentafel met hond, en zetten je midden in de stad."
         },
         {
-          "q": "Zetten pintxosbars in Bilbao water neer voor honden?",
-          "a": "Veel doen dat, zeker als je ernaar vraagt. 'Agua para el perro, por favor' levert je op de meeste plekken een bakje op. De cultuur is relaxed, en het personeel is eraan gewend dat honden hun baasjes vergezellen."
+          "q": "Mag mijn hond binnen in een restaurant in Bilbao?",
+          "a": "Meestal niet; Spaanse restaurants houden honden om hygiëne buiten op het terras. Bij kou of regen bel vooraf: enkele plekken laten een kleine, rustige hond binnen."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Bilbao?",
+          "a": "Vroeger is rustiger en in de zomer koeler voor de pootjes op steen. Spaanse terrassen lopen laat vol, een vroegere tafel geeft meer ruimte."
         }
       ],
       "faqsIt": [
         {
-          "q": "I cani sono ammessi nei ristoranti e nei bar di pintxos a Bilbao?",
-          "a": "Sì, molti lo permettono. L'ente del turismo basco elenca ufficialmente più di 13 locali a Bilbao che accolgono cani di ogni taglia all'interno. Cerca l'adesivo con la certificazione pet-friendly sulla porta, oppure consulta prima della visita la guida ufficiale basca ai viaggi con cane."
+          "q": "I ristoranti di Bilbao accettano i cani?",
+          "a": "In terrazza di solito sì: come in tutta la Spagna, un cane tranquillo al guinzaglio è benvenuto all'aperto, soprattutto intorno a il Casco Viejo e il lungofiume di Abando. All'interno molto meno comune. Conferma al momento della prenotazione."
         },
         {
-          "q": "In quale quartiere di Bilbao trovo più ristoranti pet-friendly?",
-          "a": "La Heros Kalea nel quartiere di Abando e la riva del Nervión (Abandoibarra) hanno la densità più alta di locali pet-friendly. Anche la Casco Viejo è ottima per i tavoli all'aperto vicino al fiume."
+          "q": "Dove mangiare con un cane a Bilbao?",
+          "a": "Le terrazze intorno a il Casco Viejo e il lungofiume di Abando sono le più facili per un tavolo all'aperto con un cane, e ti mettono nel cuore della città."
         },
         {
-          "q": "I bar di pintxos a Bilbao mettono a disposizione acqua per i cani?",
-          "a": "Molti lo fanno, soprattutto se lo chiedi. 'Agua para el perro, por favor' ti procura una ciotola nella maggior parte dei locali. La cultura è rilassata, e il personale è abituato ai cani al fianco dei loro padroni."
+          "q": "Il mio cane può entrare in un ristorante a Bilbao?",
+          "a": "Di solito no; i ristoranti spagnoli tengono i cani in terrazza per igiene. Col freddo o la pioggia telefona prima: alcuni locali ammettono un cane piccolo e tranquillo dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Bilbao?",
+          "a": "Prima è più tranquillo e, d'estate, più fresco per le zampe sulla pietra. Le terrazze spagnole si riempiono tardi, un tavolo più presto dà più spazio."
         }
       ]
     },

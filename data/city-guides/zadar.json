@@ -3,7 +3,7 @@
   "name": "Zadar",
   "country": "Croatia",
   "flag": "🇭🇷",
-  "lastUpdated": "2026-05-26",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Zadar",
@@ -469,9 +469,132 @@
       "introDe": "Zadar liegt an der warmen dalmatinischen Küste mit mehreren offiziell ausgewiesenen Hundestränden (plaža za pse) innerhalb der Stadtgrenzen und einer ausgeprägten Hundestrand-Kultur in der gesamten Gespanschaft Zadar. Das kroatische Gesetz verbietet Hunden im Sommer (15. Mai bis 15. September) den Zugang zu den meisten öffentlichen Badestränden ohne ausdrückliche Beschilderung, doch offiziell ausgewiesene Hundestrände sind ganzjährig geöffnet, und hundefreundliche Inseln sowie Strände der Gespanschaft liegen in Tagesausflugsreichweite.",
       "introNl": "Zadar ligt aan de warme Dalmatische kust met meerdere officieel aangewezen hondenstranden (plaža za pse) binnen de stadsgrenzen en een uitgesproken hondenstrandcultuur in de hele regio Zadar. De Kroatische wet verbiedt honden in de zomer (15 mei tot 15 september) op de meeste openbare zwemstranden zonder uitdrukkelijke bebording, maar officieel aangewezen hondenstranden zijn het hele jaar open, en hondvriendelijke eilanden en regionale stranden liggen binnen dagtripafstand.",
       "introIt": "Zadar si affaccia sulla calda costa dalmata con diverse spiagge per cani ufficialmente designate (plaža za pse) entro i confini cittadini e una vera cultura della spiaggia per cani in tutta la regione di Zadar. La legge croata vieta i cani in estate (dal 15 maggio al 15 settembre) sulla maggior parte delle spiagge pubbliche balneabili senza cartelli espliciti, ma le spiagge per cani ufficialmente designate restano aperte tutto l'anno, e isole e spiagge regionali pet-friendly sono raggiungibili in giornata.",
-      "faqsDe": [],
-      "faqsNl": [],
-      "faqsIt": []
+      "faqsDe": [
+        {
+          "q": "Gibt es in Zadar einen Hundestrand?",
+          "a": "Ja. Zadar has the Kažin dog beach and the Punta Bajlo dog-tolerated zone, alongside the city beach at Borik. Das sind markierte oder eigens eingerichtete Bereiche, in denen Hunde schwimmen dürfen, die verlässliche Option, da an organisierten Stränden und in abgesperrten Badezonen Hunde in der Saison meist nicht erlaubt sind."
+        },
+        {
+          "q": "Darf mein Hund in Zadar im Meer schwimmen?",
+          "a": "An den eigenen Hundestränden ja. Anderswo werden Hunde im Sommer von den organisierten Stränden und Liegen ferngehalten: nutze die Hundestrände oder ruhige Felsabschnitte außerhalb der bewirtschafteten Zonen, an der Leine."
+        },
+        {
+          "q": "Regeln an den Hundestränden von Zadar?",
+          "a": "Halte den Hund bis zum Hundebadebereich an der Leine, räume auf, bring Wasser und Schatten, und prüfe bei der Ankunft den Aushang jedes Strandes: Zugang und eine mögliche kleine Gebühr werden lokal festgelegt und können je Saison wechseln."
+        },
+        {
+          "q": "Wann besucht man einen Hundestrand bei Zadar?",
+          "a": "Früh morgens oder am späten Nachmittag im Sommer, gegen Hitze auf Fels und Sand und die Mittagsmenge. Außerhalb der Saison ist die Küste für einen Hund viel entspannter."
+        }
+      ],
+      "faqsNl": [
+        {
+          "q": "Is er een hondenstrand in Zadar?",
+          "a": "Ja. Zadar has the Kažin dog beach and the Punta Bajlo dog-tolerated zone, alongside the city beach at Borik. Dit zijn gemarkeerde of speciale zones waar honden mogen zwemmen, de betrouwbare optie, want op georganiseerde stranden en in afgezette badzones zijn honden in het seizoen meestal niet toegestaan."
+        },
+        {
+          "q": "Mag mijn hond zwemmen in zee bij Zadar?",
+          "a": "Op de speciale hondenstranden wel. Elders worden honden in de zomer weggehouden van de georganiseerde stranden en ligbedden: gebruik de hondenstranden of rustige rotsige stukken buiten de beheerde zones, aangelijnd."
+        },
+        {
+          "q": "Regels op de hondenstranden van Zadar?",
+          "a": "Houd de hond aangelijnd tot de hondenzwemzone, ruim op, neem water en schaduw mee, en bekijk bij aankomst het bord van elk strand: toegang en een mogelijk klein toeslagje worden lokaal bepaald en kunnen per seizoen veranderen."
+        },
+        {
+          "q": "Wanneer een hondenstrand bezoeken bij Zadar?",
+          "a": "Vroeg in de ochtend of laat in de middag in de zomer, tegen de hitte op rots en zand en de middagdrukte. Buiten het seizoen is de kust veel ontspannener voor een hond."
+        }
+      ],
+      "faqsIt": [
+        {
+          "q": "C'è una spiaggia per cani a Zadar?",
+          "a": "Sì. Zadar has the Kažin dog beach and the Punta Bajlo dog-tolerated zone, alongside the city beach at Borik. Sono aree segnalate o dedicate dove i cani possono nuotare, l'opzione affidabile, perché sulle spiagge organizzate e nelle zone balneari transennate i cani di solito non sono ammessi in stagione."
+        },
+        {
+          "q": "Il mio cane può nuotare in mare a Zadar?",
+          "a": "Nelle spiagge per cani dedicate sì. Altrove i cani vengono tenuti fuori dalle spiagge organizzate e dai lettini in estate: usa le spiagge per cani o i tratti rocciosi tranquilli fuori dalle zone gestite, al guinzaglio."
+        },
+        {
+          "q": "Regole nelle spiagge per cani di Zadar?",
+          "a": "Tieni il cane al guinzaglio fino all'area di balneazione per cani, raccogli, porta acqua e ombra, e verifica all'arrivo l'avviso di ogni spiaggia: l'accesso e un eventuale piccolo supplemento sono stabiliti localmente e possono cambiare per stagione."
+        },
+        {
+          "q": "Quando visitare una spiaggia per cani vicino a Zadar?",
+          "a": "Al mattino presto o nel tardo pomeriggio in estate, per evitare il caldo su roccia e sabbia e la folla di mezzogiorno. Fuori stagione la costa è molto più rilassata per un cane."
+        }
+      ],
+      "faqsEn": [
+        {
+          "q": "Is there a dog beach in Zadar?",
+          "a": "Yes. Zadar has the Kažin dog beach and the Punta Bajlo dog-tolerated zone, alongside the city beach at Borik. These are marked or dedicated areas where dogs may swim, the reliable option, since on organised beaches and in roped-off bathing zones dogs are usually not allowed in season."
+        },
+        {
+          "q": "Can my dog swim in the sea at Zadar?",
+          "a": "At the dedicated dog beaches, yes. Elsewhere, dogs are generally kept off the organised beaches and loungers in summer, so use the dog beaches or quiet rocky stretches outside the managed zones, on a leash."
+        },
+        {
+          "q": "Any rules at the Zadar dog beaches?",
+          "a": "Keep your dog leashed until the dog-swim area, pick up, bring water and shade, and check each beach's own notice on arrival, as access and any small fee are set locally and can change by season."
+        },
+        {
+          "q": "When is best to visit a dog beach near Zadar?",
+          "a": "Early morning or late afternoon in summer, to avoid the heat on rock and sand and the midday crowds. Out of season the wider coast is far more relaxed for a dog."
+        }
+      ],
+      "faqsFr": [
+        {
+          "q": "Y a-t-il une plage pour chiens à Zadar?",
+          "a": "Oui. Zadar has the Kažin dog beach and the Punta Bajlo dog-tolerated zone, alongside the city beach at Borik. Ce sont des espaces balisés ou dédiés où les chiens peuvent nager, l'option fiable, car sur les plages organisées et dans les zones de baignade délimitées les chiens ne sont en général pas admis en saison."
+        },
+        {
+          "q": "Mon chien peut-il se baigner à Zadar?",
+          "a": "Aux plages pour chiens dédiées, oui. Ailleurs, les chiens sont en général tenus à l'écart des plages organisées et des transats en été: utilisez les plages canines ou les portions rocheuses calmes hors des zones aménagées, en laisse."
+        },
+        {
+          "q": "Des règles aux plages canines de Zadar?",
+          "a": "Gardez le chien en laisse jusqu'à la zone de baignade canine, ramassez, emportez eau et ombre, et vérifiez l'affichage propre à chaque plage à l'arrivée: l'accès et un éventuel petit supplément sont fixés localement et peuvent changer selon la saison."
+        },
+        {
+          "q": "Quand visiter une plage canine près de Zadar?",
+          "a": "Tôt le matin ou en fin d'après-midi l'été, pour éviter la chaleur sur la roche et le sable et la foule de midi. Hors saison, le littoral est bien plus détendu pour un chien."
+        }
+      ],
+      "faqsEs": [
+        {
+          "q": "¿Hay una playa para perros en Zadar?",
+          "a": "Sí. Zadar has the Kažin dog beach and the Punta Bajlo dog-tolerated zone, alongside the city beach at Borik. Son zonas señalizadas o dedicadas donde los perros pueden nadar, la opción fiable, ya que en las playas organizadas y en las zonas de baño acotadas los perros no suelen admitirse en temporada."
+        },
+        {
+          "q": "¿Puede mi perro bañarse en el mar en Zadar?",
+          "a": "En las playas caninas dedicadas, sí. En otros sitios, los perros se mantienen fuera de las playas organizadas y las hamacas en verano: usa las playas caninas o los tramos rocosos tranquilos fuera de las zonas gestionadas, con correa."
+        },
+        {
+          "q": "¿Alguna norma en las playas caninas de Zadar?",
+          "a": "Mantén al perro con correa hasta la zona de baño canina, recoge, lleva agua y sombra, y mira el cartel de cada playa al llegar: el acceso y un posible pequeño suplemento se fijan localmente y pueden cambiar por temporada."
+        },
+        {
+          "q": "¿Cuándo visitar una playa canina cerca de Zadar?",
+          "a": "A primera o última hora en verano, para evitar el calor en roca y arena y la gente del mediodía. Fuera de temporada, el litoral es mucho más relajado para un perro."
+        }
+      ],
+      "faqsPt": [
+        {
+          "q": "Há uma praia para cães em Zadar?",
+          "a": "Sim. Zadar has the Kažin dog beach and the Punta Bajlo dog-tolerated zone, alongside the city beach at Borik. São zonas sinalizadas ou dedicadas onde os cães podem nadar, a opção fiável, pois nas praias organizadas e nas zonas de banho delimitadas os cães em geral não são admitidos na época."
+        },
+        {
+          "q": "O meu cão pode nadar no mar em Zadar?",
+          "a": "Nas praias caninas dedicadas, sim. Noutros locais, os cães ficam fora das praias organizadas e das espreguiçadeiras no verão: use as praias caninas ou os troços rochosos tranquilos fora das zonas geridas, com trela."
+        },
+        {
+          "q": "Alguma regra nas praias caninas de Zadar?",
+          "a": "Mantenha o cão com trela até à zona de banho canina, recolha, leve água e sombra, e veja o aviso de cada praia à chegada: o acesso e um possível pequeno suplemento são definidos localmente e podem mudar por época."
+        },
+        {
+          "q": "Quando visitar uma praia canina perto de Zadar?",
+          "a": "De manhã cedo ou ao fim da tarde no verão, para evitar o calor na rocha e areia e a multidão do meio-dia. Fora de época, o litoral é muito mais descontraído para um cão."
+        }
+      ]
     },
     "vets": {
       "titleEn": "Emergency Vet in Zadar, Hospitals & Veterinary Clinics",

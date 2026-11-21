@@ -3,7 +3,7 @@
   "name": "Makarska",
   "country": "Croatia",
   "flag": "🇭🇷",
-  "lastUpdated": "2026-06-19",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Makarska",
@@ -746,41 +746,73 @@
       "faqsEn": [
         {
           "q": "Is there a dog beach in Makarska?",
-          "a": "Yes. Cvitačka, about 2 km south of the centre toward Tučepi, is Makarska's official dog beach. It is a pine-shaded pebble bay where dogs can run and swim freely off-leash, with a café and public facilities nearby."
+          "a": "Yes. Makarska has the dedicated Cvitačka dog beach (Plaža Cvitačka), with the rocky Osejava shoreline nearby for quieter swims. These are marked or dedicated areas where dogs may swim, the reliable option, since on organised beaches and in roped-off bathing zones dogs are usually not allowed in season."
         },
         {
-          "q": "Can dogs go on the main Makarska town beaches in summer?",
-          "a": "Generally not during the peak swimming season. The town's central beaches restrict dogs in high summer, so use the dedicated Cvitačka dog beach instead. Pebble beaches heat up fast, so bring water and seek the pine shade."
+          "q": "Can my dog swim in the sea at Makarska?",
+          "a": "At the dedicated dog beaches, yes. Elsewhere, dogs are generally kept off the organised beaches and loungers in summer, so use the dog beaches or quiet rocky stretches outside the managed zones, on a leash."
+        },
+        {
+          "q": "Any rules at the Makarska dog beaches?",
+          "a": "Keep your dog leashed until the dog-swim area, pick up, bring water and shade, and check each beach's own notice on arrival, as access and any small fee are set locally and can change by season."
+        },
+        {
+          "q": "When is best to visit a dog beach near Makarska?",
+          "a": "Early morning or late afternoon in summer, to avoid the heat on rock and sand and the midday crowds. Out of season the wider coast is far more relaxed for a dog."
         }
       ],
       "faqsFr": [
         {
-          "q": "Y a-t-il une plage pour chiens à Makarska ?",
-          "a": "Oui. Cvitačka, à environ 2 km au sud du centre vers Tučepi, est la plage canine officielle de Makarska. C'est une baie de galets ombragée par les pins, où les chiens peuvent courir et nager librement sans laisse, avec un café et des installations publiques à proximité."
+          "q": "Y a-t-il une plage pour chiens à Makarska?",
+          "a": "Oui. Makarska has the dedicated Cvitačka dog beach (Plaža Cvitačka), with the rocky Osejava shoreline nearby for quieter swims. Ce sont des espaces balisés ou dédiés où les chiens peuvent nager, l'option fiable, car sur les plages organisées et dans les zones de baignade délimitées les chiens ne sont en général pas admis en saison."
         },
         {
-          "q": "Les chiens sont-ils admis sur les plages urbaines de Makarska en été ?",
-          "a": "En général non pendant la haute saison de baignade. Les plages centrales de la ville restreignent les chiens en plein été, alors utilisez plutôt la plage canine dédiée de Cvitačka. Les plages de galets chauffent vite, alors emportez de l'eau et cherchez l'ombre des pins."
+          "q": "Mon chien peut-il se baigner à Makarska?",
+          "a": "Aux plages pour chiens dédiées, oui. Ailleurs, les chiens sont en général tenus à l'écart des plages organisées et des transats en été: utilisez les plages canines ou les portions rocheuses calmes hors des zones aménagées, en laisse."
+        },
+        {
+          "q": "Des règles aux plages canines de Makarska?",
+          "a": "Gardez le chien en laisse jusqu'à la zone de baignade canine, ramassez, emportez eau et ombre, et vérifiez l'affichage propre à chaque plage à l'arrivée: l'accès et un éventuel petit supplément sont fixés localement et peuvent changer selon la saison."
+        },
+        {
+          "q": "Quand visiter une plage canine près de Makarska?",
+          "a": "Tôt le matin ou en fin d'après-midi l'été, pour éviter la chaleur sur la roche et le sable et la foule de midi. Hors saison, le littoral est bien plus détendu pour un chien."
         }
       ],
       "faqsEs": [
         {
           "q": "¿Hay una playa para perros en Makarska?",
-          "a": "Sí. Cvitačka, a unos 2 km al sur del centro hacia Tučepi, es la playa canina oficial de Makarska. Es una bahía de guijarros con sombra de pinos donde los perros pueden correr y nadar libremente sin correa, con un café e instalaciones públicas cerca."
+          "a": "Sí. Makarska has the dedicated Cvitačka dog beach (Plaža Cvitačka), with the rocky Osejava shoreline nearby for quieter swims. Son zonas señalizadas o dedicadas donde los perros pueden nadar, la opción fiable, ya que en las playas organizadas y en las zonas de baño acotadas los perros no suelen admitirse en temporada."
         },
         {
-          "q": "¿Pueden los perros ir a las playas urbanas de Makarska en verano?",
-          "a": "Por lo general no durante la temporada alta de baño. Las playas centrales de la ciudad restringen a los perros en pleno verano, así que usa la playa canina dedicada de Cvitačka. Las playas de guijarros se calientan rápido, así que lleva agua y busca la sombra de los pinos."
+          "q": "¿Puede mi perro bañarse en el mar en Makarska?",
+          "a": "En las playas caninas dedicadas, sí. En otros sitios, los perros se mantienen fuera de las playas organizadas y las hamacas en verano: usa las playas caninas o los tramos rocosos tranquilos fuera de las zonas gestionadas, con correa."
+        },
+        {
+          "q": "¿Alguna norma en las playas caninas de Makarska?",
+          "a": "Mantén al perro con correa hasta la zona de baño canina, recoge, lleva agua y sombra, y mira el cartel de cada playa al llegar: el acceso y un posible pequeño suplemento se fijan localmente y pueden cambiar por temporada."
+        },
+        {
+          "q": "¿Cuándo visitar una playa canina cerca de Makarska?",
+          "a": "A primera o última hora en verano, para evitar el calor en roca y arena y la gente del mediodía. Fuera de temporada, el litoral es mucho más relajado para un perro."
         }
       ],
       "faqsPt": [
         {
           "q": "Há uma praia para cães em Makarska?",
-          "a": "Sim. Cvitačka, a cerca de 2 km a sul do centro em direção a Tučepi, é a praia canina oficial de Makarska. É uma baía de calhau sombreada por pinheiros onde os cães podem correr e nadar livremente sem trela, com um café e instalações públicas por perto."
+          "a": "Sim. Makarska has the dedicated Cvitačka dog beach (Plaža Cvitačka), with the rocky Osejava shoreline nearby for quieter swims. São zonas sinalizadas ou dedicadas onde os cães podem nadar, a opção fiável, pois nas praias organizadas e nas zonas de banho delimitadas os cães em geral não são admitidos na época."
         },
         {
-          "q": "Os cães podem ir às praias urbanas de Makarska no verão?",
-          "a": "Geralmente não durante a época alta de banhos. As praias centrais da cidade restringem os cães no pleno verão, por isso use a praia canina dedicada de Cvitačka. As praias de calhau aquecem depressa, por isso leve água e procure a sombra dos pinheiros."
+          "q": "O meu cão pode nadar no mar em Makarska?",
+          "a": "Nas praias caninas dedicadas, sim. Noutros locais, os cães ficam fora das praias organizadas e das espreguiçadeiras no verão: use as praias caninas ou os troços rochosos tranquilos fora das zonas geridas, com trela."
+        },
+        {
+          "q": "Alguma regra nas praias caninas de Makarska?",
+          "a": "Mantenha o cão com trela até à zona de banho canina, recolha, leve água e sombra, e veja o aviso de cada praia à chegada: o acesso e um possível pequeno suplemento são definidos localmente e podem mudar por época."
+        },
+        {
+          "q": "Quando visitar uma praia canina perto de Makarska?",
+          "a": "De manhã cedo ou ao fim da tarde no verão, para evitar o calor na rocha e areia e a multidão do meio-dia. Fora de época, o litoral é muito mais descontraído para um cão."
         }
       ],
       "titleDe": "Hundefreundliche Strände in Makarska",
@@ -791,32 +823,56 @@
       "introIt": "La spiaggia principale per i proprietari di cani a Makarska è Cvitačka, una spiaggia ufficiale per cani a circa 2 km a sud del centro, dove i cani possono nuotare e correre liberi nel limpido mare Adriatico. Le spiagge croate sono di ciottoli e ghiaia invece che di sabbia, il che le mantiene più pulite ma le rende calde, e una pineta dietro Cvitačka offre ombra importante. Sulle spiagge cittadine regolari i cani non sono generalmente ammessi in alta stagione, quindi la spiaggia dedicata è la scelta più sicura.",
       "faqsDe": [
         {
-          "q": "Gibt es einen Hundestrand in Makarska?",
-          "a": "Ja. Cvitačka, etwa 2 km südlich des Zentrums Richtung Tučepi, ist Makarskas offizieller Hundestrand. Es ist eine pinienbeschattete Kiesbucht, in der Hunde frei ohne Leine laufen und schwimmen können, mit einem Café und öffentlichen Einrichtungen in der Nähe."
+          "q": "Gibt es in Makarska einen Hundestrand?",
+          "a": "Ja. Makarska has the dedicated Cvitačka dog beach (Plaža Cvitačka), with the rocky Osejava shoreline nearby for quieter swims. Das sind markierte oder eigens eingerichtete Bereiche, in denen Hunde schwimmen dürfen, die verlässliche Option, da an organisierten Stränden und in abgesperrten Badezonen Hunde in der Saison meist nicht erlaubt sind."
         },
         {
-          "q": "Können Hunde im Sommer an die zentralen Strände von Makarska?",
-          "a": "In der Hauptbadesaison generell nicht. Die zentralen Strände der Stadt schränken Hunde im Hochsommer ein, nutzen Sie stattdessen den dedizierten Hundestrand Cvitačka. Kiesstrände werden schnell heiß, bringen Sie also Wasser mit und suchen Sie den Pinienschatten auf."
+          "q": "Darf mein Hund in Makarska im Meer schwimmen?",
+          "a": "An den eigenen Hundestränden ja. Anderswo werden Hunde im Sommer von den organisierten Stränden und Liegen ferngehalten: nutze die Hundestrände oder ruhige Felsabschnitte außerhalb der bewirtschafteten Zonen, an der Leine."
+        },
+        {
+          "q": "Regeln an den Hundestränden von Makarska?",
+          "a": "Halte den Hund bis zum Hundebadebereich an der Leine, räume auf, bring Wasser und Schatten, und prüfe bei der Ankunft den Aushang jedes Strandes: Zugang und eine mögliche kleine Gebühr werden lokal festgelegt und können je Saison wechseln."
+        },
+        {
+          "q": "Wann besucht man einen Hundestrand bei Makarska?",
+          "a": "Früh morgens oder am späten Nachmittag im Sommer, gegen Hitze auf Fels und Sand und die Mittagsmenge. Außerhalb der Saison ist die Küste für einen Hund viel entspannter."
         }
       ],
       "faqsNl": [
         {
           "q": "Is er een hondenstrand in Makarska?",
-          "a": "Ja. Cvitačka, ongeveer 2 km ten zuiden van het centrum richting Tučepi, is Makarska's officiële hondenstrand. Het is een door pijnbomen beschaduwde kiezelbaai waar honden vrij zonder lijn kunnen lopen en zwemmen, met een café en openbare voorzieningen in de buurt."
+          "a": "Ja. Makarska has the dedicated Cvitačka dog beach (Plaža Cvitačka), with the rocky Osejava shoreline nearby for quieter swims. Dit zijn gemarkeerde of speciale zones waar honden mogen zwemmen, de betrouwbare optie, want op georganiseerde stranden en in afgezette badzones zijn honden in het seizoen meestal niet toegestaan."
         },
         {
-          "q": "Mogen honden 's zomers naar de centrale stranden van Makarska?",
-          "a": "In het hoogseizoen over het algemeen niet. De centrale stranden van de stad beperken honden in de hoogzomer, gebruik in plaats daarvan het speciale hondenstrand Cvitačka. Kiezelstranden worden snel heet, dus neem water mee en zoek de schaduw van de pijnbomen op."
+          "q": "Mag mijn hond zwemmen in zee bij Makarska?",
+          "a": "Op de speciale hondenstranden wel. Elders worden honden in de zomer weggehouden van de georganiseerde stranden en ligbedden: gebruik de hondenstranden of rustige rotsige stukken buiten de beheerde zones, aangelijnd."
+        },
+        {
+          "q": "Regels op de hondenstranden van Makarska?",
+          "a": "Houd de hond aangelijnd tot de hondenzwemzone, ruim op, neem water en schaduw mee, en bekijk bij aankomst het bord van elk strand: toegang en een mogelijk klein toeslagje worden lokaal bepaald en kunnen per seizoen veranderen."
+        },
+        {
+          "q": "Wanneer een hondenstrand bezoeken bij Makarska?",
+          "a": "Vroeg in de ochtend of laat in de middag in de zomer, tegen de hitte op rots en zand en de middagdrukte. Buiten het seizoen is de kust veel ontspannener voor een hond."
         }
       ],
       "faqsIt": [
         {
           "q": "C'è una spiaggia per cani a Makarska?",
-          "a": "Sì. Cvitačka, a circa 2 km a sud del centro verso Tučepi, è la spiaggia ufficiale per cani di Makarska. È una baia di ciottoli ombreggiata dai pini dove i cani possono correre e nuotare liberi, con un caffè e servizi pubblici nelle vicinanze."
+          "a": "Sì. Makarska has the dedicated Cvitačka dog beach (Plaža Cvitačka), with the rocky Osejava shoreline nearby for quieter swims. Sono aree segnalate o dedicate dove i cani possono nuotare, l'opzione affidabile, perché sulle spiagge organizzate e nelle zone balneari transennate i cani di solito non sono ammessi in stagione."
         },
         {
-          "q": "I cani possono andare sulle spiagge centrali di Makarska d'estate?",
-          "a": "In alta stagione generalmente no. Le spiagge centrali della città limitano i cani in piena estate, usa invece la spiaggia dedicata di Cvitačka. Le spiagge di ciottoli si scaldano in fretta, quindi porta acqua e cerca l'ombra dei pini."
+          "q": "Il mio cane può nuotare in mare a Makarska?",
+          "a": "Nelle spiagge per cani dedicate sì. Altrove i cani vengono tenuti fuori dalle spiagge organizzate e dai lettini in estate: usa le spiagge per cani o i tratti rocciosi tranquilli fuori dalle zone gestite, al guinzaglio."
+        },
+        {
+          "q": "Regole nelle spiagge per cani di Makarska?",
+          "a": "Tieni il cane al guinzaglio fino all'area di balneazione per cani, raccogli, porta acqua e ombra, e verifica all'arrivo l'avviso di ogni spiaggia: l'accesso e un eventuale piccolo supplemento sono stabiliti localmente e possono cambiare per stagione."
+        },
+        {
+          "q": "Quando visitare una spiaggia per cani vicino a Makarska?",
+          "a": "Al mattino presto o nel tardo pomeriggio in estate, per evitare il caldo su roccia e sabbia e la folla di mezzogiorno. Fuori stagione la costa è molto più rilassata per un cane."
         }
       ]
     },

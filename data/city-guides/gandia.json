@@ -940,16 +940,15 @@
       "titleFr": "Vétérinaires d'urgence à Gandía, cliniques et soins animaliers",
       "titleEs": "Veterinario de urgencias en Gandía, clínicas veterinarias y cuidados",
       "titlePt": "Veterinários de urgência em Gandía, clínicas veterinárias e cuidados",
-      "introEn": "Gandía has several well-regarded veterinary clinics, with 24-hour emergency cover available in the city itself. EU-registered pets need a valid EU pet passport with microchip and an up-to-date rabies vaccination to enter Spain; no quarantine applies for compliant EU animals. Save an emergency vet number in your phone before you arrive, and always call ahead.",
-      "introFr": "Gandía dispose de plusieurs cliniques vétérinaires réputées, avec une couverture d'urgence 24h/24 disponible dans la ville même. Les animaux enregistrés dans l'UE ont besoin d'un passeport européen valide avec puce électronique et d'une vaccination antirabique à jour pour entrer en Espagne, aucune quarantaine ne s'applique pour les animaux UE en règle. Enregistrez un numéro d'urgence vétérinaire dans votre téléphone avant d'arriver, et appelez toujours avant de vous déplacer.",
-      "introEs": "Gandía cuenta con varias clínicas veterinarias bien valoradas, con cobertura de urgencias 24 horas disponible en la propia ciudad. Las mascotas registradas en la UE necesitan un pasaporte europeo válido con microchip y una vacunación antirrábica al día para entrar en España; no se aplica cuarentena a los animales de la UE en regla. Guarda un número de urgencias veterinarias en tu teléfono antes de llegar y llama siempre antes de ir.",
-      "introPt": "Gandía conta com várias clínicas veterinárias bem reputadas, com cobertura de urgência 24 horas disponível na própria cidade. Os animais registados na UE precisam de um passaporte europeu válido com microchip e de uma vacinação antirrábica em dia para entrar em Espanha; não se aplica quarentena aos animais da UE em conformidade. Guarde um número de urgência veterinária no telemóvel antes de chegar e ligue sempre antes de se deslocar.",
+      "introEn": "Gandia has a verified 24-hour emergency vet: Clínica Veterinaria Gat i Gos, part of the UNAVETS group, at Carrer del Legionari Bernabeu 9, which runs a round-the-clock service 365 days a year. Bring your pet's EU passport with microchip and rabies record. For routine daytime care there are other general clinics in town, and for a serious case the regional referral hospitals are in Valencia, about an hour north.",
+      "introFr": "Gandia dispose d'un vétérinaire d'urgence 24h/24 vérifié: la Clínica Veterinaria Gat i Gos, du groupe UNAVETS, au Carrer del Legionari Bernabeu 9, qui assure un service permanent 365 jours par an. Emportez le passeport européen de votre animal avec puce et carnet antirabique. Pour les soins de journée, d'autres cliniques généralistes existent en ville, et pour un cas grave les hôpitaux de référence régionaux sont à Valence, à environ une heure au nord.",
+      "introEs": "Gandía cuenta con un veterinario de urgencias 24 horas verificado: la Clínica Veterinaria Gat i Gos, del grupo UNAVETS, en el Carrer del Legionari Bernabeu 9, con servicio permanente los 365 días del año. Lleva el pasaporte europeo de tu mascota con microchip y cartilla antirrábica. Para la atención diurna hay otras clínicas generalistas en la ciudad, y para un caso grave los hospitales de referencia están en Valencia, a aproximadamente una hora al norte.",
+      "introPt": "Gandia tem um veterinário de urgência 24 horas verificado: a Clínica Veterinaria Gat i Gos, do grupo UNAVETS, no Carrer del Legionari Bernabeu 9, com serviço permanente 365 dias por ano. Leve o passaporte europeu do seu animal com microchip e registo antirrábico. Para os cuidados diurnos há outras clínicas generalistas na cidade, e para um caso grave os hospitais de referência ficam em Valência, a cerca de uma hora a norte.",
       "entryRequirements": {
         "euPets": "Valid EU pet passport + microchip + rabies vaccination up to date. No quarantine for compliant EU-registered animals.",
         "nonEuPets": "Animal health certificate, microchip, rabies vaccination and possibly a rabies antibody titer test depending on the country of origin. Check Spanish (MAPA) entry rules before travelling.",
         "emergencyContacts": [
-          "Clínica Veterinaria Gat i Gos (24h emergency line): +34 691 044 450",
-          "Babieca Veterinaria Gandía (24h urgent care): +34 962 876 130"
+          "Clínica Veterinaria Gat i Gos (24h emergency line, 365 days): +34 691 044 450"
         ],
         "euPetsFr": "Passeport animal européen valide, vaccination antirabique à jour, puce électronique. Pas de quarantaine pour les animaux UE en règle.",
         "euPetsEs": "Pasaporte europeo de mascotas válido, vacunación antirrábica al día, microchip. Sin cuarentena para animales de la UE en regla.",
@@ -964,169 +963,179 @@
           "type": "General practice + 24h emergency line",
           "address": "Carrer del Legionari Bernabeu 9, 46702 Gandía",
           "phone": "+34 691 044 450",
-          "hours": "Mon–Fri 09:30–20:00, Sat 09:30–14:00; 24h emergency line outside hours",
-          "hoursFr": "Lun–Ven 09h30–20h00, Sam 09h30–14h00 ; ligne d'urgence 24h/24 hors horaires",
-          "hoursEs": "Lun–Vie 09:30–20:00, Sáb 09:30–14:00; línea de urgencias 24h fuera de horario",
-          "hoursPt": "Seg a sex 09:30-20:00, sáb 09:30-14:00; linha de urgência 24h fora do horário",
-          "englishSpeaking": true,
+          "hours": "24 hours a day, 365 days a year (emergencies); daytime clinic hours for routine visits",
+          "hoursFr": "24h/24, 365 jours par an (urgences); horaires de cabinet en journée pour les visites de routine",
+          "hoursEs": "24 horas al día, 365 días al año (urgencias); horario de clínica en el día para visitas rutinarias",
+          "hoursPt": "24 horas por dia, 365 dias por ano (urgências); horário de clínica durante o dia para visitas de rotina",
           "website": "https://www.unavets.com/gatigos/es/",
-          "description": "A well-established Gandía clinic, part of the UNAVETS group, offering general practice plus digital radiography, ultrasound and in-house lab work. An emergency phone line covers urgent cases outside regular opening hours, every day of the year. A reliable first call for travellers needing either a routine check or out-of-hours help.",
-          "descriptionFr": "Une clinique bien implantée à Gandía, membre du groupe UNAVETS, proposant médecine générale, radiographie numérique, échographie et analyses sur place. Une ligne téléphonique d'urgence couvre les cas urgents en dehors des horaires d'ouverture, tous les jours de l'année. Un premier contact fiable pour les voyageurs ayant besoin d'un contrôle de routine ou d'une aide en dehors des heures ouvrées.",
-          "descriptionEs": "Una clínica bien establecida en Gandía, parte del grupo UNAVETS, que ofrece medicina general más radiografía digital, ecografía y laboratorio propio. Una línea telefónica de urgencias cubre los casos urgentes fuera del horario habitual, todos los días del año. Una primera llamada fiable para viajeros que necesiten una revisión rutinaria o ayuda fuera de horario.",
-          "descriptionPt": "Uma clínica bem estabelecida em Gandía, parte do grupo UNAVETS, que oferece medicina geral além de radiografia digital, ecografia e laboratório próprio. Uma linha telefónica de urgência cobre os casos urgentes fora do horário habitual, todos os dias do ano. Uma primeira chamada fiável para viajantes que precisem de uma verificação de rotina ou de ajuda fora de horas.",
-          "tip": "Save this number before your trip: +34 691 044 450. Call first so they can prepare for an out-of-hours arrival",
-          "tipFr": "Enregistrez ce numéro avant votre voyage : +34 691 044 450. Appelez d'abord pour qu'ils préparent une arrivée hors horaires",
-          "tipEs": "Guarda este número antes del viaje: +34 691 044 450. Llama primero para que puedan preparar una llegada fuera de horario",
-          "tipPt": "Guarde este número antes da viagem: +34 691 044 450. Ligue primeiro para que possam preparar uma chegada fora de horas",
+          "description": "Gandia's round-the-clock emergency vet, part of the UNAVETS group, offering a 24-hour service 365 days a year alongside general medicine, digital x-ray and in-house diagnostics. This is the number to save before you arrive.",
+          "descriptionFr": "Le vétérinaire d'urgence permanent de Gandia, du groupe UNAVETS, avec un service 24h/24 365 jours par an, en plus de la médecine générale, la radiographie numérique et le diagnostic sur place. C'est le numéro à enregistrer avant d'arriver.",
+          "descriptionEs": "El veterinario de urgencias permanente de Gandía, del grupo UNAVETS, con servicio 24 horas los 365 días del año además de medicina general, radiografía digital y diagnóstico propio. Es el número que conviene guardar antes de llegar.",
+          "descriptionPt": "O veterinário de urgência permanente de Gandia, do grupo UNAVETS, com serviço 24 horas 365 dias por ano, além de medicina geral, radiografia digital e diagnóstico próprio. É o número a guardar antes de chegar.",
           "googleMapsUrl": "https://maps.google.com/?q=Clinica+Veterinaria+Gat+i+Gos+Gandia",
           "photo": "",
-          "hoursDe": "Mo–Fr 09:30–20:00 Uhr, Sa 09:30–14:00 Uhr; außerhalb der Öffnungszeiten 24-Stunden-Notfallleitung",
-          "hoursNl": "Ma-vr 09:30-20:00 uur, za 09:30-14:00 uur; buiten openingstijden 24-uurs noodlijn",
-          "hoursIt": "Lun-ven 09:30-20:00, sab 09:30-14:00; linea di emergenza 24h fuori orario",
-          "descriptionDe": "Eine etablierte Klinik in Gandía, Teil der UNAVETS-Gruppe, mit Allgemeinmedizin sowie digitalem Röntgen, Ultraschall und hauseigenem Labor. Eine Notfall-Telefonleitung deckt dringende Fälle außerhalb der regulären Öffnungszeiten das ganze Jahr über ab. Eine verlässliche erste Anlaufstelle für Reisende, die entweder eine Routineuntersuchung oder Hilfe außerhalb der Öffnungszeiten brauchen.",
-          "descriptionNl": "Een gevestigde kliniek in Gandía, onderdeel van de UNAVETS-groep, met algemene diergeneeskunde en digitale röntgen, echografie en een eigen laboratorium. Een noodtelefoonlijn dekt het hele jaar door dringende gevallen buiten de reguliere openingstijden. Een betrouwbaar eerste aanspreekpunt voor reizigers die een routinecontrole of hulp buiten openingstijden nodig hebben.",
-          "descriptionIt": "Una clinica consolidata di Gandía, parte del gruppo UNAVETS, che offre medicina generale oltre a radiografia digitale, ecografia e analisi di laboratorio interne. Una linea telefonica di emergenza copre i casi urgenti fuori dal normale orario di apertura, tutti i giorni dell'anno. Un primo riferimento affidabile per i viaggiatori che hanno bisogno di un controllo di routine o di aiuto fuori orario.",
-          "tipDe": "Diese Nummer vor der Reise speichern: +34 691 044 450. Vorher anrufen, damit man sich auf eine Ankunft außerhalb der Öffnungszeiten vorbereiten kann",
-          "tipNl": "Sla dit nummer op voor je reis: +34 691 044 450. Bel van tevoren zodat ze zich kunnen voorbereiden op een aankomst buiten openingstijden",
-          "tipIt": "Salva questo numero prima del viaggio: +34 691 044 450. Chiama prima così possono prepararsi per un arrivo fuori orario"
-        },
-        {
-          "name": "Babieca Veterinaria",
-          "type": "General practice + 24h urgent care",
-          "address": "Carrer de Miramar 20, bajos, 46701 Gandía",
-          "phone": "+34 962 876 130",
-          "hours": "Daytime clinic hours; 24h emergency service and veterinary ambulance",
-          "hoursFr": "Horaires de clinique en journée ; service d'urgence 24h/24 et ambulance vétérinaire",
-          "hoursEs": "Horario de clínica diurno; servicio de urgencias 24h y ambulancia veterinaria",
-          "hoursPt": "Horário de clínica diurno; serviço de urgência 24h e ambulância veterinária",
-          "englishSpeaking": true,
-          "website": "https://www.babiecaveterinaria.com/",
-          "description": "A highly rated Gandía clinic offering 24-hour emergency veterinary care and a veterinary ambulance service, referring complex cases to the AniCura Valencia Sur hospital when needed. Strong all-round care for both routine and urgent needs, well used to local and visiting pets.",
-          "descriptionFr": "Une clinique très bien notée à Gandía, proposant des urgences vétérinaires 24h/24 et un service d'ambulance vétérinaire, qui oriente les cas complexes vers l'hôpital AniCura Valencia Sur si nécessaire. Une prise en charge complète et solide pour les besoins de routine comme urgents, habituée aux animaux locaux et de passage.",
-          "descriptionEs": "Una clínica muy bien valorada en Gandía que ofrece urgencias veterinarias 24 horas y un servicio de ambulancia veterinaria, derivando los casos complejos al hospital AniCura Valencia Sur cuando es necesario. Atención integral y sólida tanto para necesidades rutinarias como urgentes, acostumbrada a mascotas locales y de visita.",
-          "descriptionPt": "Uma clínica muito bem avaliada em Gandía que oferece urgências veterinárias 24 horas e um serviço de ambulância veterinária, encaminhando os casos complexos para o hospital AniCura Valencia Sur quando necessário. Cuidado completo e sólido tanto para necessidades de rotina como urgentes, habituada a animais locais e em visita.",
-          "tip": "Keep +34 962 876 130 saved alongside Gat i Gos as a second 24h option in case the first line is busy",
-          "tipFr": "Gardez le +34 962 876 130 enregistré aux côtés de Gat i Gos comme deuxième option 24h/24 si la première ligne est occupée",
-          "tipEs": "Guarda el +34 962 876 130 junto al de Gat i Gos como segunda opción 24h por si la primera línea está ocupada",
-          "tipPt": "Mantenha o +34 962 876 130 guardado ao lado do Gat i Gos como segunda opção 24h caso a primeira linha esteja ocupada",
-          "googleMapsUrl": "https://maps.google.com/?q=Babieca+Veterinaria+Gandia",
-          "photo": "",
-          "hoursDe": "Reguläre Tagesöffnungszeiten; 24-Stunden-Notdienst und Tierrettungswagen",
-          "hoursNl": "Reguliere dagopeningstijden; 24-uurs spoeddienst en dierenambulance",
-          "hoursIt": "Orario diurno della clinica; servizio di emergenza 24h e ambulanza veterinaria",
-          "descriptionDe": "Eine hoch bewertete Klinik in Gandía mit 24-Stunden-Notfallversorgung und Tierrettungswagen, die komplexe Fälle bei Bedarf an das Krankenhaus AniCura Valencia Sur überweist. Solide Rundumversorgung für Routine- und Notfälle, gut mit lokalen und reisenden Haustieren vertraut.",
-          "descriptionNl": "Een hoog gewaardeerde kliniek in Gandía met 24-uurs spoedeisende zorg en een dierenambulance, die complexe gevallen indien nodig doorverwijst naar het AniCura Valencia Sur-ziekenhuis. Solide totaalzorg voor routine en spoedgevallen, goed vertrouwd met lokale en reizende huisdieren.",
-          "descriptionIt": "Una clinica di Gandía molto apprezzata, che offre assistenza veterinaria d'emergenza 24 ore su 24 e un servizio di ambulanza veterinaria, indirizzando i casi complessi all'ospedale AniCura Valencia Sur quando necessario. Assistenza completa e solida sia per esigenze di routine che urgenti, molto abituata ad animali locali e in viaggio.",
-          "tipDe": "+34 962 876 130 neben Gat i Gos als zweite 24-Stunden-Option speichern, falls die erste Leitung besetzt ist",
-          "tipNl": "Sla +34 962 876 130 naast Gat i Gos op als tweede 24-uurs optie, mocht de eerste lijn bezet zijn",
-          "tipIt": "Tieni salvato +34 962 876 130 insieme a Gat i Gos come seconda opzione 24h nel caso la prima linea sia occupata"
+          "hoursDe": "24 Stunden am Tag, 365 Tage im Jahr (Notfälle); tagsüber Sprechzeiten für Routinebesuche",
+          "hoursNl": "24 uur per dag, 365 dagen per jaar (spoed); overdag kliniekuren voor routinebezoeken",
+          "hoursIt": "24 ore su 24, 365 giorni l'anno (urgenze); orario ambulatorio di giorno per le visite di routine",
+          "descriptionDe": "Gandias durchgehender Notfalltierarzt der UNAVETS-Gruppe, mit 24-Stunden-Dienst an 365 Tagen im Jahr, dazu Allgemeinmedizin, digitales Röntgen und eigene Diagnostik. Diese Nummer solltest du vor der Ankunft speichern.",
+          "descriptionNl": "De doorlopende spoeddierenarts van Gandia, onderdeel van de UNAVETS-groep, met 24-uursservice 365 dagen per jaar, naast algemene geneeskunde, digitale röntgen en eigen diagnostiek. Dit is het nummer om op te slaan voordat je aankomt.",
+          "descriptionIt": "Il veterinario d'urgenza continuo di Gandia, del gruppo UNAVETS, con servizio 24 ore 365 giorni l'anno, oltre a medicina generale, radiografia digitale e diagnostica interna. È il numero da salvare prima di arrivare.",
+          "distance": "Carrer del Legionari Bernabeu 9, Gandía"
         },
         {
           "name": "Clínica Veterinaria Germanías",
           "type": "General practice with emergency service",
           "address": "Avinguda de la República Argentina 44, 46701 Gandía",
-          "phone": "",
-          "hours": "Daytime clinic hours; permanent emergency service",
-          "hoursFr": "Horaires de clinique en journée ; service d'urgence permanent",
-          "hoursEs": "Horario de clínica diurno; servicio de urgencias permanente",
-          "hoursPt": "Horário de clínica diurno; serviço de urgência permanente",
-          "englishSpeaking": false,
+          "hours": "Daytime clinic hours; confirm before visiting",
+          "hoursFr": "Horaires de cabinet en journée; confirmez avant de venir",
+          "hoursEs": "Horario de clínica diurno; confírmalo antes de ir",
+          "hoursPt": "Horário de clínica diurno; confirme antes de ir",
           "website": "",
-          "description": "A central Gandía general practice that handles routine consultations and internal medicine, and takes referred and emergency cases. Conveniently located on Avinguda de la República Argentina, it is a handy daytime option for check-ups, prescriptions and travel paperwork during a longer stay.",
-          "descriptionFr": "Un cabinet généraliste central à Gandía, qui assure les consultations de routine et la médecine interne, et prend les cas orientés et urgents. Bien situé sur l'Avinguda de la República Argentina, c'est une option pratique en journée pour bilans, ordonnances et démarches de voyage lors d'un séjour prolongé.",
-          "descriptionEs": "Una consulta generalista céntrica en Gandía que atiende consultas rutinarias y medicina interna, y acepta casos derivados y de urgencia. Bien situada en la Avinguda de la República Argentina, es una opción práctica de día para revisiones, recetas y trámites de viaje durante una estancia prolongada.",
-          "descriptionPt": "Uma clínica geral central em Gandía que trata consultas de rotina e medicina interna, e aceita casos referenciados e de urgência. Bem situada na Avinguda de la República Argentina, é uma opção prática de dia para check-ups, receitas e papelada de viagem durante uma estadia mais prolongada.",
-          "tip": "Good for non-emergency daytime needs; for night and weekend emergencies call Gat i Gos or Babieca first",
-          "tipFr": "Idéal pour les besoins de jour non urgents ; pour les urgences de nuit et de week-end, appelez d'abord Gat i Gos ou Babieca",
-          "tipEs": "Buena para necesidades diurnas no urgentes; para urgencias de noche y fin de semana llama antes a Gat i Gos o Babieca",
-          "tipPt": "Boa para necessidades diurnas não urgentes; para urgências de noite e fim de semana ligue primeiro ao Gat i Gos ou à Babieca",
+          "description": "A central general clinic for routine and daytime care in Gandía, handling check-ups, vaccinations and internal medicine. Confirm its current hours and whether it can see your pet before you go; for a true out-of-hours emergency, use the 24-hour service at Gat i Gos.",
+          "descriptionFr": "Une clinique généraliste centrale pour les soins de routine et de journée à Gandia, consultations, vaccins et médecine interne. Confirmez ses horaires et sa disponibilité avant d'y aller; pour une vraie urgence hors horaires, utilisez le service 24h/24 de Gat i Gos.",
+          "descriptionEs": "Una clínica generalista céntrica para la atención rutinaria y diurna en Gandía, revisiones, vacunas y medicina interna. Confirma su horario y disponibilidad antes de ir; para una urgencia real fuera de horario, usa el servicio 24 horas de Gat i Gos.",
+          "descriptionPt": "Uma clínica generalista central para cuidados de rotina e diurnos em Gandia, consultas, vacinas e medicina interna. Confirme o horário e a disponibilidade antes de ir; para uma verdadeira urgência fora de horas, use o serviço 24 horas da Gat i Gos.",
           "googleMapsUrl": "https://maps.google.com/?q=Clinica+Veterinaria+Germanias+Gandia",
           "photo": "",
-          "hoursDe": "Reguläre Tagesöffnungszeiten; ständiger Notdienst",
-          "hoursNl": "Reguliere dagopeningstijden; permanente spoeddienst",
-          "hoursIt": "Orario diurno della clinica; servizio di emergenza permanente",
-          "descriptionDe": "Eine zentrale Allgemeinpraxis in Gandía, die Routineuntersuchungen und Innere Medizin abdeckt und überwiesene sowie Notfälle annimmt. Praktisch gelegen an der Avinguda de la República Argentina, eine gute Tagesoption für Kontrolluntersuchungen, Rezepte und Reisedokumente während eines längeren Aufenthalts.",
-          "descriptionNl": "Een centrale algemene praktijk in Gandía die routinecontroles en interne geneeskunde dekt en ook doorverwezen en spoedgevallen aanneemt. Praktisch gelegen aan de Avinguda de la República Argentina, een goede optie overdag voor controles, recepten en reisdocumenten tijdens een langer verblijf.",
-          "descriptionIt": "Uno studio medico generale centrale di Gandía che gestisce visite di routine e medicina interna, e accetta anche casi indirizzati e di emergenza. Comodamente situato in Avinguda de la República Argentina, è un'opzione pratica di giorno per controlli, ricette e documenti di viaggio durante un soggiorno più lungo.",
-          "tipDe": "Gut für Nicht-Notfälle tagsüber; bei nächtlichen und Wochenend-Notfällen zuerst Gat i Gos oder Babieca anrufen",
-          "tipNl": "Goed voor niet-spoedeisende gevallen overdag; bel bij nachtelijke en weekend-noodgevallen eerst Gat i Gos of Babieca",
-          "tipIt": "Buona per le esigenze diurne non urgenti; per emergenze notturne e nel weekend chiama prima Gat i Gos o Babieca"
+          "hoursDe": "Tagsüber Sprechzeiten; vorher bestätigen",
+          "hoursNl": "Overdag kliniekuren; bevestig voor je komt",
+          "hoursIt": "Orario ambulatorio diurno; conferma prima di andare",
+          "descriptionDe": "Eine zentrale Allgemeinklinik für Routine- und Tagesversorgung in Gandia, Untersuchungen, Impfungen und innere Medizin. Bestätige ihre Öffnungszeiten und Verfügbarkeit vorher; für einen echten Notfall außerhalb der Zeiten nutze den 24-Stunden-Dienst von Gat i Gos.",
+          "descriptionNl": "Een centrale algemene kliniek voor routine- en dagzorg in Gandia, controles, vaccinaties en interne geneeskunde. Bevestig de openingstijden en beschikbaarheid vooraf; gebruik voor een echte spoedsituatie buiten de uren de 24-uursservice van Gat i Gos.",
+          "descriptionIt": "Una clinica generalista centrale per le cure di routine e diurne a Gandia, controlli, vaccinazioni e medicina interna. Conferma orari e disponibilità prima di andare; per una vera urgenza fuori orario, usa il servizio 24 ore di Gat i Gos.",
+          "distance": "Central Gandía"
         }
       ],
       "faqsEn": [
         {
-          "q": "Is there a 24-hour vet in Gandía?",
-          "a": "Yes. Clínica Veterinaria Gat i Gos (Carrer del Legionari Bernabeu 9, +34 691 044 450) runs a 24-hour emergency line, and Babieca Veterinaria (Carrer de Miramar 20, +34 962 876 130) offers 24h urgent care plus a veterinary ambulance. Always call ahead before arriving."
+          "q": "Is there a 24-hour emergency vet in Gandia?",
+          "a": "Yes. Clínica Veterinaria Gat i Gos (UNAVETS group), at Carrer del Legionari Bernabeu 9, runs a 24-hour emergency service 365 days a year on +34 691 044 450. Save it before you arrive."
         },
         {
-          "q": "Do I need a pet passport to bring my dog to Gandía?",
-          "a": "EU-registered pets need a valid EU pet passport with a microchip and a current rabies vaccination to enter Spain, with no quarantine. Non-EU pets need an animal health certificate and may need a rabies titer test; check the Spanish Ministry of Agriculture (MAPA) rules for your country of origin."
+          "q": "What do I need to bring to a vet in Spain with my pet?",
+          "a": "Carry your pet's EU pet passport with the microchip number and an up-to-date rabies vaccination record. For non-EU visitors, bring the health certificate you entered Spain with. Clinics will ask for the microchip to open a file."
+        },
+        {
+          "q": "What if I need a vet outside Gandia's clinic hours?",
+          "a": "Call the Gat i Gos 24-hour line first. If you cannot reach them, the official out-of-hours rota of the Colegio de Veterinarios de Valencia covers the area, and the regional referral hospitals for serious cases are in Valencia, about an hour north. Confirm the number by phone rather than assuming a clinic is open."
+        },
+        {
+          "q": "Do Gandia's vets speak English?",
+          "a": "Some staff may, especially at a group clinic like Gat i Gos, but it is not guaranteed. If you are not confident in Spanish, say so when you call and have your pet's details and symptoms written down to share."
         }
       ],
       "faqsFr": [
         {
-          "q": "Y a-t-il un vétérinaire ouvert 24h/24 à Gandía ?",
-          "a": "Oui. La Clínica Veterinaria Gat i Gos (Carrer del Legionari Bernabeu 9, +34 691 044 450) dispose d'une ligne d'urgence 24h/24, et Babieca Veterinaria (Carrer de Miramar 20, +34 962 876 130) propose des urgences 24h/24 ainsi qu'une ambulance vétérinaire. Appelez toujours avant de venir."
+          "q": "Y a-t-il un vétérinaire d'urgence 24h/24 à Gandia?",
+          "a": "Oui. La Clínica Veterinaria Gat i Gos (groupe UNAVETS), au Carrer del Legionari Bernabeu 9, assure un service d'urgence 24h/24 365 jours par an au +34 691 044 450. Enregistrez-le avant d'arriver."
         },
         {
-          "q": "Faut-il un passeport pour amener son chien à Gandía ?",
-          "a": "Les animaux enregistrés dans l'UE ont besoin d'un passeport européen valide avec puce électronique et vaccination antirabique à jour pour entrer en Espagne, sans quarantaine. Les animaux hors UE doivent disposer d'un certificat sanitaire et parfois d'un test de titrage antirabique ; consultez les règles du ministère espagnol de l'Agriculture (MAPA) selon votre pays d'origine."
+          "q": "Que dois-je apporter chez le vétérinaire en Espagne avec mon animal?",
+          "a": "Emportez le passeport européen de votre animal avec le numéro de puce et un carnet de vaccination antirabique à jour. Pour les visiteurs hors UE, apportez le certificat sanitaire avec lequel vous êtes entré en Espagne. Les cliniques demandent la puce pour ouvrir un dossier."
+        },
+        {
+          "q": "Que faire si j'ai besoin d'un vétérinaire hors des horaires des cliniques de Gandia?",
+          "a": "Appelez d'abord la ligne 24h/24 de Gat i Gos. Si vous ne les joignez pas, le service de garde officiel du Colegio de Veterinarios de Valencia couvre la zone, et les hôpitaux de référence régionaux pour les cas graves sont à Valence, à environ une heure au nord. Confirmez le numéro par téléphone plutôt que de supposer qu'une clinique est ouverte."
+        },
+        {
+          "q": "Les vétérinaires de Gandia parlent-ils anglais?",
+          "a": "Une partie du personnel peut le parler, surtout dans une clinique de groupe comme Gat i Gos, mais ce n'est pas garanti. Si vous n'êtes pas à l'aise en espagnol, dites-le en appelant et ayez par écrit les informations et symptômes de votre animal."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Hay un veterinario de 24 horas en Gandía?",
-          "a": "Sí. La Clínica Veterinaria Gat i Gos (Carrer del Legionari Bernabeu 9, +34 691 044 450) tiene una línea de urgencias 24 horas, y Babieca Veterinaria (Carrer de Miramar 20, +34 962 876 130) ofrece urgencias 24h y ambulancia veterinaria. Llama siempre antes de ir."
+          "q": "¿Hay un veterinario de urgencias 24 horas en Gandía?",
+          "a": "Sí. La Clínica Veterinaria Gat i Gos (grupo UNAVETS), en el Carrer del Legionari Bernabeu 9, tiene servicio de urgencias 24 horas los 365 días del año en el +34 691 044 450. Guárdalo antes de llegar."
         },
         {
-          "q": "¿Necesito pasaporte para llevar a mi perro a Gandía?",
-          "a": "Las mascotas registradas en la UE necesitan un pasaporte europeo válido con microchip y vacunación antirrábica al día para entrar en España, sin cuarentena. Las mascotas de fuera de la UE necesitan un certificado sanitario y, a veces, una prueba de titulación antirrábica; consulta las normas del Ministerio de Agricultura (MAPA) según tu país de origen."
+          "q": "¿Qué necesito llevar al veterinario en España con mi mascota?",
+          "a": "Lleva el pasaporte europeo de tu mascota con el número de microchip y una cartilla de vacunación antirrábica al día. Si vienes de fuera de la UE, lleva el certificado sanitario con el que entraste en España. Las clínicas pedirán el microchip para abrir una ficha."
+        },
+        {
+          "q": "¿Qué hago si necesito veterinario fuera del horario de las clínicas de Gandía?",
+          "a": "Llama primero a la línea 24 horas de Gat i Gos. Si no logras contactar, el servicio de guardia oficial del Colegio de Veterinarios de Valencia cubre la zona, y los hospitales de referencia para casos graves están en Valencia, a aproximadamente una hora al norte. Confirma el número por teléfono en vez de dar por hecho que una clínica está abierta."
+        },
+        {
+          "q": "¿Hablan inglés los veterinarios de Gandía?",
+          "a": "Parte del personal puede hablarlo, sobre todo en una clínica de grupo como Gat i Gos, pero no está garantizado. Si no te manejas bien en español, dilo al llamar y lleva por escrito los datos y síntomas de tu mascota."
         }
       ],
       "faqsPt": [
         {
-          "q": "Há um veterinário de 24 horas em Gandía?",
-          "a": "Sim. A Clínica Veterinaria Gat i Gos (Carrer del Legionari Bernabeu 9, +34 691 044 450) tem uma linha de urgência 24 horas, e a Babieca Veterinaria (Carrer de Miramar 20, +34 962 876 130) oferece urgências 24h e ambulância veterinária. Ligue sempre com antecedência."
+          "q": "Há um veterinário de urgência 24 horas em Gandia?",
+          "a": "Sim. A Clínica Veterinaria Gat i Gos (grupo UNAVETS), no Carrer del Legionari Bernabeu 9, tem serviço de urgência 24 horas 365 dias por ano no +34 691 044 450. Guarde-o antes de chegar."
         },
         {
-          "q": "Preciso de passaporte para trazer o meu cão a Gandía?",
-          "a": "Os animais registados na UE precisam de um passaporte europeu válido com microchip e vacinação antirrábica em dia para entrar em Espanha, sem quarentena. Os animais de fora da UE precisam de um certificado sanitário e, por vezes, de um teste de titulação antirrábica; consulte as regras do Ministério da Agricultura espanhol (MAPA) para o seu país de origem."
+          "q": "O que preciso de levar ao veterinário em Espanha com o meu animal?",
+          "a": "Leve o passaporte europeu do seu animal com o número de microchip e um registo de vacinação antirrábica atualizado. Se vier de fora da UE, leve o certificado sanitário com que entrou em Espanha. As clínicas pedem o microchip para abrir um processo."
+        },
+        {
+          "q": "O que faço se precisar de veterinário fora do horário das clínicas de Gandia?",
+          "a": "Ligue primeiro para a linha 24 horas da Gat i Gos. Se não conseguir contacto, o serviço de urgência oficial do Colegio de Veterinarios de Valencia cobre a zona, e os hospitais de referência para casos graves ficam em Valência, a cerca de uma hora a norte. Confirme o número por telefone em vez de assumir que uma clínica está aberta."
+        },
+        {
+          "q": "Os veterinários de Gandia falam inglês?",
+          "a": "Parte do pessoal pode falar, sobretudo numa clínica de grupo como a Gat i Gos, mas não é garantido. Se não domina o espanhol, diga-o ao ligar e leve por escrito os dados e sintomas do seu animal."
         }
       ],
       "titleDe": "Notfalltierärzte in Gandía, Tierkliniken & Tierbetreuung",
       "titleNl": "Spoeddierenartsen in Gandía, dierenklinieken & dierenzorg",
       "titleIt": "Veterinari d'emergenza a Gandía, cliniche veterinarie e cura degli animali",
-      "introDe": "Gandía verfügt über mehrere angesehene Tierkliniken, mit 24-Stunden-Notfallversorgung direkt in der Stadt. EU-registrierte Haustiere benötigen zur Einreise nach Spanien einen gültigen EU-Heimtierausweis mit Mikrochip und aktueller Tollwutimpfung, für konforme EU-Tiere entfällt die Quarantäne. Eine Notfall-Tierarztnummer vor der Anreise im Handy speichern und immer vorher anrufen.",
-      "introNl": "Gandía beschikt over meerdere gerenommeerde dierenklinieken, met 24-uurs spoedzorg direct in de stad. EU-geregistreerde huisdieren hebben voor toegang tot Spanje een geldig EU-dierenpaspoort nodig met microchip en actuele rabiësvaccinatie, voor conforme EU-dieren vervalt de quarantaine. Sla een nummer van een spoeddierenarts op voordat je vertrekt en bel altijd van tevoren.",
-      "introIt": "Gandía dispone di diverse cliniche veterinarie ben considerate, con copertura d'emergenza 24 ore su 24 disponibile direttamente in città. Gli animali registrati nell'UE hanno bisogno di un passaporto europeo per animali valido con microchip e vaccinazione antirabbica aggiornata per entrare in Spagna; non è prevista quarantena per gli animali UE in regola. Salva un numero di veterinario d'emergenza sul telefono prima di arrivare, e chiama sempre in anticipo.",
+      "introDe": "Gandia hat einen geprüften 24-Stunden-Notdienst: die Clínica Veterinaria Gat i Gos der UNAVETS-Gruppe, am Carrer del Legionari Bernabeu 9, mit durchgehendem Dienst an 365 Tagen im Jahr. Bring den EU-Heimtierausweis mit Mikrochip und Tollwutnachweis mit. Für die Tagesversorgung gibt es weitere Allgemeinkliniken in der Stadt, und für einen schweren Fall liegen die regionalen Überweisungskliniken in Valencia, etwa eine Stunde nördlich.",
+      "introNl": "Gandia heeft een geverifieerde 24-uurs spoeddierenarts: de Clínica Veterinaria Gat i Gos van de UNAVETS-groep, aan de Carrer del Legionari Bernabeu 9, met een doorlopende service 365 dagen per jaar. Neem het EU-dierenpaspoort met chip en rabiësgegevens mee. Voor dagverzorging zijn er andere algemene klinieken in de stad, en voor een ernstig geval liggen de regionale verwijsziekenhuizen in Valencia, ongeveer een uur naar het noorden.",
+      "introIt": "Gandia ha un veterinario d'urgenza 24 ore verificato: la Clínica Veterinaria Gat i Gos, del gruppo UNAVETS, in Carrer del Legionari Bernabeu 9, con servizio continuo 365 giorni l'anno. Porta il passaporto europeo del tuo animale con microchip e registro antirabbico. Per le cure diurne ci sono altre cliniche generaliste in città, e per un caso grave gli ospedali di riferimento regionali sono a Valencia, a circa un'ora a nord.",
       "faqsDe": [
         {
-          "q": "Gibt es in Gandía einen 24-Stunden-Tierarzt?",
-          "a": "Ja. Die Clínica Veterinaria Gat i Gos (Carrer del Legionari Bernabeu 9, +34 691 044 450) betreibt eine 24-Stunden-Notfallleitung, und die Babieca Veterinaria (Carrer de Miramar 20, +34 962 876 130) bietet 24-Stunden-Notversorgung sowie einen Tierrettungswagen. Vor der Anreise immer vorher anrufen."
+          "q": "Gibt es in Gandia einen 24-Stunden-Notdienst?",
+          "a": "Ja. Die Clínica Veterinaria Gat i Gos (UNAVETS-Gruppe) am Carrer del Legionari Bernabeu 9 bietet einen 24-Stunden-Notdienst an 365 Tagen im Jahr unter +34 691 044 450. Speichere die Nummer vor der Ankunft."
         },
         {
-          "q": "Brauche ich einen Heimtierausweis, um meinen Hund nach Gandía mitzunehmen?",
-          "a": "EU-registrierte Haustiere benötigen zur Einreise nach Spanien einen gültigen EU-Heimtierausweis mit Mikrochip und aktueller Tollwutimpfung, ohne Quarantäne. Haustiere von außerhalb der EU benötigen eine Tiergesundheitsbescheinigung und gegebenenfalls einen Tollwut-Titertest, die Vorgaben des spanischen Landwirtschaftsministeriums (MAPA) für das jeweilige Herkunftsland prüfen."
+          "q": "Was muss ich zum Tierarzt in Spanien mitbringen?",
+          "a": "Bring den EU-Heimtierausweis mit Mikrochipnummer und einem aktuellen Tollwutnachweis mit. Für Besucher von außerhalb der EU das Gesundheitszeugnis, mit dem du nach Spanien eingereist bist. Die Kliniken fragen nach dem Mikrochip, um eine Akte anzulegen."
+        },
+        {
+          "q": "Was tue ich, wenn ich außerhalb der Sprechzeiten der Kliniken von Gandia einen Tierarzt brauche?",
+          "a": "Ruf zuerst die 24-Stunden-Linie von Gat i Gos an. Wenn du sie nicht erreichst, deckt der offizielle Notdienst des Colegio de Veterinarios de Valencia die Gegend ab, und die regionalen Überweisungskliniken für schwere Fälle liegen in Valencia, etwa eine Stunde nördlich. Bestätige die Nummer telefonisch, statt anzunehmen, dass eine Klinik offen ist."
+        },
+        {
+          "q": "Sprechen die Tierärzte in Gandia Englisch?",
+          "a": "Ein Teil des Personals vielleicht, vor allem in einer Gruppenklinik wie Gat i Gos, aber garantiert ist es nicht. Wenn du im Spanischen unsicher bist, sag es beim Anruf und habe die Daten und Symptome deines Tieres schriftlich bereit."
         }
       ],
       "faqsNl": [
         {
-          "q": "Is er in Gandía een 24-uurs dierenarts?",
-          "a": "Ja. De Clínica Veterinaria Gat i Gos (Carrer del Legionari Bernabeu 9, +34 691 044 450) heeft een 24-uurs noodlijn, en Babieca Veterinaria (Carrer de Miramar 20, +34 962 876 130) biedt 24-uurs spoedzorg plus een dierenambulance. Bel voor vertrek altijd van tevoren."
+          "q": "Is er een 24-uurs spoeddierenarts in Gandia?",
+          "a": "Ja. De Clínica Veterinaria Gat i Gos (UNAVETS-groep), aan de Carrer del Legionari Bernabeu 9, heeft een 24-uurs spoedservice 365 dagen per jaar op +34 691 044 450. Sla het op voordat je aankomt."
         },
         {
-          "q": "Heb ik een dierenpaspoort nodig om mijn hond mee te nemen naar Gandía?",
-          "a": "EU-geregistreerde huisdieren hebben voor toegang tot Spanje een geldig EU-dierenpaspoort nodig met microchip en actuele rabiësvaccinatie, zonder quarantaine. Huisdieren van buiten de EU hebben een dierengezondheidscertificaat nodig en eventueel een rabiës-titertest, controleer de vereisten van het Spaanse ministerie van Landbouw (MAPA) voor het land van herkomst."
+          "q": "Wat moet ik meenemen naar de dierenarts in Spanje?",
+          "a": "Neem het EU-dierenpaspoort mee met het chipnummer en een actuele rabiësvaccinatie. Voor bezoekers van buiten de EU het gezondheidscertificaat waarmee je Spanje binnenkwam. Klinieken vragen naar de chip om een dossier te openen."
+        },
+        {
+          "q": "Wat doe ik als ik buiten de kliniekuren van Gandia een dierenarts nodig heb?",
+          "a": "Bel eerst de 24-uurslijn van Gat i Gos. Als je ze niet bereikt, dekt de officiële wachtdienst van het Colegio de Veterinarios de Valencia het gebied, en de regionale verwijsziekenhuizen voor ernstige gevallen liggen in Valencia, ongeveer een uur naar het noorden. Bevestig het nummer telefonisch in plaats van aan te nemen dat een kliniek open is."
+        },
+        {
+          "q": "Spreken de dierenartsen in Gandia Engels?",
+          "a": "Een deel van het personeel misschien, vooral bij een groepskliniek als Gat i Gos, maar gegarandeerd is het niet. Als je je niet zeker voelt in het Spaans, zeg dat bij het bellen en heb de gegevens en symptomen van je dier op papier."
         }
       ],
       "faqsIt": [
         {
-          "q": "C'è un veterinario aperto 24 ore su 24 a Gandía?",
-          "a": "Sì. La Clínica Veterinaria Gat i Gos (Carrer del Legionari Bernabeu 9, +34 691 044 450) ha una linea di emergenza 24 ore su 24, e Babieca Veterinaria (Carrer de Miramar 20, +34 962 876 130) offre cure urgenti 24h più un'ambulanza veterinaria. Chiama sempre in anticipo prima di arrivare."
+          "q": "C'è un veterinario di urgenza 24 ore a Gandia?",
+          "a": "Sì. La Clínica Veterinaria Gat i Gos (gruppo UNAVETS), in Carrer del Legionari Bernabeu 9, ha un servizio di urgenza 24 ore 365 giorni l'anno al +34 691 044 450. Salvalo prima di arrivare."
         },
         {
-          "q": "Ho bisogno di un passaporto per animali per portare il mio cane a Gandía?",
-          "a": "Gli animali registrati nell'UE hanno bisogno di un passaporto europeo per animali valido con microchip e vaccinazione antirabbica aggiornata per entrare in Spagna, senza quarantena. Gli animali extra-UE hanno bisogno di un certificato sanitario animale e potrebbero dover fare un test titolo anticorpale antirabbico; verifica le regole del Ministero dell'Agricoltura spagnolo (MAPA) per il tuo paese di origine."
+          "q": "Cosa devo portare dal veterinario in Spagna con il mio animale?",
+          "a": "Porta il passaporto europeo del tuo animale con il numero di microchip e un libretto di vaccinazione antirabbica aggiornato. Per i visitatori extra-UE, il certificato sanitario con cui sei entrato in Spagna. Le cliniche chiedono il microchip per aprire una scheda."
+        },
+        {
+          "q": "Cosa faccio se mi serve un veterinario fuori dall'orario delle cliniche di Gandia?",
+          "a": "Chiama prima la linea 24 ore di Gat i Gos. Se non riesci a contattarli, il servizio di guardia ufficiale del Colegio de Veterinarios de Valencia copre la zona, e gli ospedali di riferimento per i casi gravi sono a Valencia, a circa un'ora a nord. Conferma il numero per telefono invece di dare per scontato che una clinica sia aperta."
+        },
+        {
+          "q": "I veterinari di Gandia parlano inglese?",
+          "a": "Parte del personale forse sì, soprattutto in una clinica di gruppo come Gat i Gos, ma non è garantito. Se non te la cavi in spagnolo, dillo quando chiami e tieni per iscritto i dati e i sintomi del tuo animale."
         }
       ]
     },

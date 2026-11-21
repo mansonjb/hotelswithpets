@@ -3,7 +3,7 @@
   "name": "Salamanca",
   "country": "Spain",
   "flag": "🇪🇸",
-  "lastUpdated": "2026-05-11",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Salamanca, Tapas Bars & Terraces",
@@ -145,32 +145,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Are dogs allowed in Salamanca restaurants?",
-          "a": "Yes on most terraces. Roughly 80–90% of Salamanca bars and cafés accept leashed dogs outdoors year-round. Indoor access varies by establishment."
+          "q": "Are Salamanca's restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes, as across Spain a calm leashed dog is welcome at an outdoor table, especially around the grand Plaza Mayor. Indoors is far less common. Confirm with the venue when you book."
         },
         {
-          "q": "Do Salamanca restaurants charge extra for dogs?",
-          "a": "No. There is no surcharge for bringing a dog to a terrace. A water bowl is often offered on request."
+          "q": "Where is best to eat with a dog in Salamanca?",
+          "a": "The terraces around the grand Plaza Mayor are the easiest places to find an outdoor table that suits a dog, and they put you in the heart of the city."
+        },
+        {
+          "q": "Can my dog come inside a restaurant in Salamanca?",
+          "a": "Usually not; Spanish restaurants generally keep dogs on the outdoor terrace for food-hygiene reasons. In cold or wet weather, call ahead, as a few places allow a small, calm dog indoors."
+        },
+        {
+          "q": "Best time to dine with a dog in Salamanca?",
+          "a": "Earlier is calmer, and in summer cooler for paws on stone. Spanish terraces fill late, so an earlier table gives your dog more space and a quieter setting."
         }
       ],
       "faqsFr": [
         {
-          "q": "Les chiens sont-ils admis dans les restaurants de Salamanque ?",
-          "a": "Oui sur la plupart des terrasses. Environ 80–90% des bars et cafés de Salamanque acceptent les chiens en laisse en extérieur toute l'année. L'accès intérieur varie selon l'établissement."
+          "q": "Les restaurants de Salamanca acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: comme partout en Espagne, un chien calme en laisse est bienvenu en extérieur, surtout autour de la grande Plaza Mayor. En salle, c'est bien plus rare. Confirmez à la réservation."
         },
         {
-          "q": "Les restaurants de Salamanque facturent-ils un supplément pour les chiens ?",
-          "a": "Non. Pas de supplément pour amener un chien en terrasse. Un bol d'eau est souvent proposé sur demande."
+          "q": "Où manger avec un chien à Salamanca?",
+          "a": "Les terrasses autour de la grande Plaza Mayor sont les plus faciles pour une table en extérieur adaptée à un chien, au cœur de la ville."
+        },
+        {
+          "q": "Mon chien peut-il entrer dans un restaurant à Salamanca?",
+          "a": "En général non; les restaurants espagnols gardent les chiens en terrasse pour l'hygiène. Par temps froid ou pluvieux, appelez à l'avance: quelques lieux acceptent un petit chien calme en salle."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Salamanca?",
+          "a": "Plus tôt, c'est plus calme et, en été, plus frais pour les coussinets sur la pierre. Les terrasses espagnoles se remplissent tard, une table plus tôt offre plus d'espace."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Se admiten perros en los restaurantes de Salamanca?",
-          "a": "Sí en la mayoría de las terrazas. Alrededor del 80–90% de los bares y cafés de Salamanca admiten perros con correa en el exterior todo el año. El acceso interior varía según el local."
+          "q": "¿Los restaurantes de Salamanca admiten perros?",
+          "a": "En las terrazas normalmente sí: como en toda España, un perro tranquilo con correa es bienvenido al aire libre, sobre todo alrededor de la gran Plaza Mayor. En el interior es mucho menos habitual. Confírmalo al reservar."
         },
         {
-          "q": "¿Cobran extra los restaurantes de Salamanca por llevar perro?",
-          "a": "No. No hay suplemento por llevar perro en terraza. Suelen ofrecer un bol de agua si lo pides."
+          "q": "¿Dónde comer con perro en Salamanca?",
+          "a": "Las terrazas alrededor de la gran Plaza Mayor son lo más fácil para una mesa al aire libre que venga bien a un perro, y te sitúan en el corazón de la ciudad."
+        },
+        {
+          "q": "¿Puede entrar mi perro en un restaurante de Salamanca?",
+          "a": "Normalmente no; los restaurantes españoles suelen mantener a los perros en la terraza por higiene. Con frío o lluvia, llama antes: algunos sitios admiten un perro pequeño y tranquilo dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Salamanca?",
+          "a": "Pronto es más tranquilo y, en verano, más fresco para las almohadillas sobre la piedra. Las terrazas españolas se llenan tarde, una mesa más temprana da más espacio."
         }
       ],
       "titlePt": "Restaurantes que aceitam cães em Salamanca, bares de tapas e esplanadas",
@@ -182,12 +206,20 @@
       ],
       "faqsPt": [
         {
-          "q": "Os cães são permitidos nos restaurantes de Salamanca?",
-          "a": "Sim, na maioria das esplanadas. Cerca de 80 a 90% dos bares e cafés de Salamanca aceitam cães com trela no exterior durante todo o ano. O acesso ao interior varia consoante o estabelecimento."
+          "q": "Os restaurantes de Salamanca aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: como em toda a Espanha, um cão calmo com trela é bem-vindo ao ar livre, sobretudo à volta de a grande Plaza Mayor. No interior é muito menos comum. Confirme ao reservar."
         },
         {
-          "q": "Os restaurantes de Salamanca cobram um suplemento por cães?",
-          "a": "Não. Não há suplemento por levar um cão para uma esplanada. Uma tigela de água é muitas vezes oferecida a pedido."
+          "q": "Onde comer com cão em Salamanca?",
+          "a": "As esplanadas à volta de a grande Plaza Mayor são o mais fácil para uma mesa ao ar livre adequada a um cão, e colocam-no no coração da cidade."
+        },
+        {
+          "q": "O meu cão pode entrar num restaurante em Salamanca?",
+          "a": "Normalmente não; os restaurantes espanhóis costumam manter os cães na esplanada por higiene. Com frio ou chuva, ligue antes: alguns locais admitem um cão pequeno e calmo lá dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Salamanca?",
+          "a": "Cedo é mais tranquilo e, no verão, mais fresco para as patas na pedra. As esplanadas espanholas enchem tarde, uma mesa mais cedo dá mais espaço."
         }
       ],
       "titleDe": "Hundefreundliche Restaurants in Salamanca, Tapas-Bars & Terrassen",
@@ -198,32 +230,56 @@
       "introIt": "La cultura di tapas e caffè di Salamanca è affidabilmente pet-friendly in terrazza. I portici della Plaza Mayor e la Calle Van Dyck (la via delle tapas) concentrano decine di locali dog-friendly tutto l'anno.",
       "faqsDe": [
         {
-          "q": "Sind Hunde in Restaurants in Salamanca erlaubt?",
-          "a": "Ja, auf den meisten Terrassen. Etwa 80–90 % der Bars und Cafés in Salamanca akzeptieren angeleinte Hunde das ganze Jahr über im Freien. Der Zutritt zum Innenbereich ist von Lokal zu Lokal unterschiedlich."
+          "q": "Sind die Restaurants von Salamanca hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: wie überall in Spanien ist ein ruhiger angeleinter Hund im Freien willkommen, vor allem rund um die große Plaza Mayor. Im Innenraum deutlich seltener. Bestätige es bei der Reservierung."
         },
         {
-          "q": "Berechnen Restaurants in Salamanca einen Aufpreis für Hunde?",
-          "a": "Nein. Für die Mitnahme eines Hundes auf die Terrasse fällt kein Aufpreis an. Ein Wassernapf wird auf Anfrage oft angeboten."
+          "q": "Wo isst man in Salamanca am besten mit Hund?",
+          "a": "Die Terrassen rund um die große Plaza Mayor sind am einfachsten für einen Außentisch mit Hund und setzen dich mitten in die Stadt."
+        },
+        {
+          "q": "Darf mein Hund in Salamanca mit ins Restaurant?",
+          "a": "Meist nicht; spanische Restaurants halten Hunde aus Hygienegründen auf der Terrasse. Bei Kälte oder Regen ruf vorher an: einige Orte lassen einen kleinen ruhigen Hund hinein."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Salamanca?",
+          "a": "Früher ist ruhiger und im Sommer kühler für die Pfoten auf dem Stein. Spanische Terrassen füllen sich spät, ein früherer Tisch gibt mehr Platz."
         }
       ],
       "faqsNl": [
         {
-          "q": "Mogen honden mee naar restaurants in Salamanca?",
-          "a": "Ja, op de meeste terrassen. Zo'n 80-90% van de bars en cafés in Salamanca accepteert het hele jaar door aangelijnde honden buiten. Toegang tot het binnengedeelte verschilt per zaak."
+          "q": "Zijn de restaurants van Salamanca hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: zoals overal in Spanje is een rustige aangelijnde hond buiten welkom, vooral rond de grote Plaza Mayor. Binnen veel minder gebruikelijk. Bevestig het bij het reserveren."
         },
         {
-          "q": "Rekenen restaurants in Salamanca een toeslag voor honden?",
-          "a": "Nee. Voor het meenemen van een hond naar het terras wordt geen toeslag gerekend. Een waterbakje wordt op verzoek vaak aangeboden."
+          "q": "Waar kun je het best met een hond eten in Salamanca?",
+          "a": "De terrassen rond de grote Plaza Mayor zijn het makkelijkst voor een buitentafel met hond, en zetten je midden in de stad."
+        },
+        {
+          "q": "Mag mijn hond binnen in een restaurant in Salamanca?",
+          "a": "Meestal niet; Spaanse restaurants houden honden om hygiëne buiten op het terras. Bij kou of regen bel vooraf: enkele plekken laten een kleine, rustige hond binnen."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Salamanca?",
+          "a": "Vroeger is rustiger en in de zomer koeler voor de pootjes op steen. Spaanse terrassen lopen laat vol, een vroegere tafel geeft meer ruimte."
         }
       ],
       "faqsIt": [
         {
-          "q": "Posso portare il cane nei ristoranti a Salamanca?",
-          "a": "Sì, nella maggior parte delle terrazze. Circa l'80-90% dei bar e caffè di Salamanca accetta cani al guinzaglio all'esterno tutto l'anno. L'accesso agli interni varia da locale a locale."
+          "q": "I ristoranti di Salamanca accettano i cani?",
+          "a": "In terrazza di solito sì: come in tutta la Spagna, un cane tranquillo al guinzaglio è benvenuto all'aperto, soprattutto intorno a la grande Plaza Mayor. All'interno molto meno comune. Conferma al momento della prenotazione."
         },
         {
-          "q": "I ristoranti di Salamanca fanno pagare un extra per i cani?",
-          "a": "No. Portare il cane in terrazza non comporta alcun sovrapprezzo. Spesso ti offrono una ciotola d'acqua su richiesta."
+          "q": "Dove mangiare con un cane a Salamanca?",
+          "a": "Le terrazze intorno a la grande Plaza Mayor sono le più facili per un tavolo all'aperto con un cane, e ti mettono nel cuore della città."
+        },
+        {
+          "q": "Il mio cane può entrare in un ristorante a Salamanca?",
+          "a": "Di solito no; i ristoranti spagnoli tengono i cani in terrazza per igiene. Col freddo o la pioggia telefona prima: alcuni locali ammettono un cane piccolo e tranquillo dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Salamanca?",
+          "a": "Prima è più tranquillo e, d'estate, più fresco per le zampe sulla pietra. Le terrazze spagnole si riempiono tardi, un tavolo più presto dà più spazio."
         }
       ]
     },

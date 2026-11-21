@@ -3,7 +3,7 @@
   "name": "Albufeira",
   "country": "Portugal",
   "flag": "🇵🇹",
-  "lastUpdated": "2026-05-23",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Albufeira",
@@ -740,42 +740,74 @@
       ],
       "faqsEn": [
         {
-          "q": "Can I take my dog to the beach in Albufeira in summer?",
-          "a": "Not on the main town beaches (Praia dos Pescadores, Praia da Oura, Praia de Santa Eulália, Praia da Galé) which ban dogs 1 May to 30 September. Use Praia do Barranco das Belharucas or Praia da Cova Redonda (15 km west) for year-round dog access."
+          "q": "Can I take my dog to the beach in Albufeira?",
+          "a": "Outside the official bathing season (roughly June to September) dogs are widely welcome on the open sand on a leash. In season, concessioned Blue Flag beaches generally ban dogs, so head for a non-concessioned stretch or come early and late. Always read the beach's edital sign."
         },
         {
-          "q": "What is the fine for taking a dog on a closed Albufeira beach?",
-          "a": "GNR maritime patrols issue on-the-spot fines from 60 € to 120 € for dogs on a closed beach during 1 May-30 September. Repeat offenders can be fined up to 250 €."
+          "q": "Which Albufeira beach is best for a dog?",
+          "a": "Quieter coves east of town such as Barranco das Belharucas and Cova Redonda are the easiest with a dog, and the long Praia dos Salgados is a fine off-season walk. In every case keep your dog leashed, pick up, and stay clear of the roped-off supervised bathing zones in summer."
+        },
+        {
+          "q": "When is the bathing season in Portugal?",
+          "a": "There is no single national date: each beach's season is set by its own edital, but it usually runs from around June to September. That is when dog bans apply on concessioned beaches, so check the sign at the beach you plan to visit."
+        },
+        {
+          "q": "Any tips for a dog day at the beach near Albufeira?",
+          "a": "The Algarve sun is strong, so early morning or late afternoon is best for a dog. Bring water and shade, avoid the midday heat on dark sand, and rinse paws after salt and hot sand. A quiet, leashed dog keeps these beaches welcoming."
         }
       ],
       "faqsFr": [
         {
-          "q": "Puis-je emmener mon chien à la plage à Albufeira en été ?",
-          "a": "Pas sur les plages principales de la ville (Praia dos Pescadores, Praia da Oura, Praia de Santa Eulália, Praia da Galé) qui interdisent les chiens du 1er mai au 30 septembre. Utilisez Praia do Barranco das Belharucas ou Praia da Cova Redonda (15 km à l'ouest) pour un accès canin toute l'année."
+          "q": "Puis-je emmener mon chien à la plage à Albufeira?",
+          "a": "Hors saison balnéaire officielle (environ juin à septembre), les chiens sont largement admis sur le sable libre en laisse. En saison, les plages concessionnées à Pavillon Bleu interdisent en général les chiens: visez une portion non concessionnée ou venez tôt et tard. Lisez toujours l'edital affiché."
         },
         {
-          "q": "Quelle est l'amende pour emmener un chien sur une plage interdite d'Albufeira ?",
-          "a": "Les patrouilles maritimes de la GNR délivrent des amendes sur place de 60 à 120 € pour un chien sur une plage interdite du 1er mai au 30 septembre. Les récidivistes peuvent être amendés jusqu'à 250 €."
+          "q": "Quelle plage de Albufeira est la meilleure pour un chien?",
+          "a": "Quieter coves east of town such as Barranco das Belharucas and Cova Redonda are the easiest with a dog, and the long Praia dos Salgados is a fine off-season walk. Dans tous les cas, gardez le chien en laisse, ramassez, et évitez les zones de baignade surveillées délimitées en été."
+        },
+        {
+          "q": "Quand a lieu la saison balnéaire au Portugal?",
+          "a": "Pas de date nationale unique: la saison de chaque plage est fixée par son propre edital, mais elle court généralement d'environ juin à septembre. C'est là que s'appliquent les interdictions de chiens sur les plages concessionnées, vérifiez le panneau de la plage visée."
+        },
+        {
+          "q": "Des conseils pour une journée plage avec un chien près de Albufeira?",
+          "a": "The Algarve sun is strong, so early morning or late afternoon is best for a dog. Emportez eau et ombre, évitez la chaleur de midi sur le sable foncé, et rincez les pattes après le sel et le sable chaud. Un chien calme en laisse garde ces plages accueillantes."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Puedo llevar a mi perro a la playa en Albufeira en verano?",
-          "a": "No a las playas principales del centro (Praia dos Pescadores, Praia da Oura, Praia de Santa Eulália, Praia da Galé) que prohíben perros del 1 de mayo al 30 de septiembre. Usa Praia do Barranco das Belharucas o Praia da Cova Redonda (15 km al oeste) para acceso canino todo el año."
+          "q": "¿Puedo llevar a mi perro a la playa en Albufeira?",
+          "a": "Fuera de la temporada de baño oficial (más o menos de junio a septiembre), los perros son muy bienvenidos en la arena libre con correa. En temporada, las playas concesionadas con Bandera Azul suelen prohibir los perros: ve a un tramo no concesionado o acude pronto y tarde. Lee siempre el edital."
         },
         {
-          "q": "¿Cuál es la multa por llevar un perro a una playa cerrada de Albufeira?",
-          "a": "Las patrullas marítimas de la GNR ponen multas in situ de entre 60 y 120 € por llevar un perro a una playa cerrada del 1 de mayo al 30 de septiembre. Los reincidentes pueden ser multados hasta 250 €."
+          "q": "¿Qué playa de Albufeira es mejor para un perro?",
+          "a": "Quieter coves east of town such as Barranco das Belharucas and Cova Redonda are the easiest with a dog, and the long Praia dos Salgados is a fine off-season walk. En todos los casos mantén al perro con correa, recoge y aléjate de las zonas de baño vigiladas y acotadas en verano."
+        },
+        {
+          "q": "¿Cuándo es la temporada de baño en Portugal?",
+          "a": "No hay una fecha nacional única: la de cada playa la fija su propio edital, pero suele ir de aproximadamente junio a septiembre. Entonces se aplican las prohibiciones de perros en playas concesionadas, comprueba el cartel de la playa que vayas a visitar."
+        },
+        {
+          "q": "¿Algún consejo para un día de playa con perro cerca de Albufeira?",
+          "a": "The Algarve sun is strong, so early morning or late afternoon is best for a dog. Lleva agua y sombra, evita el calor del mediodía en la arena oscura y enjuaga las patas tras la sal y la arena caliente. Un perro tranquilo con correa mantiene acogedoras estas playas."
         }
       ],
       "faqsPt": [
         {
-          "q": "Posso levar o meu cão à praia em Albufeira no verão?",
-          "a": "Não às praias principais do centro (Praia dos Pescadores, Praia da Oura, Praia de Santa Eulália, Praia da Galé) que proíbem cães de 1 de maio a 30 de setembro. Use a Praia do Barranco das Belharucas ou a Praia da Cova Redonda (15 km a oeste) para acesso canino todo o ano."
+          "q": "Posso levar o meu cão à praia em Albufeira?",
+          "a": "Fora da época balnear oficial (sensivelmente de junho a setembro), os cães são muito bem-vindos na areia livre com trela. Na época, as praias concessionadas com Bandeira Azul em geral proíbem os cães: vá a um troço não concessionado ou vá cedo e tarde. Leia sempre o edital afixado."
         },
         {
-          "q": "Qual é a coima por levar um cão a uma praia interdita em Albufeira?",
-          "a": "As patrulhas marítimas da GNR aplicam coimas no local entre 60 e 120 € por levar um cão a uma praia interdita de 1 de maio a 30 de setembro. Reincidentes podem ser multados até 250 €."
+          "q": "Que praia de Albufeira é melhor para um cão?",
+          "a": "Quieter coves east of town such as Barranco das Belharucas and Cova Redonda are the easiest with a dog, and the long Praia dos Salgados is a fine off-season walk. Em todos os casos mantenha o cão com trela, recolha os dejetos e afaste-se das zonas balneares vigiadas e delimitadas no verão."
+        },
+        {
+          "q": "Quando é a época balnear em Portugal?",
+          "a": "Não há uma data nacional única: a de cada praia é definida pelo seu próprio edital, mas decorre normalmente de cerca de junho a setembro. É aí que se aplicam as proibições de cães nas praias concessionadas, verifique o edital da praia que vai visitar."
+        },
+        {
+          "q": "Alguma dica para um dia de praia com cão perto de Albufeira?",
+          "a": "The Algarve sun is strong, so early morning or late afternoon is best for a dog. Leve água e sombra, evite o calor do meio-dia na areia escura e lave as patas depois do sal e da areia quente. Um cão calmo com trela mantém estas praias acolhedoras."
         }
       ],
       "titleDe": "Hundefreundliche Strände bei Albufeira",
@@ -786,32 +818,56 @@
       "introIt": "La maggior parte delle spiagge dell'Algarve vieta i cani dal 1 maggio al 30 settembre (multe fino a 120 euro fatte rispettare dalle pattuglie marittime della GNR), ma alcune spiagge designate per cani tutto l'anno si trovano a 15-25 minuti da Albufeira, e inoltre tutte le spiagge riaprono ai cani dal 1 ottobre al 30 aprile.",
       "faqsDe": [
         {
-          "q": "Kann ich meinen Hund im Sommer an den Strand in Albufeira mitnehmen?",
-          "a": "Nicht an den Hauptstränden der Stadt (Praia dos Pescadores, Praia da Oura, Praia de Santa Eulália, Praia da Galé), die Hunde vom 1. Mai bis 30. September verbieten. Nutzen Sie die Praia do Barranco das Belharucas oder die Praia da Cova Redonda (15 km westlich) für ganzjährigen Hundezugang."
+          "q": "Darf ich meinen Hund in Albufeira an den Strand mitnehmen?",
+          "a": "Außerhalb der offiziellen Badesaison (etwa Juni bis September) sind Hunde angeleint auf dem offenen Sand weithin willkommen. In der Saison verbieten konzessionierte Blaue-Flagge-Strände meist Hunde: nimm einen nicht konzessionierten Abschnitt oder komm früh und spät. Lies immer das edital-Schild."
         },
         {
-          "q": "Wie hoch ist die Strafe, wenn ich einen Hund an einen gesperrten Strand in Albufeira mitnehme?",
-          "a": "Die GNR-Meerespolizei verhängt vor Ort Geldstrafen von 60 € bis 120 € für Hunde an einem gesperrten Strand während des Zeitraums 1. Mai bis 30. September. Bei wiederholten Verstößen können Strafen bis zu 250 € verhängt werden."
+          "q": "Welcher Strand in Albufeira ist am besten für einen Hund?",
+          "a": "Quieter coves east of town such as Barranco das Belharucas and Cova Redonda are the easiest with a dog, and the long Praia dos Salgados is a fine off-season walk. Halte den Hund in jedem Fall angeleint, räume auf und meide im Sommer die abgesperrten bewachten Badezonen."
+        },
+        {
+          "q": "Wann ist die Badesaison in Portugal?",
+          "a": "Es gibt kein einheitliches nationales Datum: die jedes Strandes legt sein eigenes edital fest, läuft aber meist von etwa Juni bis September. Dann gelten die Hundeverbote an konzessionierten Stränden, prüfe das Schild am geplanten Strand."
+        },
+        {
+          "q": "Tipps für einen Strandtag mit Hund bei Albufeira?",
+          "a": "The Algarve sun is strong, so early morning or late afternoon is best for a dog. Bring Wasser und Schatten mit, meide die Mittagshitze auf dunklem Sand und spüle die Pfoten nach Salz und heißem Sand ab. Ein ruhiger, angeleinter Hund hält diese Strände einladend."
         }
       ],
       "faqsNl": [
         {
-          "q": "Kan ik 's zomers mijn hond meenemen naar het strand in Albufeira?",
-          "a": "Niet naar de hoofdstranden van de stad (Praia dos Pescadores, Praia da Oura, Praia de Santa Eulália, Praia da Galé), die van 1 mei tot 30 september honden verbieden. Gebruik de Praia do Barranco das Belharucas of de Praia da Cova Redonda (15 km ten westen) voor toegang het hele jaar door."
+          "q": "Mag ik mijn hond mee naar het strand in Albufeira?",
+          "a": "Buiten het officiële badseizoen (ongeveer juni tot september) zijn honden aangelijnd op het open zand ruim welkom. In het seizoen verbieden geconcessioneerde Blauwe Vlag-stranden meestal honden: kies een niet-geconcessioneerd stuk of kom vroeg en laat. Lees altijd het edital-bord."
         },
         {
-          "q": "Hoe hoog is de boete als ik een hond meeneem naar een gesloten strand in Albufeira?",
-          "a": "De GNR-zeepolitie legt ter plekke boetes van 60 € tot 120 € op voor honden op een gesloten strand tijdens de periode 1 mei tot 30 september. Bij herhaalde overtredingen kunnen boetes tot 250 € worden opgelegd."
+          "q": "Welk strand in Albufeira is het best voor een hond?",
+          "a": "Quieter coves east of town such as Barranco das Belharucas and Cova Redonda are the easiest with a dog, and the long Praia dos Salgados is a fine off-season walk. Houd de hond in elk geval aangelijnd, ruim op en blijf in de zomer weg van de afgezette bewaakte badzones."
+        },
+        {
+          "q": "Wanneer is het badseizoen in Portugal?",
+          "a": "Er is geen enkele nationale datum: dat van elk strand wordt bepaald door zijn eigen edital, maar loopt doorgaans van ongeveer juni tot september. Dan gelden de hondenverboden op geconcessioneerde stranden, controleer het bord bij het strand dat je wilt bezoeken."
+        },
+        {
+          "q": "Tips voor een stranddag met een hond bij Albufeira?",
+          "a": "The Algarve sun is strong, so early morning or late afternoon is best for a dog. Neem water en schaduw mee, vermijd de middaghitte op donker zand en spoel de pootjes na zout en heet zand. Een rustige, aangelijnde hond houdt deze stranden gastvrij."
         }
       ],
       "faqsIt": [
         {
-          "q": "Posso portare il mio cane in spiaggia ad Albufeira d'estate?",
-          "a": "Non sulle spiagge principali della città (Praia dos Pescadores, Praia da Oura, Praia de Santa Eulália, Praia da Galé) che vietano i cani dal 1 maggio al 30 settembre. Usa Praia do Barranco das Belharucas o Praia da Cova Redonda (15 km a ovest) per l'accesso ai cani tutto l'anno."
+          "q": "Posso portare il mio cane in spiaggia a Albufeira?",
+          "a": "Fuori dalla stagione balneare ufficiale (all'incirca da giugno a settembre) i cani sono ampiamente benvenuti sulla sabbia libera al guinzaglio. In stagione, le spiagge concessionate con Bandiera Blu in genere vietano i cani: scegli un tratto non concessionato o vai presto e tardi. Leggi sempre il cartello edital."
         },
         {
-          "q": "Qual è la multa per portare un cane su una spiaggia chiusa ad Albufeira?",
-          "a": "Le pattuglie marittime della GNR danno multe sul posto da 60 a 120 euro per i cani su una spiaggia chiusa durante il periodo 1 maggio-30 settembre. I recidivi possono arrivare fino a 250 euro."
+          "q": "Quale spiaggia di Albufeira è la migliore per un cane?",
+          "a": "Quieter coves east of town such as Barranco das Belharucas and Cova Redonda are the easiest with a dog, and the long Praia dos Salgados is a fine off-season walk. In ogni caso tieni il cane al guinzaglio, raccogli i bisogni e stai lontano dalle zone balneari sorvegliate e transennate in estate."
+        },
+        {
+          "q": "Quando è la stagione balneare in Portogallo?",
+          "a": "Non c'è una data nazionale unica: quella di ogni spiaggia è fissata dal proprio edital, ma di solito va da circa giugno a settembre. È allora che valgono i divieti per i cani sulle spiagge concessionate, controlla il cartello della spiaggia che vuoi visitare."
+        },
+        {
+          "q": "Consigli per una giornata in spiaggia con un cane vicino a Albufeira?",
+          "a": "The Algarve sun is strong, so early morning or late afternoon is best for a dog. Porta acqua e ombra, evita il caldo di mezzogiorno sulla sabbia scura e sciacqua le zampe dopo il sale e la sabbia calda. Un cane tranquillo al guinzaglio mantiene accoglienti queste spiagge."
         }
       ]
     },

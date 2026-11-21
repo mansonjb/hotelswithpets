@@ -3,7 +3,7 @@
   "name": "Lagos",
   "country": "Portugal",
   "flag": "🇵🇹",
-  "lastUpdated": "2026-06-05",
+  "lastUpdated": "2026-11-22",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Lagos",
@@ -784,58 +784,74 @@
       ],
       "faqsEn": [
         {
-          "q": "Can my dog swim at Lagos beaches in summer?",
-          "a": "Officially restricted at most municipal beaches between June 15 and September 15. The exception is the marked dog zone at Praia de Porto de Mós, open year-round."
+          "q": "Can I take my dog to the beach in Lagos?",
+          "a": "Meia Praia is a long open beach that works well off-season, and the quieter coves away from the central concessions suit a dog. Outside the official bathing season (roughly June to September) dogs are widely welcome on the open sand on a leash; concessioned Blue Flag beaches generally ban them in season. Always read the beach's edital sign."
         },
         {
-          "q": "Which Lagos beach is the most dog-tolerant year-round?",
-          "a": "Praia de Porto de Mós has a permanent fenced off-leash dog zone, open even in summer. Meia Praia is best in shoulder season (October-May) when the 4 km of sand is virtually empty."
+          "q": "When is the bathing season in Portugal?",
+          "a": "There is no single national date: each beach's season is set by its own edital, usually from around June to September. That is when dog bans apply on concessioned beaches, so check the sign at the beach you visit."
         },
         {
-          "q": "Are the Atlantic currents safe for my dog?",
-          "a": "Meia Praia is gently sloping and protected by the Lagos breakwater, generally safe for confident swimmers. The western cliff beaches (Camilo, Dona Ana, Pinhão) have stronger currents; keep your dog on a long line."
+          "q": "Which beach near Lagos is best for a dog?",
+          "a": "The quieter, non-concessioned stretches away from the busy central beaches suit a dog best. Keep leashed, pick up, and stay clear of the roped-off bathing zones and protected dunes in summer."
+        },
+        {
+          "q": "Any tips for a dog beach day near Lagos?",
+          "a": "Avoid the midday Algarve heat, bring water and shade, rinse paws after salt and hot sand, and keep a quiet leashed dog away from the busy concessions."
         }
       ],
       "faqsFr": [
         {
-          "q": "Mon chien peut-il nager sur les plages de Lagos en été ?",
-          "a": "Officiellement restreint sur la plupart des plages municipales entre le 15 juin et le 15 septembre. L'exception est la zone canine balisée de Praia de Porto de Mós, ouverte toute l'année."
+          "q": "Puis-je emmener mon chien à la plage à Lagos?",
+          "a": "Meia Praia is a long open beach that works well off-season, and the quieter coves away from the central concessions suit a dog. Hors saison balnéaire officielle (environ juin à septembre), les chiens sont largement admis sur le sable libre en laisse; les plages concessionnées à Pavillon Bleu les interdisent en général en saison. Lisez toujours l'edital affiché."
         },
         {
-          "q": "Quelle plage de Lagos est la plus dog-tolerant toute l'année ?",
-          "a": "Praia de Porto de Mós dispose d'une zone canine sans laisse permanente, ouverte même en été. Meia Praia est idéale en demi-saison (octobre-mai) quand les 4 km de sable sont quasiment vides."
+          "q": "Quand a lieu la saison balnéaire au Portugal?",
+          "a": "Pas de date nationale unique: la saison de chaque plage est fixée par son edital, généralement d'environ juin à septembre. C'est là que s'appliquent les interdictions sur les plages concessionnées, vérifiez le panneau."
         },
         {
-          "q": "Les courants atlantiques sont-ils sûrs pour mon chien ?",
-          "a": "Meia Praia descend en pente douce et est protégée par le brise-lames de Lagos, généralement sûre pour les nageurs confirmés. Les plages de falaise ouest (Camilo, Dona Ana, Pinhão) ont des courants plus forts ; gardez votre chien en longe."
+          "q": "Quelle plage près de Lagos est la meilleure pour un chien?",
+          "a": "Les portions plus calmes non concessionnées, loin des plages centrales fréquentées, conviennent le mieux. Gardez le chien en laisse, ramassez, et évitez les zones de baignade délimitées et les dunes protégées en été."
+        },
+        {
+          "q": "Des conseils pour une journée plage avec un chien près de Lagos?",
+          "a": "Évitez la chaleur de midi en Algarve, emportez eau et ombre, rincez les pattes après le sel et le sable chaud, et gardez un chien calme en laisse loin des concessions animées."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Mi perro puede nadar en las playas de Lagos en verano?",
-          "a": "Oficialmente restringido en la mayoría de las playas municipales entre el 15 de junio y el 15 de septiembre. La excepción es la zona canina señalizada de Praia de Porto de Mós, abierta todo el año."
+          "q": "¿Puedo llevar a mi perro a la playa en Lagos?",
+          "a": "Meia Praia is a long open beach that works well off-season, and the quieter coves away from the central concessions suit a dog. Fuera de la temporada de baño oficial (más o menos de junio a septiembre), los perros son muy bienvenidos en la arena libre con correa; las playas concesionadas con Bandera Azul suelen prohibirlos en temporada. Lee siempre el edital."
         },
         {
-          "q": "¿Qué playa de Lagos es la más dog-tolerant todo el año?",
-          "a": "Praia de Porto de Mós tiene una zona canina sin correa permanente, abierta incluso en verano. Meia Praia es ideal en temporada baja (octubre-mayo) cuando los 4 km de arena están prácticamente vacíos."
+          "q": "¿Cuándo es la temporada de baño en Portugal?",
+          "a": "No hay una fecha nacional única: la de cada playa la fija su edital, normalmente de aproximadamente junio a septiembre. Entonces se aplican las prohibiciones en las playas concesionadas, comprueba el cartel."
         },
         {
-          "q": "¿Las corrientes atlánticas son seguras para mi perro?",
-          "a": "Meia Praia baja en pendiente suave y está protegida por el rompeolas de Lagos, generalmente segura para nadadores confirmados. Las playas de acantilado oeste (Camilo, Dona Ana, Pinhão) tienen corrientes más fuertes; mantén a tu perro con correa larga."
+          "q": "¿Qué playa cerca de Lagos es mejor para un perro?",
+          "a": "Los tramos más tranquilos no concesionados, lejos de las playas centrales concurridas, son los mejores. Mantén al perro con correa, recoge y aléjate de las zonas de baño acotadas y las dunas protegidas en verano."
+        },
+        {
+          "q": "¿Algún consejo para un día de playa con perro cerca de Lagos?",
+          "a": "Evita el calor del mediodía del Algarve, lleva agua y sombra, enjuaga las patas tras la sal y la arena caliente, y mantén un perro tranquilo con correa lejos de las concesiones concurridas."
         }
       ],
       "faqsPt": [
         {
-          "q": "O meu cão pode nadar nas praias de Lagos no verão?",
-          "a": "Oficialmente restrito na maioria das praias municipais entre 15 de junho e 15 de setembro. A excepção é a zona canina sinalizada da Praia de Porto de Mós, aberta o ano inteiro."
+          "q": "Posso levar o meu cão à praia em Lagos?",
+          "a": "Meia Praia is a long open beach that works well off-season, and the quieter coves away from the central concessions suit a dog. Fora da época balnear oficial (sensivelmente de junho a setembro), os cães são muito bem-vindos na areia livre com trela; as praias concessionadas com Bandeira Azul em geral proíbem-nos na época. Leia sempre o edital afixado."
         },
         {
-          "q": "Qual a praia de Lagos mais dog-tolerant o ano inteiro?",
-          "a": "A Praia de Porto de Mós tem uma zona canina sem trela permanente, aberta mesmo no verão. A Meia Praia é ideal na meia-estação (outubro-maio) quando os 4 km de areia estão praticamente vazios."
+          "q": "Quando é a época balnear em Portugal?",
+          "a": "Não há uma data nacional única: a de cada praia é definida pelo seu edital, normalmente de cerca de junho a setembro. É aí que se aplicam as proibições nas praias concessionadas, verifique o cartaz."
         },
         {
-          "q": "As correntes atlânticas são seguras para o meu cão?",
-          "a": "A Meia Praia desce em declive suave e fica protegida pelo molhe de Lagos, geralmente segura para nadadores confirmados. As praias de falésia a oeste (Camilo, Dona Ana, Pinhão) têm correntes mais fortes; mantenha o seu cão com trela longa."
+          "q": "Que praia perto de Lagos é melhor para um cão?",
+          "a": "Os troços mais tranquilos não concessionados, longe das praias centrais movimentadas, são os melhores. Mantenha o cão com trela, recolha e afaste-se das zonas de banho delimitadas e das dunas protegidas no verão."
+        },
+        {
+          "q": "Alguma dica para um dia de praia com cão perto de Lagos?",
+          "a": "Evite o calor do meio-dia do Algarve, leve água e sombra, lave as patas depois do sal e da areia quente, e mantenha um cão calmo com trela longe das concessões movimentadas."
         }
       ],
       "titleDe": "Hundestrände bei Lagos (Meia Praia, Porto de Mós, Camilo)",
@@ -846,44 +862,56 @@
       "introIt": "Lagos si trova nel punto di incontro tra le baie di scogliera calcarea dell'Algarve occidentale e la lunga duna aperta di Meia Praia. La stagione balneare ufficiale portoghese va da giugno a settembre, con restrizioni comunali per i cani in quei mesi su tutte le spiagge con bagnino. Fuori stagione (ottobre-maggio), i 4 km di sabbia vuota di Meia Praia diventano una delle migliori spiagge per cani della costa sud.",
       "faqsDe": [
         {
-          "q": "Darf mein Hund im Sommer an den Stränden von Lagos baden?",
-          "a": "Offiziell eingeschränkt an den meisten städtischen Stränden zwischen dem 15. Juni und dem 15. September. Die Ausnahme ist die ausgewiesene Hundezone am Praia de Porto de Mós, die ganzjährig geöffnet ist."
+          "q": "Darf ich meinen Hund in Lagos an den Strand mitnehmen?",
+          "a": "Meia Praia is a long open beach that works well off-season, and the quieter coves away from the central concessions suit a dog. Außerhalb der offiziellen Badesaison (etwa Juni bis September) sind Hunde angeleint auf dem offenen Sand weithin willkommen; konzessionierte Blaue-Flagge-Strände verbieten sie in der Saison meist. Lies immer das edital-Schild."
         },
         {
-          "q": "Welcher Strand von Lagos ist ganzjährig am hundefreundlichsten?",
-          "a": "Der Praia de Porto de Mós verfügt über eine dauerhafte eingezäunte Freilaufzone für Hunde, die selbst im Sommer geöffnet ist. Meia Praia ist in der Nebensaison (Oktober bis Mai) am besten, wenn die 4 km Sand nahezu leer sind."
+          "q": "Wann ist die Badesaison in Portugal?",
+          "a": "Es gibt kein einheitliches nationales Datum: die jedes Strandes legt sein edital fest, meist von etwa Juni bis September. Dann gelten die Hundeverbote an konzessionierten Stränden, prüfe das Schild."
         },
         {
-          "q": "Sind die Atlantikströmungen für meinen Hund sicher?",
-          "a": "Meia Praia fällt sanft ab und ist durch die Hafenmole von Lagos geschützt, generell sicher für sichere Schwimmer. Die westlichen Klippenstrände (Camilo, Dona Ana, Pinhão) haben stärkere Strömungen; halten Sie Ihren Hund dort an einer langen Leine."
+          "q": "Welcher Strand bei Lagos ist am besten für einen Hund?",
+          "a": "Die ruhigeren, nicht konzessionierten Abschnitte abseits der vollen zentralen Strände passen am besten. Halte den Hund angeleint, räume auf und meide im Sommer die abgesperrten Badezonen und geschützten Dünen."
+        },
+        {
+          "q": "Tipps für einen Strandtag mit Hund bei Lagos?",
+          "a": "Meide die Mittagshitze der Algarve, bring Wasser und Schatten, spüle die Pfoten nach Salz und heißem Sand, und halte einen ruhigen angeleinten Hund fern von den vollen Konzessionen."
         }
       ],
       "faqsNl": [
         {
-          "q": "Mag mijn hond in de zomer zwemmen bij de stranden van Lagos?",
-          "a": "Officieel beperkt op de meeste stadsstranden tussen 15 juni en 15 september. De uitzondering is de aangewezen hondenzone bij Praia de Porto de Mós, die het hele jaar open is."
+          "q": "Mag ik mijn hond mee naar het strand in Lagos?",
+          "a": "Meia Praia is a long open beach that works well off-season, and the quieter coves away from the central concessions suit a dog. Buiten het officiële badseizoen (ongeveer juni tot september) zijn honden aangelijnd op het open zand ruim welkom; geconcessioneerde Blauwe Vlag-stranden verbieden ze meestal in het seizoen. Lees altijd het edital-bord."
         },
         {
-          "q": "Welk strand van Lagos is het hele jaar het hondvriendelijkst?",
-          "a": "Praia de Porto de Mós heeft een permanente omheinde losloopzone voor honden, die zelfs 's zomers open is. Meia Praia is het beste in het laagseizoen (oktober tot mei), wanneer de 4 km zand vrijwel leeg is."
+          "q": "Wanneer is het badseizoen in Portugal?",
+          "a": "Er is geen enkele nationale datum: dat van elk strand wordt bepaald door zijn edital, meestal van ongeveer juni tot september. Dan gelden de hondenverboden op geconcessioneerde stranden, controleer het bord."
         },
         {
-          "q": "Zijn de Atlantische stromingen veilig voor mijn hond?",
-          "a": "Meia Praia loopt zacht af en is beschut door de havenpier van Lagos, over het algemeen veilig voor zekere zwemmers. De westelijke klifstranden (Camilo, Dona Ana, Pinhão) hebben sterkere stromingen; houd je hond daar aan een lange lijn."
+          "q": "Welk strand bij Lagos is het best voor een hond?",
+          "a": "De rustigere, niet-geconcessioneerde stukken weg van de drukke centrale stranden passen het best. Houd de hond aangelijnd, ruim op en blijf in de zomer weg van de afgezette badzones en beschermde duinen."
+        },
+        {
+          "q": "Tips voor een stranddag met een hond bij Lagos?",
+          "a": "Vermijd de middaghitte van de Algarve, neem water en schaduw mee, spoel de pootjes na zout en heet zand, en houd een rustige aangelijnde hond weg van de drukke concessies."
         }
       ],
       "faqsIt": [
         {
-          "q": "Il mio cane può fare il bagno nelle spiagge di Lagos d'estate?",
-          "a": "Ufficialmente è limitato nella maggior parte delle spiagge comunali tra il 15 giugno e il 15 settembre. L'eccezione è la zona cani segnalata a Praia de Porto de Mós, aperta tutto l'anno."
+          "q": "Posso portare il mio cane in spiaggia a Lagos?",
+          "a": "Meia Praia is a long open beach that works well off-season, and the quieter coves away from the central concessions suit a dog. Fuori dalla stagione balneare ufficiale (all'incirca da giugno a settembre) i cani sono ampiamente benvenuti sulla sabbia libera al guinzaglio; le spiagge concessionate con Bandiera Blu in genere li vietano in stagione. Leggi sempre il cartello edital."
         },
         {
-          "q": "Quale spiaggia di Lagos è la più tollerante con i cani tutto l'anno?",
-          "a": "Praia de Porto de Mós ha una zona cani permanente e recintata, senza guinzaglio, aperta anche d'estate. Meia Praia è ottima nella bassa stagione (ottobre-maggio), quando i suoi 4 km di sabbia sono quasi deserti."
+          "q": "Quando è la stagione balneare in Portogallo?",
+          "a": "Non c'è una data nazionale unica: quella di ogni spiaggia è fissata dal suo edital, di solito da circa giugno a settembre. È allora che valgono i divieti sulle spiagge concessionate, controlla il cartello."
         },
         {
-          "q": "Le correnti atlantiche sono sicure per il mio cane?",
-          "a": "Meia Praia digrada dolcemente ed è protetta dal frangiflutti di Lagos, generalmente sicura per nuotatori esperti. Le spiagge di scogliera a ovest (Camilo, Dona Ana, Pinhão) hanno correnti più forti; tieni il cane con una lunghina lì."
+          "q": "Quale spiaggia vicino a Lagos è la migliore per un cane?",
+          "a": "I tratti più tranquilli non concessionati, lontano dalle spiagge centrali affollate, sono i migliori. Tieni il cane al guinzaglio, raccogli e stai lontano dalle zone balneari transennate e dalle dune protette in estate."
+        },
+        {
+          "q": "Consigli per una giornata in spiaggia con un cane vicino a Lagos?",
+          "a": "Evita il caldo di mezzogiorno dell'Algarve, porta acqua e ombra, sciacqua le zampe dopo sale e sabbia calda, e tieni un cane tranquillo al guinzaglio lontano dalle concessioni affollate."
         }
       ]
     },

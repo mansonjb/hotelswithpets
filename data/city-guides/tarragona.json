@@ -3,7 +3,7 @@
   "name": "Tarragona",
   "country": "Spain",
   "flag": "🇪🇸",
-  "lastUpdated": "2026-05-17",
+  "lastUpdated": "2026-11-22",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Tarragona",
@@ -145,32 +145,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Does Tarragona require restaurants to declare pet policies?",
-          "a": "Not strictly, but the city tourism office maintains a curated 'admeten gossos' (dogs welcome) directory since 2020 with around 80 confirmed venues. Catalan health rules separately allow dogs in any food-service area at the owner's discretion as long as they are leashed and outside food preparation zones."
+          "q": "Are Tarragona's restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes, as across Spain a calm leashed dog is welcome at an outdoor table, especially around the Rambla Nova and the old town near the cathedral. Indoors is far less common. Confirm with the venue when you book."
         },
         {
-          "q": "Can I bring a dog to a vermouth bar or tapas counter?",
-          "a": "Yes in nearly every Tarragona vermut bar that has a terrace, and often at the indoor counter outside peak service. Sunday vermut hour (12:00–14:00) is one of the most dog-rich social rituals in the city."
+          "q": "Where is best to eat with a dog in Tarragona?",
+          "a": "The terraces around the Rambla Nova and the old town near the cathedral are the easiest places to find an outdoor table that suits a dog, in the heart of the city."
+        },
+        {
+          "q": "Can my dog come inside a restaurant in Tarragona?",
+          "a": "Usually not; Spanish restaurants generally keep dogs on the outdoor terrace for food-hygiene reasons. In cold or wet weather call ahead, as a few places allow a small, calm dog indoors."
+        },
+        {
+          "q": "Best time to dine with a dog in Tarragona?",
+          "a": "Earlier is calmer, and in summer cooler for paws on stone. Spanish terraces fill late, so an earlier table gives your dog more space and a quieter setting."
         }
       ],
       "faqsFr": [
         {
-          "q": "Tarragone oblige-t-elle les restaurants à afficher leur politique animaux ?",
-          "a": "Pas strictement, mais l'office de tourisme tient depuis 2020 un annuaire « admeten gossos » (chiens acceptés) avec environ 80 adresses confirmées. Le règlement sanitaire catalan permet d'admettre les chiens dans toute zone de service à la discrétion du gérant, à condition qu'ils soient en laisse et hors zone de préparation."
+          "q": "Les restaurants de Tarragona acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: comme partout en Espagne, un chien calme en laisse est bienvenu en extérieur, surtout autour de la Rambla Nova et la vieille ville près de la cathédrale. En salle, c'est bien plus rare. Confirmez à la réservation."
         },
         {
-          "q": "Puis-je entrer dans un bar à vermouth ou un comptoir à tapas avec un chien ?",
-          "a": "Oui dans presque tous les bars à vermut de Tarragone qui ont une terrasse, et souvent au comptoir en dehors du coup de feu. L'heure du vermut dominical (12h–14h) est l'un des rituels sociaux les plus chien-friendly de la ville."
+          "q": "Où manger avec un chien à Tarragona?",
+          "a": "Les terrasses autour de la Rambla Nova et la vieille ville près de la cathédrale sont les plus faciles pour une table en extérieur adaptée à un chien, au cœur de la ville."
+        },
+        {
+          "q": "Mon chien peut-il entrer dans un restaurant à Tarragona?",
+          "a": "En général non; les restaurants espagnols gardent les chiens en terrasse pour l'hygiène. Par temps froid ou pluvieux, appelez à l'avance: quelques lieux acceptent un petit chien calme en salle."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Tarragona?",
+          "a": "Plus tôt, c'est plus calme et, en été, plus frais pour les coussinets sur la pierre. Les terrasses espagnoles se remplissent tard, une table plus tôt offre plus d'espace."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Tarragona obliga a los restaurantes a declarar su política con mascotas?",
-          "a": "No estrictamente, pero la oficina de turismo mantiene desde 2020 un directorio «admeten gossos» (perros admitidos) con unas 80 direcciones confirmadas. La normativa sanitaria catalana permite admitir perros en cualquier zona de servicio a criterio del propietario, siempre con correa y fuera de la zona de preparación."
+          "q": "¿Los restaurantes de Tarragona admiten perros?",
+          "a": "En las terrazas normalmente sí: como en toda España, un perro tranquilo con correa es bienvenido al aire libre, sobre todo alrededor de la Rambla Nova y el casco antiguo junto a la catedral. En el interior es mucho menos habitual. Confírmalo al reservar."
         },
         {
-          "q": "¿Puedo entrar en un bar de vermut o una barra de tapas con perro?",
-          "a": "Sí en casi todos los bares de vermut con terraza de Tarragona, y a menudo en la barra fuera de la hora punta. La hora del vermut del domingo (12:00–14:00) es uno de los rituales sociales más dog-friendly de la ciudad."
+          "q": "¿Dónde comer con perro en Tarragona?",
+          "a": "Las terrazas alrededor de la Rambla Nova y el casco antiguo junto a la catedral son lo más fácil para una mesa al aire libre que venga bien a un perro, en el corazón de la ciudad."
+        },
+        {
+          "q": "¿Puede entrar mi perro en un restaurante de Tarragona?",
+          "a": "Normalmente no; los restaurantes españoles suelen mantener a los perros en la terraza por higiene. Con frío o lluvia, llama antes: algunos sitios admiten un perro pequeño y tranquilo dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Tarragona?",
+          "a": "Pronto es más tranquilo y, en verano, más fresco para las almohadillas sobre la piedra. Las terrazas españolas se llenan tarde, una mesa más temprana da más espacio."
         }
       ],
       "titlePt": "Restaurantes que aceitam animais em Tarragona",
@@ -182,12 +206,20 @@
       ],
       "faqsPt": [
         {
-          "q": "Tarragona exige que os restaurantes declarem as suas políticas para animais?",
-          "a": "Não em rigor, mas o gabinete de turismo da cidade mantém um diretório curado 'admeten gossos' (cães bem-vindos) desde 2020, com cerca de 80 locais confirmados. As regras de saúde catalãs autorizam, em separado, cães em qualquer zona de restauração ao critério do proprietário, desde que estejam com trela e fora das zonas de preparação de alimentos."
+          "q": "Os restaurantes de Tarragona aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: como em toda a Espanha, um cão calmo com trela é bem-vindo ao ar livre, sobretudo à volta de a Rambla Nova e o centro histórico junto à catedral. No interior é muito menos comum. Confirme ao reservar."
         },
         {
-          "q": "Posso levar um cão a um bar de vermute ou a um balcão de tapas?",
-          "a": "Sim, em quase todos os bares de vermute de Tarragona que têm esplanada, e muitas vezes no balcão interior fora das horas de maior afluência. A hora do vermute ao domingo (12:00 às 14:00) é um dos rituais sociais com mais cães da cidade."
+          "q": "Onde comer com cão em Tarragona?",
+          "a": "As esplanadas à volta de a Rambla Nova e o centro histórico junto à catedral são o mais fácil para uma mesa ao ar livre adequada a um cão, no coração da cidade."
+        },
+        {
+          "q": "O meu cão pode entrar num restaurante em Tarragona?",
+          "a": "Normalmente não; os restaurantes espanhóis costumam manter os cães na esplanada por higiene. Com frio ou chuva, ligue antes: alguns locais admitem um cão pequeno e calmo lá dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Tarragona?",
+          "a": "Cedo é mais tranquilo e, no verão, mais fresco para as patas na pedra. As esplanadas espanholas enchem tarde, uma mesa mais cedo dá mais espaço."
         }
       ],
       "titleDe": "Haustierfreundliche Restaurants in Tarragona",
@@ -198,32 +230,56 @@
       "introIt": "Tarragona promuove attivamente la ristorazione pet-friendly già dal gennaio 2020, quando l'ente turistico comunale (Tarragona Turisme) ha aggiunto un filtro pet-friendly alla sua guida dei ristoranti, rendendo visibili circa 80 locali confermati pet-friendly su circa 240 ristoranti in città. Questo rende la città una delle medie città spagnole più facili in cui organizzare i pasti con un animale. La tradizione catalana valorizza i pranzi lunghi e le terrazze ombreggiate, e i tre locali indicati sotto sono quelli che ricorrono sempre nelle guide regionali pet-friendly e nel filtro pet-friendly di TheFork per Tarragona.",
       "faqsDe": [
         {
-          "q": "Verlangt Tarragona von Restaurants, ihre Haustierpolitik anzugeben?",
-          "a": "Nicht zwingend, aber das städtische Tourismusbüro führt seit 2020 ein kuratiertes Verzeichnis 'admeten gossos' (Hunde willkommen) mit rund 80 bestätigten Lokalen. Die katalanischen Gesundheitsvorschriften erlauben Hunde separat nach Ermessen des Inhabers in jedem Gastronomiebereich, solange sie angeleint sind und sich außerhalb der Essenszubereitungszonen aufhalten."
+          "q": "Sind die Restaurants von Tarragona hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: wie überall in Spanien ist ein ruhiger angeleinter Hund im Freien willkommen, vor allem rund um die Rambla Nova und die Altstadt nahe der Kathedrale. Im Innenraum deutlich seltener. Bestätige es bei der Reservierung."
         },
         {
-          "q": "Darf ich einen Hund in eine Vermut-Bar oder an die Tapas-Theke mitnehmen?",
-          "a": "Ja, in nahezu jeder Vermut-Bar Tarragonas mit Terrasse, und oft auch an der Innentheke außerhalb der Stoßzeiten. Die sonntägliche Vermut-Stunde (12:00–14:00 Uhr) gehört zu den hundereichsten sozialen Ritualen der Stadt."
+          "q": "Wo isst man in Tarragona am besten mit Hund?",
+          "a": "Die Terrassen rund um die Rambla Nova und die Altstadt nahe der Kathedrale sind am einfachsten für einen Außentisch mit Hund, mitten in der Stadt."
+        },
+        {
+          "q": "Darf mein Hund in Tarragona mit ins Restaurant?",
+          "a": "Meist nicht; spanische Restaurants halten Hunde aus Hygienegründen auf der Terrasse. Bei Kälte oder Regen ruf vorher an: einige Orte lassen einen kleinen ruhigen Hund hinein."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Tarragona?",
+          "a": "Früher ist ruhiger und im Sommer kühler für die Pfoten auf dem Stein. Spanische Terrassen füllen sich spät, ein früherer Tisch gibt mehr Platz."
         }
       ],
       "faqsNl": [
         {
-          "q": "Verplicht Tarragona restaurants hun huisdierenbeleid te vermelden?",
-          "a": "Niet verplicht, maar het gemeentelijke toeristenbureau houdt sinds 2020 een gecureerde lijst 'admeten gossos' (honden welkom) bij met zo'n 80 bevestigde zaken. De Catalaanse gezondheidsvoorschriften staan honden apart toe naar goeddunken van de eigenaar in elke horecaruimte, zolang ze aan de lijn zijn en buiten de voedselbereidingszones blijven."
+          "q": "Zijn de restaurants van Tarragona hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: zoals overal in Spanje is een rustige aangelijnde hond buiten welkom, vooral rond de Rambla Nova en de oude stad bij de kathedraal. Binnen veel minder gebruikelijk. Bevestig het bij het reserveren."
         },
         {
-          "q": "Mag ik een hond meenemen naar een vermutbar of aan de tapastoog?",
-          "a": "Ja, in vrijwel elke vermutbar van Tarragona met terras, en vaak ook aan de binnentoog buiten de spitsuren. Het zondagse vermuturtje (12:00-14:00 uur) is een van de hondrijkste sociale rituelen van de stad."
+          "q": "Waar kun je het best met een hond eten in Tarragona?",
+          "a": "De terrassen rond de Rambla Nova en de oude stad bij de kathedraal zijn het makkelijkst voor een buitentafel met hond, in het hart van de stad."
+        },
+        {
+          "q": "Mag mijn hond binnen in een restaurant in Tarragona?",
+          "a": "Meestal niet; Spaanse restaurants houden honden om hygiëne buiten op het terras. Bij kou of regen bel vooraf: enkele plekken laten een kleine, rustige hond binnen."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Tarragona?",
+          "a": "Vroeger is rustiger en in de zomer koeler voor de pootjes op steen. Spaanse terrassen lopen laat vol, een vroegere tafel geeft meer ruimte."
         }
       ],
       "faqsIt": [
         {
-          "q": "I ristoranti di Tarragona sono obbligati a indicare la loro politica sugli animali?",
-          "a": "Non è obbligatorio, ma l'ente turistico comunale mantiene dal 2020 un elenco curato \"admeten gossos\" (cani ammessi) con circa 80 locali confermati. Il regolamento sanitario catalano permette ai cani, a discrezione del gestore, in qualsiasi locale di ristorazione, purché siano al guinzaglio e restino fuori dalle zone di preparazione del cibo."
+          "q": "I ristoranti di Tarragona accettano i cani?",
+          "a": "In terrazza di solito sì: come in tutta la Spagna, un cane tranquillo al guinzaglio è benvenuto all'aperto, soprattutto intorno a la Rambla Nova e il centro storico vicino alla cattedrale. All'interno molto meno comune. Conferma al momento della prenotazione."
         },
         {
-          "q": "Posso portare un cane in un vermuteria o al bancone delle tapas?",
-          "a": "Sì, in quasi tutte le vermuterie di Tarragona con terrazza, e spesso anche al bancone interno fuori dagli orari di punta. Il vermut della domenica (12:00-14:00) è uno dei rituali sociali più ricchi di cani della città."
+          "q": "Dove mangiare con un cane a Tarragona?",
+          "a": "Le terrazze intorno a la Rambla Nova e il centro storico vicino alla cattedrale sono le più facili per un tavolo all'aperto con un cane, nel cuore della città."
+        },
+        {
+          "q": "Il mio cane può entrare in un ristorante a Tarragona?",
+          "a": "Di solito no; i ristoranti spagnoli tengono i cani in terrazza per igiene. Col freddo o la pioggia telefona prima: alcuni locali ammettono un cane piccolo e tranquillo dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Tarragona?",
+          "a": "Prima è più tranquillo e, d'estate, più fresco per le zampe sulla pietra. Le terrazze spagnole si riempiono tardi, un tavolo più presto dà più spazio."
         }
       ]
     },

@@ -3,7 +3,7 @@
   "name": "Naples",
   "country": "Italy",
   "flag": "🇮🇹",
-  "lastUpdated": "2026-04-23",
+  "lastUpdated": "2026-11-22",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Naples",
@@ -145,44 +145,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Are dogs allowed in Naples restaurants?",
-          "a": "Yes. Italian law permits dogs in food venues by default unless the owner posts a 'no dogs' sign. Most Neapolitan trattorie and pizzerie welcome leashed dogs, especially at outdoor tables."
+          "q": "Are Naples's restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes: a calm leashed dog is widely welcome at an outdoor table in Italy, especially around the Lungomare Caracciolo seafront and the Chiaia district. Inside is less common but not rare, so confirm when you book."
         },
         {
-          "q": "Can I bring a large dog to a Naples pizzeria?",
-          "a": "Large dogs are accepted at most outdoor terraces but the narrow historic alleys and crowded indoor rooms are challenging. Seafront pizzerias (Lungomare, Mergellina) are the easier choice."
+          "q": "Where is best to eat with a dog in Naples?",
+          "a": "The terraces around the Lungomare Caracciolo seafront and the Chiaia district are the easiest places for an outdoor table with a dog, in the heart of the city."
         },
         {
-          "q": "Do Neapolitan restaurants have dog menus?",
-          "a": "Very few do officially, but staff routinely bring water and unsalted bread or plain chicken on request, just ask the waiter."
+          "q": "Can my dog come inside a restaurant in Naples?",
+          "a": "Sometimes, more than in Spain: some osterie and trattorie allow a small, calm dog indoors at the owner's discretion. It is never guaranteed, so call ahead if you need to sit inside."
+        },
+        {
+          "q": "Best time to dine with a dog in Naples?",
+          "a": "Earlier is calmer and cooler for paws on stone in summer. Aim for an outdoor table in a shaded square and keep your dog settled beside you, away from the service paths."
         }
       ],
       "faqsFr": [
         {
-          "q": "Les chiens sont-ils autorisés dans les restaurants de Naples ?",
-          "a": "Oui. La loi italienne permet les chiens dans les établissements de restauration par défaut sauf pancarte contraire. La plupart des trattorie et pizzerie napolitaines accueillent les chiens en laisse, surtout aux tables en terrasse."
+          "q": "Les restaurants de Naples acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: en Italie, un chien calme en laisse est largement bienvenu en extérieur, surtout autour de le front de mer Lungomare Caracciolo et le quartier de Chiaia. En salle, c'est moins courant mais pas rare, confirmez à la réservation."
         },
         {
-          "q": "Puis-je emmener un grand chien dans une pizzeria de Naples ?",
-          "a": "Les grands chiens sont acceptés sur la plupart des terrasses mais les ruelles historiques étroites et les salles bondées sont compliquées. Les pizzerie du front de mer (Lungomare, Mergellina) sont plus simples."
+          "q": "Où manger avec un chien à Naples?",
+          "a": "Les terrasses autour de le front de mer Lungomare Caracciolo et le quartier de Chiaia sont les plus faciles pour une table en extérieur avec un chien, au cœur de la ville."
         },
         {
-          "q": "Les restaurants napolitains proposent-ils des menus pour chiens ?",
-          "a": "Très peu officiellement, mais le personnel apporte systématiquement de l'eau et du pain non salé ou du poulet nature sur simple demande."
+          "q": "Mon chien peut-il entrer dans un restaurant à Naples?",
+          "a": "Parfois, plus qu'en Espagne: certaines osterie et trattorie acceptent un petit chien calme en salle, au gré du gérant. Ce n'est jamais garanti, appelez à l'avance si vous devez vous asseoir à l'intérieur."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Naples?",
+          "a": "Plus tôt, c'est plus calme et plus frais pour les coussinets sur la pierre en été. Visez une table en extérieur sur une place ombragée et gardez le chien installé près de vous, loin des passages de service."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Se admiten perros en los restaurantes de Nápoles?",
-          "a": "Sí. La ley italiana permite perros en los locales de restauración por defecto salvo cartel contrario. La mayoría de trattorie y pizzerías napolitanas admiten perros con correa, especialmente en mesas exteriores."
+          "q": "¿Los restaurantes de Naples admiten perros?",
+          "a": "En las terrazas normalmente sí: en Italia, un perro tranquilo con correa es muy bienvenido al aire libre, sobre todo alrededor de el paseo Lungomare Caracciolo y el barrio de Chiaia. En el interior es menos habitual pero no raro, confírmalo al reservar."
         },
         {
-          "q": "¿Puedo llevar un perro grande a una pizzería de Nápoles?",
-          "a": "Los perros grandes son aceptados en la mayoría de terrazas pero los callejones históricos estrechos y las salas abarrotadas son difíciles. Las pizzerías del paseo marítimo (Lungomare, Mergellina) son más cómodas."
+          "q": "¿Dónde comer con perro en Naples?",
+          "a": "Las terrazas alrededor de el paseo Lungomare Caracciolo y el barrio de Chiaia son lo más fácil para una mesa al aire libre con un perro, en el corazón de la ciudad."
         },
         {
-          "q": "¿Ofrecen menús para perros en los restaurantes napolitanos?",
-          "a": "Muy pocos oficialmente, pero el personal trae agua y pan sin sal o pollo natural a petición."
+          "q": "¿Puede entrar mi perro en un restaurante de Naples?",
+          "a": "A veces, más que en España: algunas osterie y trattorie admiten un perro pequeño y tranquilo dentro, a criterio del dueño. Nunca está garantizado, llama antes si necesitas sentarte dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Naples?",
+          "a": "Pronto es más tranquilo y más fresco para las almohadillas sobre la piedra en verano. Busca una mesa al aire libre en una plaza con sombra y mantén al perro junto a ti, lejos de los pasos del servicio."
         }
       ],
       "titlePt": "Restaurantes pet-friendly em Nápoles",
@@ -194,16 +206,20 @@
       ],
       "faqsPt": [
         {
-          "q": "Os cães são permitidos nos restaurantes de Nápoles?",
-          "a": "Sim. A lei italiana aceita cães nos espaços de restauração por defeito, a menos que o proprietário coloque um aviso de 'proibido cães'. A maioria das trattorie e pizzerie napolitanas acolhe cães com trela, sobretudo nas mesas exteriores."
+          "q": "Os restaurantes de Naples aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: em Itália, um cão calmo com trela é muito bem-vindo ao ar livre, sobretudo à volta de a marginal Lungomare Caracciolo e o bairro de Chiaia. No interior é menos comum mas não raro, confirme ao reservar."
         },
         {
-          "q": "Posso levar um cão grande a uma pizzaria de Nápoles?",
-          "a": "Os cães grandes são aceites na maioria das esplanadas exteriores, mas as vielas históricas estreitas e as salas interiores apinhadas são complicadas. As pizzarias da marginal (Lungomare, Mergellina) são a escolha mais fácil."
+          "q": "Onde comer com cão em Naples?",
+          "a": "As esplanadas à volta de a marginal Lungomare Caracciolo e o bairro de Chiaia são o mais fácil para uma mesa ao ar livre com um cão, no coração da cidade."
         },
         {
-          "q": "Os restaurantes napolitanos têm ementas para cães?",
-          "a": "Muito poucos têm oficialmente, mas a equipa traz habitualmente água e pão sem sal ou frango simples a pedido, basta perguntar ao empregado."
+          "q": "O meu cão pode entrar num restaurante em Naples?",
+          "a": "Às vezes, mais do que em Espanha: algumas osterie e trattorie admitem um cão pequeno e calmo lá dentro, ao critério do dono. Nunca é garantido, ligue antes se precisar de se sentar dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Naples?",
+          "a": "Cedo é mais tranquilo e mais fresco para as patas na pedra no verão. Procure uma mesa ao ar livre numa praça com sombra e mantenha o cão junto de si, longe das passagens do serviço."
         }
       ],
       "titleDe": "Hundefreundliche Restaurants in Neapel",
@@ -214,44 +230,56 @@
       "introIt": "In Italia i cani sono ammessi per legge nei ristoranti, a meno che il proprietario non esponga un cartello con una regola diversa, e Napoli rispetta ampiamente questa regola con la sua fitta rete di trattorie di quartiere e ristoranti a conduzione familiare. Il centro storico (Spaccanapoli, Quartieri Spagnoli) e il lungomare sono le due zone con la maggiore concentrazione di terrazze pet-friendly.",
       "faqsDe": [
         {
-          "q": "Sind Hunde in Restaurants in Neapel erlaubt?",
-          "a": "Ja. Das italienische Gesetz erlaubt Hunde in Gastronomiebetrieben standardmäßig, sofern der Inhaber kein Schild mit \"keine Hunde\" aufstellt. Die meisten neapolitanischen Trattorien und Pizzerien heißen angeleinte Hunde willkommen, besonders an Außentischen."
+          "q": "Sind die Restaurants von Naples hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: in Italien ist ein ruhiger angeleinter Hund im Freien weithin willkommen, vor allem rund um die Uferpromenade Lungomare Caracciolo und das Viertel Chiaia. Im Innenraum seltener, aber nicht selten, bestätige es bei der Reservierung."
         },
         {
-          "q": "Kann ich meinen großen Hund in eine Pizzeria in Neapel mitnehmen?",
-          "a": "Große Hunde sind an den meisten Außenterrassen erlaubt, aber die engen historischen Gassen und überfüllten Innenräume sind schwierig. Pizzerien an der Uferpromenade (Lungomare, Mergellina) sind die einfachere Wahl."
+          "q": "Wo isst man in Naples am besten mit Hund?",
+          "a": "Die Terrassen rund um die Uferpromenade Lungomare Caracciolo und das Viertel Chiaia sind am einfachsten für einen Außentisch mit Hund, mitten in der Stadt."
         },
         {
-          "q": "Haben neapolitanische Restaurants eine Hundespeisekarte?",
-          "a": "Nur wenige haben eine offizielle, aber das Personal bringt auf Anfrage regelmäßig Wasser und ungesalzenes Brot oder pures Hühnchen, einfach den Kellner fragen."
+          "q": "Darf mein Hund in Naples mit ins Restaurant?",
+          "a": "Manchmal, mehr als in Spanien: manche Osterie und Trattorie lassen einen kleinen ruhigen Hund hinein, nach Ermessen des Wirts. Garantiert ist es nie, ruf vorher an, wenn du drinnen sitzen musst."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Naples?",
+          "a": "Früher ist ruhiger und kühler für die Pfoten auf dem Stein im Sommer. Ziele auf einen Außentisch an einem schattigen Platz und halte den Hund bei dir, abseits der Servicewege."
         }
       ],
       "faqsNl": [
         {
-          "q": "Zijn honden toegestaan in restaurants in Napels?",
-          "a": "Ja. De Italiaanse wet staat honden standaard toe in horecagelegenheden, tenzij de eigenaar een bordje met 'geen honden' plaatst. De meeste Napolitaanse trattoria's en pizzeria's verwelkomen aangelijnde honden, vooral aan buitentafels."
+          "q": "Zijn de restaurants van Naples hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: in Italië is een rustige aangelijnde hond buiten ruim welkom, vooral rond de boulevard Lungomare Caracciolo en de wijk Chiaia. Binnen minder gebruikelijk maar niet zeldzaam, bevestig het bij het reserveren."
         },
         {
-          "q": "Kan ik mijn grote hond meenemen naar een pizzeria in Napels?",
-          "a": "Grote honden zijn toegestaan op de meeste buitenterrassen, maar de smalle historische steegjes en overvolle binnenruimtes zijn lastig. Pizzeria's aan de oeverpromenade (Lungomare, Mergellina) zijn de eenvoudigere keuze."
+          "q": "Waar kun je het best met een hond eten in Naples?",
+          "a": "De terrassen rond de boulevard Lungomare Caracciolo en de wijk Chiaia zijn het makkelijkst voor een buitentafel met hond, in het hart van de stad."
         },
         {
-          "q": "Hebben Napolitaanse restaurants een hondenmenu?",
-          "a": "Slechts weinige hebben een officieel menu, maar het personeel brengt op verzoek regelmatig water en ongezouten brood of puur kip, vraag het gewoon aan de ober."
+          "q": "Mag mijn hond binnen in een restaurant in Naples?",
+          "a": "Soms, meer dan in Spanje: sommige osterie en trattorie laten een kleine, rustige hond binnen toe, naar keuze van de uitbater. Gegarandeerd is het nooit, bel vooraf als je binnen moet zitten."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Naples?",
+          "a": "Vroeger is rustiger en koeler voor de pootjes op steen in de zomer. Mik op een buitentafel op een schaduwrijk plein en houd de hond bij je, weg van de looppaden van de bediening."
         }
       ],
       "faqsIt": [
         {
-          "q": "I cani sono ammessi nei ristoranti a Napoli?",
-          "a": "Sì. La legge italiana ammette di default i cani nei locali di ristorazione, a meno che il proprietario non esponga un cartello 'vietato ai cani'. La maggior parte delle trattorie e pizzerie napoletane accoglie i cani al guinzaglio, soprattutto ai tavoli esterni."
+          "q": "I ristoranti di Naples accettano i cani?",
+          "a": "In terrazza di solito sì: in Italia un cane tranquillo al guinzaglio è ampiamente benvenuto all'aperto, soprattutto intorno a il Lungomare Caracciolo e il quartiere di Chiaia. All'interno meno comune ma non raro, conferma al momento della prenotazione."
         },
         {
-          "q": "Posso portare il mio cane grande in una pizzeria a Napoli?",
-          "a": "I cani grandi sono ammessi nella maggior parte delle terrazze esterne, ma i vicoli storici stretti e le sale interne affollate sono complicati. Le pizzerie sul lungomare (Lungomare, Mergellina) sono la scelta più semplice."
+          "q": "Dove mangiare con un cane a Naples?",
+          "a": "Le terrazze intorno a il Lungomare Caracciolo e il quartiere di Chiaia sono le più facili per un tavolo all'aperto con un cane, nel cuore della città."
         },
         {
-          "q": "I ristoranti napoletani hanno un menù per cani?",
-          "a": "Pochi hanno un menù ufficiale, ma il personale spesso porta acqua e pane non salato o pollo semplice su richiesta, basta chiederlo al cameriere."
+          "q": "Il mio cane può entrare in un ristorante a Naples?",
+          "a": "A volte, più che in Spagna: alcune osterie e trattorie ammettono un cane piccolo e tranquillo dentro, a discrezione del gestore. Non è mai garantito, telefona prima se devi sederti dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Naples?",
+          "a": "Prima è più tranquillo e più fresco per le zampe sulla pietra in estate. Punta a un tavolo all'aperto in una piazza ombreggiata e tieni il cane vicino a te, lontano dai passaggi del servizio."
         }
       ]
     },

@@ -3,7 +3,7 @@
   "name": "Rovinj",
   "country": "Croatia",
   "flag": "🇭🇷",
-  "lastUpdated": "2026-06-12",
+  "lastUpdated": "2026-11-22",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Rovinj",
@@ -469,9 +469,132 @@
       "introDe": "Rovinj ist eine der großzügigsten Städte für Hundestrände an der istrischen Küste: Der Tourismusverband Rovinj weist mindestens vier ausgewiesene Hundestrände im unmittelbaren Stadtgebiet aus, drei davon im oder neben dem Waldpark Punta Corrente. Das kroatische Sommerstrandgesetz (15. Mai-15. September) verbietet Hunde an nicht ausgewiesenen öffentlichen Stränden, aber die offiziellen Hundestrände von Rovinj (Plaža Cisterna in der Lone Bay, Hundeabschnitt Plaža Borik, Hundebereich Plaža Mulini, Kieselbucht Plaža Škaraba) sind ganzjährig geöffnet.",
       "introNl": "Rovinj is een van de meest gulle steden voor hondenstranden aan de Istrische kust: de toeristendienst van Rovinj wijst minstens vier officiële hondenstranden aan in het directe stadsgebied, drie daarvan in of naast het bospark Punta Corrente. De Kroatische zomerstrandwet (15 mei-15 september) verbiedt honden op niet-aangewezen openbare stranden, maar de officiële hondenstranden van Rovinj (Plaža Cisterna in Lone Bay, hondengedeelte Plaža Borik, hondengedeelte Plaža Mulini, kiezelbaai Plaža Škaraba) zijn het hele jaar geopend.",
       "introIt": "Rovinj è una delle città più generose per le spiagge per cani sulla costa istriana: l'ente turistico di Rovinj designa almeno quattro spiagge ufficiali per cani nell'area cittadina diretta, tre delle quali dentro o accanto al parco boschivo Punta Corrente. La legge estiva croata sulle spiagge (15 maggio-15 settembre) vieta i cani sulle spiagge pubbliche non designate, ma le spiagge per cani ufficiali di Rovinj (Plaža Cisterna a Lone Bay, zona cani di Plaža Borik, zona cani di Plaža Mulini, la baia di ciottoli Plaža Škaraba) restano aperte tutto l'anno.",
-      "faqsDe": [],
-      "faqsNl": [],
-      "faqsIt": []
+      "faqsDe": [
+        {
+          "q": "Gibt es in Rovinj einen Hundestrand?",
+          "a": "Ja. Rovinj has the Cisterna dog beach at Lone Bay and dog-tolerant shores nearby. Das sind markierte oder eigens eingerichtete Bereiche, in denen Hunde schwimmen dürfen, die verlässliche Option, da an den organisierten Stränden und Stabilimenti Hunde in der Saison meist nicht erlaubt sind."
+        },
+        {
+          "q": "Darf mein Hund in Rovinj schwimmen?",
+          "a": "An den eigenen Hundestränden (bau beach) ja. Anderswo werden Hunde im Sommer von den organisierten Stränden und Liegen ferngehalten: nutze die Hundestrände oder ruhige Abschnitte außerhalb der bewirtschafteten Zonen, an der Leine."
+        },
+        {
+          "q": "Regeln an den Hundestränden von Rovinj?",
+          "a": "Halte den Hund bis zum Hundebadebereich an der Leine, räume auf, bring Wasser und Schatten, und prüfe bei der Ankunft den Aushang jedes Strandes: Zugang und eine mögliche kleine Gebühr werden lokal festgelegt und können je Saison wechseln."
+        },
+        {
+          "q": "Wann besucht man einen Hundestrand bei Rovinj?",
+          "a": "Früh morgens oder am späten Nachmittag im Sommer, gegen Hitze und Mittagsmenge. Außerhalb der Saison ist das Ufer für einen Hund viel entspannter."
+        }
+      ],
+      "faqsNl": [
+        {
+          "q": "Is er een hondenstrand in Rovinj?",
+          "a": "Ja. Rovinj has the Cisterna dog beach at Lone Bay and dog-tolerant shores nearby. Dit zijn gemarkeerde of speciale zones waar honden mogen zwemmen, de betrouwbare optie, want op de georganiseerde stranden en stabilimenti zijn honden in het seizoen meestal niet toegestaan."
+        },
+        {
+          "q": "Mag mijn hond zwemmen in Rovinj?",
+          "a": "Op de speciale hondenstranden (bau beach) wel. Elders worden honden in de zomer weggehouden van de georganiseerde stranden en ligbedden: gebruik de hondenstranden of rustige stukken buiten de beheerde zones, aangelijnd."
+        },
+        {
+          "q": "Regels op de hondenstranden van Rovinj?",
+          "a": "Houd de hond aangelijnd tot de hondenzwemzone, ruim op, neem water en schaduw mee, en bekijk bij aankomst het bord van elk strand: toegang en een mogelijk klein toeslagje worden lokaal bepaald en kunnen per seizoen veranderen."
+        },
+        {
+          "q": "Wanneer een hondenstrand bezoeken bij Rovinj?",
+          "a": "Vroeg in de ochtend of laat in de middag in de zomer, tegen de hitte en de middagdrukte. Buiten het seizoen is de kust veel ontspannener voor een hond."
+        }
+      ],
+      "faqsIt": [
+        {
+          "q": "C'è una spiaggia per cani a Rovinj?",
+          "a": "Sì. Rovinj has the Cisterna dog beach at Lone Bay and dog-tolerant shores nearby. Sono aree segnalate o dedicate (bau beach) dove i cani possono nuotare, l'opzione affidabile, perché sulle spiagge organizzate e negli stabilimenti i cani di solito non sono ammessi in stagione."
+        },
+        {
+          "q": "Il mio cane può fare il bagno a Rovinj?",
+          "a": "Nelle spiagge per cani dedicate (bau beach), sì. Altrove i cani vengono tenuti fuori dalle spiagge organizzate e dai lettini in estate: usa le bau beach o i tratti tranquilli fuori dalle zone gestite, al guinzaglio."
+        },
+        {
+          "q": "Regole nelle bau beach di Rovinj?",
+          "a": "Tieni il cane al guinzaglio fino all'area di balneazione per cani, raccogli, porta acqua e ombra, e verifica all'arrivo l'avviso di ogni spiaggia: l'accesso e un eventuale piccolo supplemento sono stabiliti localmente e possono cambiare per stagione."
+        },
+        {
+          "q": "Quando visitare una bau beach vicino a Rovinj?",
+          "a": "Al mattino presto o nel tardo pomeriggio in estate, per evitare il caldo e la folla di mezzogiorno. Fuori stagione la riva è molto più rilassata per un cane."
+        }
+      ],
+      "faqsEn": [
+        {
+          "q": "Is there a dog beach in Rovinj?",
+          "a": "Yes. Rovinj has the Cisterna dog beach at Lone Bay and dog-tolerant shores nearby. These are marked or dedicated areas where dogs may swim, the reliable option, since on the organised beaches and stabilimenti dogs are usually not allowed in season."
+        },
+        {
+          "q": "Can my dog swim in the sea at Rovinj?",
+          "a": "At the dedicated dog beaches (bau beach), yes. Elsewhere dogs are generally kept off the organised beaches and loungers in summer, so use the dog beaches or quiet stretches outside the managed zones, on a leash."
+        },
+        {
+          "q": "Any rules at the Rovinj dog beaches?",
+          "a": "Keep your dog leashed until the dog-swim area, pick up, bring water and shade, and check each beach's own notice on arrival, as access and any small fee are set locally and can change by season."
+        },
+        {
+          "q": "When is best to visit a dog beach near Rovinj?",
+          "a": "Early morning or late afternoon in summer, to avoid the heat and the midday crowds. Out of season the wider shore is far more relaxed for a dog."
+        }
+      ],
+      "faqsFr": [
+        {
+          "q": "Y a-t-il une plage pour chiens à Rovinj?",
+          "a": "Oui. Rovinj has the Cisterna dog beach at Lone Bay and dog-tolerant shores nearby. Ce sont des espaces balisés ou dédiés où les chiens peuvent nager, l'option fiable, car sur les plages organisées et les stabilimenti les chiens ne sont en général pas admis en saison."
+        },
+        {
+          "q": "Mon chien peut-il se baigner à Rovinj?",
+          "a": "Aux plages pour chiens dédiées (bau beach), oui. Ailleurs, les chiens sont en général tenus à l'écart des plages organisées et des transats en été: utilisez les plages canines ou les portions calmes hors des zones aménagées, en laisse."
+        },
+        {
+          "q": "Des règles aux plages canines de Rovinj?",
+          "a": "Gardez le chien en laisse jusqu'à la zone de baignade canine, ramassez, emportez eau et ombre, et vérifiez l'affichage propre à chaque plage à l'arrivée: l'accès et un éventuel petit supplément sont fixés localement et peuvent changer selon la saison."
+        },
+        {
+          "q": "Quand visiter une plage canine près de Rovinj?",
+          "a": "Tôt le matin ou en fin d'après-midi l'été, pour éviter la chaleur et la foule de midi. Hors saison, le rivage est bien plus détendu pour un chien."
+        }
+      ],
+      "faqsEs": [
+        {
+          "q": "¿Hay una playa para perros en Rovinj?",
+          "a": "Sí. Rovinj has the Cisterna dog beach at Lone Bay and dog-tolerant shores nearby. Son zonas señalizadas o dedicadas donde los perros pueden nadar, la opción fiable, ya que en las playas organizadas y los stabilimenti los perros no suelen admitirse en temporada."
+        },
+        {
+          "q": "¿Puede mi perro bañarse en Rovinj?",
+          "a": "En las playas caninas dedicadas (bau beach), sí. En otros sitios los perros se mantienen fuera de las playas organizadas y las hamacas en verano: usa las playas caninas o los tramos tranquilos fuera de las zonas gestionadas, con correa."
+        },
+        {
+          "q": "¿Alguna norma en las playas caninas de Rovinj?",
+          "a": "Mantén al perro con correa hasta la zona de baño canina, recoge, lleva agua y sombra, y mira el cartel de cada playa al llegar: el acceso y un posible pequeño suplemento se fijan localmente y pueden cambiar por temporada."
+        },
+        {
+          "q": "¿Cuándo visitar una playa canina cerca de Rovinj?",
+          "a": "A primera o última hora en verano, para evitar el calor y la gente del mediodía. Fuera de temporada, la orilla es mucho más relajada para un perro."
+        }
+      ],
+      "faqsPt": [
+        {
+          "q": "Há uma praia para cães em Rovinj?",
+          "a": "Sim. Rovinj has the Cisterna dog beach at Lone Bay and dog-tolerant shores nearby. São zonas sinalizadas ou dedicadas onde os cães podem nadar, a opção fiável, pois nas praias organizadas e nos stabilimenti os cães em geral não são admitidos na época."
+        },
+        {
+          "q": "O meu cão pode nadar em Rovinj?",
+          "a": "Nas praias caninas dedicadas (bau beach), sim. Noutros locais os cães ficam fora das praias organizadas e das espreguiçadeiras no verão: use as praias caninas ou os troços tranquilos fora das zonas geridas, com trela."
+        },
+        {
+          "q": "Alguma regra nas praias caninas de Rovinj?",
+          "a": "Mantenha o cão com trela até à zona de banho canina, recolha, leve água e sombra, e veja o aviso de cada praia à chegada: o acesso e um possível pequeno suplemento são definidos localmente e podem mudar por época."
+        },
+        {
+          "q": "Quando visitar uma praia canina perto de Rovinj?",
+          "a": "De manhã cedo ou ao fim da tarde no verão, para evitar o calor e a multidão do meio-dia. Fora de época, a orla é muito mais descontraída para um cão."
+        }
+      ]
     },
     "vets": {
       "titleEn": "Emergency Vet in Rovinj, Hospitals & Veterinary Clinics",

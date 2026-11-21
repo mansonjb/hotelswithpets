@@ -3,7 +3,7 @@
   "name": "Rimini",
   "country": "Italy",
   "flag": "🇮🇹",
-  "lastUpdated": "2026-05-29",
+  "lastUpdated": "2026-11-22",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Rimini",
@@ -857,32 +857,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Is there a dedicated dog beach in Rimini?",
-          "a": "Yes. Rimini Dog No Problem at Bagno 81-82 is the city's only fully dedicated dog beach and the largest on the Emilia-Romagna coast, with fenced off-leash umbrella suites and a sea-swimming area."
+          "q": "Is there a dog beach in Rimini?",
+          "a": "Yes. Rimini has several \"Dog No Problem\" bau beaches, such as the stretch around Bagno 81-82, made for dogs. These are marked or dedicated areas where dogs may swim, the reliable option, since on the organised beaches and stabilimenti dogs are usually not allowed in season."
         },
         {
-          "q": "When can my dog swim in the sea?",
-          "a": "At Dog No Problem, sea swimming with dogs is permitted only within the buoyed area, roughly 06:00–08:00 and 18:40–21:00. Outside those windows use a rentable dog pool."
+          "q": "Can my dog swim in the sea at Rimini?",
+          "a": "At the dedicated dog beaches (bau beach), yes. Elsewhere dogs are generally kept off the organised beaches and loungers in summer, so use the dog beaches or quiet stretches outside the managed zones, on a leash."
+        },
+        {
+          "q": "Any rules at the Rimini dog beaches?",
+          "a": "Keep your dog leashed until the dog-swim area, pick up, bring water and shade, and check each beach's own notice on arrival, as access and any small fee are set locally and can change by season."
+        },
+        {
+          "q": "When is best to visit a dog beach near Rimini?",
+          "a": "Early morning or late afternoon in summer, to avoid the heat and the midday crowds. Out of season the wider shore is far more relaxed for a dog."
         }
       ],
       "faqsFr": [
         {
-          "q": "Y a-t-il une plage canine dédiée à Rimini ?",
-          "a": "Oui. Rimini Dog No Problem au Bagno 81-82 est la seule plage entièrement dédiée aux chiens de la ville et la plus grande de la côte d'Émilie-Romagne, avec des suites parasol clôturées sans laisse et une zone de baignade."
+          "q": "Y a-t-il une plage pour chiens à Rimini?",
+          "a": "Oui. Rimini has several \"Dog No Problem\" bau beaches, such as the stretch around Bagno 81-82, made for dogs. Ce sont des espaces balisés ou dédiés où les chiens peuvent nager, l'option fiable, car sur les plages organisées et les stabilimenti les chiens ne sont en général pas admis en saison."
         },
         {
-          "q": "Quand mon chien peut-il se baigner dans la mer ?",
-          "a": "À Dog No Problem, la baignade avec chien n'est autorisée que dans la zone balisée, environ 06h00–08h00 et 18h40–21h00. En dehors, utilisez une piscine pour chien à louer."
+          "q": "Mon chien peut-il se baigner à Rimini?",
+          "a": "Aux plages pour chiens dédiées (bau beach), oui. Ailleurs, les chiens sont en général tenus à l'écart des plages organisées et des transats en été: utilisez les plages canines ou les portions calmes hors des zones aménagées, en laisse."
+        },
+        {
+          "q": "Des règles aux plages canines de Rimini?",
+          "a": "Gardez le chien en laisse jusqu'à la zone de baignade canine, ramassez, emportez eau et ombre, et vérifiez l'affichage propre à chaque plage à l'arrivée: l'accès et un éventuel petit supplément sont fixés localement et peuvent changer selon la saison."
+        },
+        {
+          "q": "Quand visiter une plage canine près de Rimini?",
+          "a": "Tôt le matin ou en fin d'après-midi l'été, pour éviter la chaleur et la foule de midi. Hors saison, le rivage est bien plus détendu pour un chien."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Hay una playa canina dedicada en Rímini?",
-          "a": "Sí. Rimini Dog No Problem en el Bagno 81-82 es la única playa de la ciudad totalmente dedicada a los perros y la más grande de la costa de Emilia-Romaña, con suites de sombrilla valladas sin correa y zona de baño en el mar."
+          "q": "¿Hay una playa para perros en Rimini?",
+          "a": "Sí. Rimini has several \"Dog No Problem\" bau beaches, such as the stretch around Bagno 81-82, made for dogs. Son zonas señalizadas o dedicadas donde los perros pueden nadar, la opción fiable, ya que en las playas organizadas y los stabilimenti los perros no suelen admitirse en temporada."
         },
         {
-          "q": "¿Cuándo puede bañarse mi perro en el mar?",
-          "a": "En Dog No Problem, el baño con perro solo se permite dentro de la zona balizada, aproximadamente 06:00–08:00 y 18:40–21:00. Fuera de esas franjas use una piscina para perros en alquiler."
+          "q": "¿Puede mi perro bañarse en Rimini?",
+          "a": "En las playas caninas dedicadas (bau beach), sí. En otros sitios los perros se mantienen fuera de las playas organizadas y las hamacas en verano: usa las playas caninas o los tramos tranquilos fuera de las zonas gestionadas, con correa."
+        },
+        {
+          "q": "¿Alguna norma en las playas caninas de Rimini?",
+          "a": "Mantén al perro con correa hasta la zona de baño canina, recoge, lleva agua y sombra, y mira el cartel de cada playa al llegar: el acceso y un posible pequeño suplemento se fijan localmente y pueden cambiar por temporada."
+        },
+        {
+          "q": "¿Cuándo visitar una playa canina cerca de Rimini?",
+          "a": "A primera o última hora en verano, para evitar el calor y la gente del mediodía. Fuera de temporada, la orilla es mucho más relajada para un perro."
         }
       ],
       "titlePt": "Praias para cães em Rimini",
@@ -894,12 +918,20 @@
       ],
       "faqsPt": [
         {
-          "q": "Há uma praia dedicada a cães em Rimini?",
-          "a": "Sim. A Rimini Dog No Problem, no Bagno 81-82, é a única praia totalmente dedicada a cães da cidade e a maior da costa da Emília-Romanha, com suites de chapéu de sol vedadas, sem trela, e uma zona de banho no mar."
+          "q": "Há uma praia para cães em Rimini?",
+          "a": "Sim. Rimini has several \"Dog No Problem\" bau beaches, such as the stretch around Bagno 81-82, made for dogs. São zonas sinalizadas ou dedicadas onde os cães podem nadar, a opção fiável, pois nas praias organizadas e nos stabilimenti os cães em geral não são admitidos na época."
         },
         {
-          "q": "Quando é que o meu cão pode nadar no mar?",
-          "a": "Na Dog No Problem, o banho no mar com cães só é permitido dentro da zona balizada, sensivelmente das 06:00 às 08:00 e das 18:40 às 21:00. Fora dessas janelas, use uma piscina para cães de aluguer."
+          "q": "O meu cão pode nadar em Rimini?",
+          "a": "Nas praias caninas dedicadas (bau beach), sim. Noutros locais os cães ficam fora das praias organizadas e das espreguiçadeiras no verão: use as praias caninas ou os troços tranquilos fora das zonas geridas, com trela."
+        },
+        {
+          "q": "Alguma regra nas praias caninas de Rimini?",
+          "a": "Mantenha o cão com trela até à zona de banho canina, recolha, leve água e sombra, e veja o aviso de cada praia à chegada: o acesso e um possível pequeno suplemento são definidos localmente e podem mudar por época."
+        },
+        {
+          "q": "Quando visitar uma praia canina perto de Rimini?",
+          "a": "De manhã cedo ou ao fim da tarde no verão, para evitar o calor e a multidão do meio-dia. Fora de época, a orla é muito mais descontraída para um cão."
         }
       ],
       "titleDe": "Hundefreundliche Strände in Rimini",
@@ -910,32 +942,56 @@
       "introIt": "Rimini è una delle migliori destinazioni balneari d'Italia per i padroni di cani. Il fiore all'occhiello è Rimini Dog No Problem al Bagno 81-82, l'unica spiaggia per cani completamente dedicata della città e la più grande e meglio attrezzata di tutta la costa dell'Emilia-Romagna, con oltre 150 ombrelloni (più di 90 recintati individualmente). Inoltre, oltre 150 stabilimenti balneari di Rimini si dichiarano accessibili agli ospiti a quattro zampe, quindi la sabbia pet-friendly verificata è facile da trovare. I cani possono nuotare solo entro le aree designate e delimitate da boe e in orari fissi, una regola regionale per separare cani e bagnanti nei momenti di maggiore affluenza.",
       "faqsDe": [
         {
-          "q": "Gibt es in Rimini einen eigens ausgewiesenen Hundestrand?",
-          "a": "Ja. Rimini Dog No Problem bei Bagno 81-82 ist der einzige vollständig ausgewiesene Hundestrand der Stadt und der größte an der Küste der Emilia-Romagna, mit eingezäunten leinenfreien Sonnenschirm-Suiten und einem Meeresschwimmbereich."
+          "q": "Gibt es in Rimini einen Hundestrand?",
+          "a": "Ja. Rimini has several \"Dog No Problem\" bau beaches, such as the stretch around Bagno 81-82, made for dogs. Das sind markierte oder eigens eingerichtete Bereiche, in denen Hunde schwimmen dürfen, die verlässliche Option, da an den organisierten Stränden und Stabilimenti Hunde in der Saison meist nicht erlaubt sind."
         },
         {
-          "q": "Wann darf mein Hund im Meer schwimmen?",
-          "a": "Bei Dog No Problem ist Meeresschwimmen mit Hunden nur innerhalb des mit Bojen markierten Bereichs erlaubt, etwa 06:00-08:00 und 18:40-21:00 Uhr. Außerhalb dieser Zeitfenster ein mietbares Hundebecken nutzen."
+          "q": "Darf mein Hund in Rimini schwimmen?",
+          "a": "An den eigenen Hundestränden (bau beach) ja. Anderswo werden Hunde im Sommer von den organisierten Stränden und Liegen ferngehalten: nutze die Hundestrände oder ruhige Abschnitte außerhalb der bewirtschafteten Zonen, an der Leine."
+        },
+        {
+          "q": "Regeln an den Hundestränden von Rimini?",
+          "a": "Halte den Hund bis zum Hundebadebereich an der Leine, räume auf, bring Wasser und Schatten, und prüfe bei der Ankunft den Aushang jedes Strandes: Zugang und eine mögliche kleine Gebühr werden lokal festgelegt und können je Saison wechseln."
+        },
+        {
+          "q": "Wann besucht man einen Hundestrand bei Rimini?",
+          "a": "Früh morgens oder am späten Nachmittag im Sommer, gegen Hitze und Mittagsmenge. Außerhalb der Saison ist das Ufer für einen Hund viel entspannter."
         }
       ],
       "faqsNl": [
         {
-          "q": "Is er in Rimini een speciaal aangewezen hondenstrand?",
-          "a": "Ja. Rimini Dog No Problem bij Bagno 81-82 is het enige volledig aangewezen hondenstrand van de stad en het grootste aan de kust van Emilia-Romagna, met omheinde lijnvrije parasolsuites en een zeezwemgebied."
+          "q": "Is er een hondenstrand in Rimini?",
+          "a": "Ja. Rimini has several \"Dog No Problem\" bau beaches, such as the stretch around Bagno 81-82, made for dogs. Dit zijn gemarkeerde of speciale zones waar honden mogen zwemmen, de betrouwbare optie, want op de georganiseerde stranden en stabilimenti zijn honden in het seizoen meestal niet toegestaan."
         },
         {
-          "q": "Wanneer mag mijn hond zwemmen in zee?",
-          "a": "Bij Dog No Problem is zwemmen in zee met honden alleen toegestaan binnen het met boeien afgebakende gebied, ongeveer 06:00-08:00 en 18:40-21:00 uur. Buiten die tijdvensters kun je een huurbadje voor honden gebruiken."
+          "q": "Mag mijn hond zwemmen in Rimini?",
+          "a": "Op de speciale hondenstranden (bau beach) wel. Elders worden honden in de zomer weggehouden van de georganiseerde stranden en ligbedden: gebruik de hondenstranden of rustige stukken buiten de beheerde zones, aangelijnd."
+        },
+        {
+          "q": "Regels op de hondenstranden van Rimini?",
+          "a": "Houd de hond aangelijnd tot de hondenzwemzone, ruim op, neem water en schaduw mee, en bekijk bij aankomst het bord van elk strand: toegang en een mogelijk klein toeslagje worden lokaal bepaald en kunnen per seizoen veranderen."
+        },
+        {
+          "q": "Wanneer een hondenstrand bezoeken bij Rimini?",
+          "a": "Vroeg in de ochtend of laat in de middag in de zomer, tegen de hitte en de middagdrukte. Buiten het seizoen is de kust veel ontspannener voor een hond."
         }
       ],
       "faqsIt": [
         {
-          "q": "C'è una spiaggia specificamente dedicata ai cani a Rimini?",
-          "a": "Sì. Rimini Dog No Problem al Bagno 81-82 è l'unica spiaggia per cani completamente dedicata della città e la più grande della costa dell'Emilia-Romagna, con suite ombrellone recintate senza guinzaglio e un'area di balneazione dedicata."
+          "q": "C'è una spiaggia per cani a Rimini?",
+          "a": "Sì. Rimini has several \"Dog No Problem\" bau beaches, such as the stretch around Bagno 81-82, made for dogs. Sono aree segnalate o dedicate (bau beach) dove i cani possono nuotare, l'opzione affidabile, perché sulle spiagge organizzate e negli stabilimenti i cani di solito non sono ammessi in stagione."
         },
         {
-          "q": "Quando può nuotare in mare il mio cane?",
-          "a": "Da Dog No Problem, nuotare in mare con i cani è ammesso solo entro l'area delimitata da boe, circa 06:00-08:00 e 18:40-21:00. Fuori da queste fasce orarie puoi usare una piscinetta a noleggio per cani."
+          "q": "Il mio cane può fare il bagno a Rimini?",
+          "a": "Nelle spiagge per cani dedicate (bau beach), sì. Altrove i cani vengono tenuti fuori dalle spiagge organizzate e dai lettini in estate: usa le bau beach o i tratti tranquilli fuori dalle zone gestite, al guinzaglio."
+        },
+        {
+          "q": "Regole nelle bau beach di Rimini?",
+          "a": "Tieni il cane al guinzaglio fino all'area di balneazione per cani, raccogli, porta acqua e ombra, e verifica all'arrivo l'avviso di ogni spiaggia: l'accesso e un eventuale piccolo supplemento sono stabiliti localmente e possono cambiare per stagione."
+        },
+        {
+          "q": "Quando visitare una bau beach vicino a Rimini?",
+          "a": "Al mattino presto o nel tardo pomeriggio in estate, per evitare il caldo e la folla di mezzogiorno. Fuori stagione la riva è molto più rilassata per un cane."
         }
       ]
     },

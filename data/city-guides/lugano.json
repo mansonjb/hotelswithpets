@@ -3,7 +3,7 @@
   "name": "Lugano",
   "country": "Switzerland",
   "flag": "🇨🇭",
-  "lastUpdated": "2026-05-27",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Lugano",
@@ -469,9 +469,132 @@
       "introDe": "Der Luganersee bleibt im Sommer angenehm warm (22–26 °C Juli–August) und bietet mehrere öffentliche Lidos und natürliche Uferbuchten, an denen Hunde schwimmen können. Wie andernorts in der Schweiz verbieten offizielle Strandbäder Hunde meist im Hauptbadebereich (aus hygienischen Gründen), aber der natürliche Felsenstrand außerhalb der Lido-Umzäunung ist offen. Der herausragende Hundeort ist der Lido di Caslano am Südende des Sees mit einem eigenen Hundestrand.",
       "introNl": "Het Meer van Lugano blijft 's zomers aangenaam warm (22-26 °C juli-augustus) en biedt meerdere openbare lido's en natuurlijke oeverbaaien waar honden kunnen zwemmen. Zoals elders in Zwitserland verbieden officiële zwembaden honden meestal in het hoofdzwemgebied (om hygiënische redenen), maar het natuurlijke rotsstrand buiten de omheining van het lido is open. De topplek voor honden is het Lido di Caslano aan de zuidkant van het meer, met een eigen hondenstrand.",
       "introIt": "Il Lago di Lugano resta piacevolmente caldo in estate (22-26°C luglio-agosto) e offre diversi lidi pubblici e baie naturali dove i cani possono nuotare. Come altrove in Svizzera, le piscine ufficiali di solito vietano i cani nella zona di balneazione principale (per motivi igienici), ma la spiaggia rocciosa naturale fuori dal recinto del lido è aperta. Il posto migliore per i cani è il Lido di Caslano, sul lato sud del lago, con una spiaggia per cani propria.",
-      "faqsDe": [],
-      "faqsNl": [],
-      "faqsIt": []
+      "faqsDe": [
+        {
+          "q": "Darf mein Hund in dem Luganersee schwimmen?",
+          "a": "Lugano hat einen eigenen Hundestrand am Lido di Caslano sowie offene Ufer am Parco San Michele und in Morcote. Die ausgebauten öffentlichen Lidos schließen Hunde meist aus: nutze die offenen, naturbelassenen Uferabschnitte an der Leine, wo ein Hund ans Wasser kommt, abseits der bewirtschafteten Badezonen."
+        },
+        {
+          "q": "Ist es sicher, wenn mein Hund im See schwimmt?",
+          "a": "Meist ja, aber bei warmem, stillem Spätsommer achte auf Blaualgenblüten (Cyanobakterien), die für Hunde giftig sein können. Ist das Wasser grünlich oder schaumig, halte deinen Hund fern und spüle ihn ab, falls er schwamm."
+        },
+        {
+          "q": "Wo geht man mit Hund am besten an dem Luganersee?",
+          "a": "Der Hundestrand Lido di Caslano ist der eigens gemachte Ort; Parco San Michele und das Ufer von Morcote sind offene Optionen. Bleib an der Leine nahe Menschen und meide die kostenpflichtigen Lidos und geschützten Schilf- oder Uferreservate."
+        },
+        {
+          "q": "Tipps für einen Seetag mit Hund in Lugano?",
+          "a": "Bring Wasser und Schatten, meide die Mittagshitze, und prüfe bei der Ankunft die Regeln jedes Ortes: Uferzugang und Hundebereiche werden lokal festgelegt und können je Saison wechseln."
+        }
+      ],
+      "faqsNl": [
+        {
+          "q": "Mag mijn hond zwemmen in het meer van Lugano?",
+          "a": "Lugano heeft een speciaal hondenstrand bij Lido di Caslano, plus open oevers bij Parco San Michele en Morcote. De aangelegde openbare lido's weren honden meestal: gebruik de open, natuurlijke oeverstukken aangelijnd waar een hond bij het water kan, weg van de beheerde badzones."
+        },
+        {
+          "q": "Is het veilig als mijn hond in het meer zwemt?",
+          "a": "Meestal wel, maar bij warm, stil laatzomerweer let op blauwalgbloei (cyanobacteriën), giftig voor honden. Als het water groenig of schuimig is, houd je hond eruit en spoel hem af als hij zwom."
+        },
+        {
+          "q": "Waar kun je het best met een hond naartoe bij het meer van Lugano?",
+          "a": "Het hondenstrand Lido di Caslano is de speciaal gemaakte plek; Parco San Michele en de oever van Morcote zijn open opties. Blijf aangelijnd bij mensen en mijd de betaalde lido's en beschermde riet- of oeverreservaten."
+        },
+        {
+          "q": "Tips voor een meerdag met een hond in Lugano?",
+          "a": "Neem water en schaduw mee, vermijd de middaghitte, en bekijk bij aankomst de regels van elke plek: oevertoegang en hondenzones worden lokaal bepaald en kunnen per seizoen veranderen."
+        }
+      ],
+      "faqsIt": [
+        {
+          "q": "Il mio cane può nuotare nel Lago di Lugano?",
+          "a": "Lugano ha una spiaggia per cani dedicata al Lido di Caslano, oltre a rive aperte al Parco San Michele e a Morcote. I lidi pubblici attrezzati escludono per lo più i cani: usa i tratti di riva naturale aperti al guinzaglio dove un cane può raggiungere l'acqua, lontano dalle zone balneari gestite."
+        },
+        {
+          "q": "È sicuro far nuotare il cane nel lago?",
+          "a": "Di solito sì, ma con clima caldo e acque ferme a fine estate attenzione alle fioriture di alghe azzurro-verdi (cianobatteri), tossiche per i cani. Se l'acqua è verdastra o schiumosa, tieni il cane fuori e sciacqualo se ha nuotato."
+        },
+        {
+          "q": "Dove è meglio andare con un cane sul Lago di Lugano?",
+          "a": "La spiaggia per cani del Lido di Caslano è il luogo apposito; il Parco San Michele e la riva di Morcote sono opzioni aperte. Resta al guinzaglio vicino alle persone ed evita i lidi a pagamento e i canneti o le riserve di riva protette."
+        },
+        {
+          "q": "Consigli per una giornata al lago con un cane a Lugano?",
+          "a": "Porta acqua e ombra, evita il caldo di mezzogiorno, e verifica all'arrivo le regole di ogni luogo: l'accesso alle rive e le zone per cani sono stabiliti localmente e possono cambiare per stagione."
+        }
+      ],
+      "faqsEn": [
+        {
+          "q": "Can my dog swim in Lake Lugano?",
+          "a": "Lugano has a dedicated dog beach at Lido di Caslano, plus open lakeshore at Parco San Michele and Morcote. The developed public lidos mostly bar dogs, so use the open, natural lakeshore stretches on a leash where a dog can reach the water, away from the managed bathing areas."
+        },
+        {
+          "q": "Is it safe for my dog to swim in the lake?",
+          "a": "Usually, but in warm, still late-summer weather watch for blue-green algae (cyanobacteria) blooms, which can be toxic to dogs. If the water is greenish or has a scum, keep your dog out and rinse it if it swam."
+        },
+        {
+          "q": "Where is best to take a dog by Lake Lugano?",
+          "a": "The Lido di Caslano dog beach is the purpose-made spot; Parco San Michele and the Morcote shore are open lakeside options. Keep to a leash near people and off the paying lidos and protected reed or shoreline reserves."
+        },
+        {
+          "q": "Any tips for a lakeside dog day at Lugano?",
+          "a": "Bring water and shade, avoid the midday heat, and check each spot's own rules on arrival, as lakeshore access and dog areas are set locally and can change by season."
+        }
+      ],
+      "faqsFr": [
+        {
+          "q": "Mon chien peut-il nager dans le lac de Lugano?",
+          "a": "Lugano a une plage pour chiens dédiée au Lido di Caslano, plus des rives ouvertes au Parco San Michele et à Morcote. Les bains publics aménagés excluent surtout les chiens: utilisez les portions de rive naturelle ouvertes en laisse où un chien peut accéder à l'eau, loin des zones de baignade gérées."
+        },
+        {
+          "q": "Est-il sans danger pour mon chien de nager dans le lac?",
+          "a": "En général oui, mais par temps chaud et calme en fin d'été, attention aux proliférations d'algues bleu-vert (cyanobactéries), toxiques pour les chiens. Si l'eau est verdâtre ou avec un film, gardez votre chien à l'écart et rincez-le s'il a nagé."
+        },
+        {
+          "q": "Où est-il le mieux d'aller avec un chien au bord de le lac de Lugano?",
+          "a": "La plage canine du Lido di Caslano est l'endroit dédié; le Parco San Michele et la rive de Morcote sont des options ouvertes. Restez en laisse près des gens et hors des bains payants et des roselières ou réserves de rive protégées."
+        },
+        {
+          "q": "Des conseils pour une journée au bord du lac avec un chien à Lugano?",
+          "a": "Emportez eau et ombre, évitez la chaleur de midi, et vérifiez les règles propres à chaque endroit à l'arrivée: l'accès aux rives et les zones canines sont fixés localement et peuvent changer selon la saison."
+        }
+      ],
+      "faqsEs": [
+        {
+          "q": "¿Puede mi perro nadar en el lago de Lugano?",
+          "a": "Lugano tiene una playa canina dedicada en el Lido di Caslano, además de orillas abiertas en el Parco San Michele y Morcote. Los baños públicos acondicionados excluyen sobre todo a los perros: usa los tramos de orilla natural abiertos con correa donde un perro puede llegar al agua, lejos de las zonas de baño gestionadas."
+        },
+        {
+          "q": "¿Es seguro que mi perro nade en el lago?",
+          "a": "Normalmente sí, pero con calor y aguas quietas a final de verano, cuidado con las floraciones de algas verdeazuladas (cianobacterias), tóxicas para los perros. Si el agua está verdosa o con película, mantén al perro fuera y enjuágalo si nadó."
+        },
+        {
+          "q": "¿Dónde es mejor ir con un perro junto a el lago de Lugano?",
+          "a": "La playa canina del Lido di Caslano es el sitio hecho a propósito; el Parco San Michele y la orilla de Morcote son opciones abiertas. Mantén la correa cerca de la gente y fuera de los baños de pago y los cañaverales o reservas de orilla protegidas."
+        },
+        {
+          "q": "¿Algún consejo para un día junto al lago con perro en Lugano?",
+          "a": "Lleva agua y sombra, evita el calor del mediodía, y mira las normas de cada sitio al llegar: el acceso a las orillas y las zonas caninas se fijan localmente y pueden cambiar por temporada."
+        }
+      ],
+      "faqsPt": [
+        {
+          "q": "O meu cão pode nadar em o lago de Lugano?",
+          "a": "Lugano tem uma praia canina dedicada no Lido di Caslano, além de margens abertas no Parco San Michele e Morcote. Os balneários públicos ordenados excluem sobretudo os cães: use os troços de margem natural abertos com trela onde um cão pode chegar à água, longe das zonas de banho geridas."
+        },
+        {
+          "q": "É seguro o meu cão nadar no lago?",
+          "a": "Normalmente sim, mas com calor e águas paradas no fim do verão, atenção às florações de algas azul-esverdeadas (cianobactérias), tóxicas para os cães. Se a água estiver esverdeada ou com película, mantenha o cão fora e lave-o se nadou."
+        },
+        {
+          "q": "Onde é melhor ir com um cão junto a o lago de Lugano?",
+          "a": "A praia canina do Lido di Caslano é o local feito de propósito; o Parco San Michele e a margem de Morcote são opções abertas. Mantenha a trela perto das pessoas e fora dos balneários pagos e dos caniçais ou reservas de margem protegidas."
+        },
+        {
+          "q": "Alguma dica para um dia junto ao lago com cão em Lugano?",
+          "a": "Leve água e sombra, evite o calor do meio-dia, e veja as regras de cada local à chegada: o acesso às margens e as zonas caninas são definidos localmente e podem mudar por época."
+        }
+      ]
     },
     "vets": {
       "titleEn": "Veterinary Services in Lugano",

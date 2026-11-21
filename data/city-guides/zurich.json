@@ -3,7 +3,7 @@
   "name": "Zurich",
   "country": "Switzerland",
   "flag": "🇨🇭",
-  "lastUpdated": "2026-04-18",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Zurich",
@@ -821,44 +821,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Can dogs swim in Lake Zurich?",
-          "a": "Yes, but not at the main bathing beaches. Dogs are prohibited from the Badis (official bathing establishments) from May to September. Dog-accessible water points exist on quieter sections of both shores, particularly the eastern Seepromenade. In winter, access improves significantly."
+          "q": "Can my dog swim in Lake Zurich?",
+          "a": "Yes, from the natural, unmanaged shores on a leash. The developed public lidos (Badis) generally do not allow dogs, so use the open lakeside parks and the quieter stretches of the Zürichsee, Greifensee or Türlersee instead."
         },
         {
-          "q": "Which lake near Zurich is most dog-friendly?",
-          "a": "The Türlersee south of Zurich is the most consistently dog-permissive lake in the region. The Greifensee is also good. Both are accessible by public transport or car within 30 minutes."
+          "q": "Which lake near Zurich is best for a dog?",
+          "a": "The Greifensee and the smaller Türlersee have calm natural shores that suit a dog, and there are dog-accessible stretches along the Zürichsee itself. Keep to a leash near other people and off any marked bathing or nature-reserve zones."
         },
         {
-          "q": "Can I take a lake boat with my dog on the Zürichsee?",
-          "a": "Yes. The ZVV lake boats on the Zürichsee allow dogs following standard ZVV rules: in a carrier, free; larger dogs, half-fare ticket + muzzle. A full lake circuit or a trip to Rapperswil is one of the best dog-friendly activities from Zurich."
+          "q": "Is it safe for my dog to swim in the lakes?",
+          "a": "Usually, but in warm, still late-summer weather watch for blue-green algae (cyanobacteria) blooms, which can be toxic to dogs. If the water looks murky, greenish or has a scum, keep your dog out and rinse it if it went in."
+        },
+        {
+          "q": "Any rules for dogs at Zurich's lakes?",
+          "a": "Keep your dog leashed around people and wildlife, pick up, and avoid the Badi lidos and protected reed-bed reserves. In the city, dogs ride public transport with a ticket, which makes the lakeside parks easy to reach."
         }
       ],
       "faqsFr": [
         {
-          "q": "Les chiens peuvent-ils se baigner dans le lac de Zurich ?",
-          "a": "Oui, mais pas dans les plages principales. Les chiens sont interdits dans les Badis (établissements de baignade officiels) de mai à septembre. Des points d'accès à l'eau pour chiens existent sur des sections plus calmes des deux rives, notamment la Seepromenade est. En hiver, l'accès s'améliore considérablement."
+          "q": "Mon chien peut-il nager dans le lac de Zurich?",
+          "a": "Oui, depuis les rives naturelles non aménagées en laisse. Les bains publics aménagés (Badis) n'acceptent en général pas les chiens: utilisez plutôt les parcs au bord du lac et les portions plus calmes du Zürichsee, du Greifensee ou du Türlersee."
         },
         {
-          "q": "Quel lac près de Zurich est le plus dog-friendly ?",
-          "a": "Le Türlersee au sud de Zurich est le lac le plus systématiquement permissif de la région pour les chiens. Le Greifensee est également bon. Les deux sont accessibles en transports en commun ou en voiture en 30 minutes."
+          "q": "Quel lac près de Zurich est le meilleur pour un chien?",
+          "a": "Le Greifensee et le plus petit Türlersee ont des rives naturelles calmes qui conviennent à un chien, et il existe des portions accessibles aux chiens le long du Zürichsee. Restez en laisse près des gens et hors des zones de baignade ou de réserve naturelle balisées."
         },
         {
-          "q": "Puis-je prendre le bateau du lac avec mon chien sur le Zürichsee ?",
-          "a": "Oui. Les bateaux du lac ZVV sur le Zürichsee acceptent les chiens selon les règles ZVV standard : dans un sac, gratuit ; chiens plus grands, billet demi-tarif + muselière. Un circuit complet du lac ou un trajet jusqu'à Rapperswil est l'une des meilleures activités dog-friendly depuis Zurich."
+          "q": "Est-il sans danger pour mon chien de nager dans les lacs?",
+          "a": "En général oui, mais par temps chaud et calme en fin d'été, attention aux proliférations d'algues bleu-vert (cyanobactéries), toxiques pour les chiens. Si l'eau paraît trouble, verdâtre ou avec un film, gardez votre chien à l'écart et rincez-le s'il y est allé."
+        },
+        {
+          "q": "Des règles pour les chiens aux lacs de Zurich?",
+          "a": "Gardez le chien en laisse près des gens et de la faune, ramassez, et évitez les bains Badi et les roselières protégées. En ville, les chiens voyagent en transports publics avec un billet, ce qui rend les parcs du lac faciles d'accès."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Pueden los perros nadar en el lago de Zúrich?",
-          "a": "Sí, pero no en las playas principales. Los perros están prohibidos en los Badis (establecimientos de baño oficiales) de mayo a septiembre. Los puntos de acceso al agua para perros existen en secciones más tranquilas de ambas orillas, especialmente la Seepromenade oriental. En invierno, el acceso mejora significativamente."
+          "q": "¿Puede mi perro nadar en el lago de Zúrich?",
+          "a": "Sí, desde las orillas naturales sin acondicionar y con correa. Los baños públicos acondicionados (Badis) no suelen admitir perros: usa mejor los parques junto al lago y los tramos más tranquilos del Zürichsee, el Greifensee o el Türlersee."
         },
         {
-          "q": "¿Qué lago cerca de Zúrich es más amigable con los perros?",
-          "a": "El Türlersee al sur de Zúrich es el lago más consistentemente permisivo con los perros en la región. El Greifensee también es bueno. Ambos son accesibles en transporte público o coche en 30 minutos."
+          "q": "¿Qué lago cerca de Zúrich es mejor para un perro?",
+          "a": "El Greifensee y el más pequeño Türlersee tienen orillas naturales tranquilas que convienen a un perro, y hay tramos accesibles para perros a lo largo del Zürichsee. Mantén la correa cerca de la gente y fuera de las zonas de baño o reserva natural señalizadas."
         },
         {
-          "q": "¿Puedo tomar un barco del lago con mi perro en el Zürichsee?",
-          "a": "Sí. Los barcos del lago ZVV en el Zürichsee permiten perros siguiendo las normas estándar ZVV: en bolsa, gratis; perros más grandes, billete de tarifa reducida + bozal. Un circuito completo del lago o un viaje a Rapperswil es una de las mejores actividades amigables con perros desde Zúrich."
+          "q": "¿Es seguro que mi perro nade en los lagos?",
+          "a": "Normalmente sí, pero con calor y aguas quietas a final de verano, cuidado con las floraciones de algas verdeazuladas (cianobacterias), tóxicas para los perros. Si el agua se ve turbia, verdosa o con película, mantén al perro fuera y enjuágalo si entró."
+        },
+        {
+          "q": "¿Alguna norma para perros en los lagos de Zúrich?",
+          "a": "Mantén al perro con correa cerca de la gente y la fauna, recoge y evita los baños Badi y los cañaverales protegidos. En la ciudad, los perros viajan en transporte público con billete, lo que facilita llegar a los parques del lago."
         }
       ],
       "titlePt": "Lagos e zonas de banho dog-friendly perto de Zurique",
@@ -871,16 +883,20 @@
       ],
       "faqsPt": [
         {
-          "q": "Os cães podem nadar no lago de Zurique?",
-          "a": "Sim, mas não nas principais praias balneares. Os cães são proibidos nos Badis (estabelecimentos balneares oficiais) de maio a setembro. Há pontos de água acessíveis a cães nos troços mais sossegados de ambas as margens, sobretudo na Seepromenade oriental. No inverno, o acesso melhora significativamente."
+          "q": "O meu cão pode nadar no lago de Zurique?",
+          "a": "Sim, a partir das margens naturais não ordenadas e com trela. Os balneários públicos ordenados (Badis) em geral não aceitam cães: use antes os parques junto ao lago e os troços mais tranquilos do Zürichsee, do Greifensee ou do Türlersee."
         },
         {
-          "q": "Que lago perto de Zurique é o mais dog-friendly?",
-          "a": "O Türlersee, a sul de Zurique, é o lago mais consistentemente permissivo com cães da região. O Greifensee também é bom. Ambos são acessíveis de transportes públicos ou de carro em 30 minutos."
+          "q": "Que lago perto de Zurique é melhor para um cão?",
+          "a": "O Greifensee e o mais pequeno Türlersee têm margens naturais calmas adequadas a um cão, e há troços acessíveis a cães ao longo do Zürichsee. Mantenha a trela perto das pessoas e fora das zonas de banho ou reserva natural sinalizadas."
         },
         {
-          "q": "Posso apanhar um barco do lago com o meu cão no Zürichsee?",
-          "a": "Sim. Os barcos do lago da ZVV no Zürichsee aceitam cães segundo as regras normais da ZVV: numa caixa de transporte, grátis; cães maiores, bilhete de meia tarifa + açaime. Um circuito completo do lago ou uma viagem até Rapperswil é uma das melhores atividades dog-friendly a partir de Zurique."
+          "q": "É seguro o meu cão nadar nos lagos?",
+          "a": "Normalmente sim, mas com calor e águas paradas no fim do verão, atenção às florações de algas azul-esverdeadas (cianobactérias), tóxicas para os cães. Se a água parecer turva, esverdeada ou com película, mantenha o cão fora e lave-o se entrou."
+        },
+        {
+          "q": "Alguma regra para cães nos lagos de Zurique?",
+          "a": "Mantenha o cão com trela perto das pessoas e da fauna, recolha os dejetos e evite os Badis e os caniçais protegidos. Na cidade, os cães viajam em transportes públicos com bilhete, o que facilita chegar aos parques do lago."
         }
       ],
       "titleDe": "Hundefreundliche Seen & Badestellen bei Zürich",
@@ -891,44 +907,56 @@
       "introIt": "Il più grande tesoro naturale di Zurigo è il suo lago, insieme ai laghi alpini circostanti raggiungibili in 1-2 ore in auto o in treno. L'acqua del lago è straordinariamente pulita, e le possibilità di nuoto sono eccellenti. Da maggio a settembre, tuttavia, i cani sono vietati nella maggior parte delle principali spiagge balneabili (Badis), gli svizzeri applicano questa regola con coerenza. Punti balneabili pet-friendly si trovano sui tratti di riva più tranquilli. In inverno i cani hanno spesso un accesso molto più ampio.",
       "faqsDe": [
         {
-          "q": "Dürfen Hunde im Zürichsee schwimmen?",
-          "a": "Ja, aber nicht an den Hauptbadestränden. Von Mai bis September sind Hunde in den Badis (offiziellen Badeanstalten) verboten. An ruhigeren Abschnitten beider Ufer, insbesondere der östlichen Seepromenade, gibt es für Hunde zugängliche Wasserstellen. Im Winter verbessert sich der Zugang deutlich."
+          "q": "Darf mein Hund im Zürichsee schwimmen?",
+          "a": "Ja, von den naturbelassenen Ufern aus und an der Leine. Die ausgebauten öffentlichen Badis erlauben in der Regel keine Hunde: nutze stattdessen die Seeuferparks und die ruhigeren Abschnitte von Zürichsee, Greifensee oder Türlersee."
         },
         {
-          "q": "Welcher See bei Zürich ist am hundefreundlichsten?",
-          "a": "Der Türlersee südlich von Zürich ist der durchgehend hundefreundlichste See der Region. Auch der Greifensee ist gut geeignet. Beide sind mit öffentlichen Verkehrsmitteln oder dem Auto innerhalb von 30 Minuten erreichbar."
+          "q": "Welcher See bei Zürich ist am besten für einen Hund?",
+          "a": "Der Greifensee und der kleinere Türlersee haben ruhige Naturufer, die zu einem Hund passen, und es gibt hundezugängliche Abschnitte am Zürichsee selbst. Bleib an der Leine nahe Menschen und abseits markierter Bade- oder Naturschutzzonen."
         },
         {
-          "q": "Kann ich mit meinem Hund ein Kursschiff auf dem Zürichsee nehmen?",
-          "a": "Ja. Auf den ZVV-Kursschiffen des Zürichsees sind Hunde gemäß den ZVV-Standardregeln zugelassen: in einer Transportbox kostenlos; größere Hunde benötigen ein Halbtaxticket und einen Maulkorb. Eine vollständige Seerundfahrt oder ein Ausflug nach Rapperswil gehört zu den besten hundefreundlichen Aktivitäten ab Zürich."
+          "q": "Ist es sicher, wenn mein Hund in den Seen schwimmt?",
+          "a": "Meist ja, aber bei warmem, stillem Spätsommerwetter achte auf Blaualgenblüten (Cyanobakterien), die für Hunde giftig sein können. Wirkt das Wasser trüb, grünlich oder mit einem Film, halte deinen Hund fern und spüle ihn ab, falls er drin war."
+        },
+        {
+          "q": "Regeln für Hunde an Zürichs Seen?",
+          "a": "Halte den Hund nahe Menschen und Wildtieren an der Leine, räume auf und meide die Badis und geschützten Schilfgürtel. In der Stadt fahren Hunde mit Ticket im ÖV mit, was die Seeuferparks leicht erreichbar macht."
         }
       ],
       "faqsNl": [
         {
-          "q": "Mogen honden zwemmen in het Zürichmeer?",
-          "a": "Ja, maar niet bij de belangrijkste badstranden. Van mei tot september zijn honden verboden bij de Badis (officiële zwembadlocaties). Op rustigere stukken aan beide oevers, vooral de oostelijke meerpromenade, zijn er voor honden toegankelijke waterplekken. In de winter verbetert de toegang aanzienlijk."
+          "q": "Mag mijn hond zwemmen in het meer van Zürich?",
+          "a": "Ja, vanaf de natuurlijke, onbeheerde oevers en aangelijnd. De aangelegde openbare baden (Badis) staan doorgaans geen honden toe: gebruik liever de oeverparken en de rustigere stukken van de Zürichsee, de Greifensee of de Türlersee."
         },
         {
-          "q": "Welk meer bij Zürich is het hondvriendelijkst?",
-          "a": "Het Türlersee ten zuiden van Zürich is het doorgaans meest hondvriendelijke meer van de regio. Ook het Greifensee is goed geschikt. Beide zijn binnen 30 minuten bereikbaar met openbaar vervoer of de auto."
+          "q": "Welk meer bij Zürich is het best voor een hond?",
+          "a": "De Greifensee en de kleinere Türlersee hebben rustige natuurlijke oevers die bij een hond passen, en er zijn hondtoegankelijke stukken langs de Zürichsee zelf. Blijf aangelijnd bij mensen en weg van gemarkeerde bad- of natuurreservaatzones."
         },
         {
-          "q": "Kan ik met mijn hond een rondvaartboot op het Zürichmeer nemen?",
-          "a": "Ja. Op de ZVV-lijnboten van het Zürichmeer zijn honden toegelaten volgens de standaard ZVV-regels: in een draagtas gratis; grotere honden hebben een halftaxticket en een muilkorf nodig. Een volledige meerrondvaart of een uitstapje naar Rapperswil behoort tot de beste hondvriendelijke activiteiten vanuit Zürich."
+          "q": "Is het veilig als mijn hond in de meren zwemt?",
+          "a": "Meestal wel, maar bij warm, stil laatzomerweer let op blauwalgbloei (cyanobacteriën), giftig voor honden. Als het water troebel, groenig of met een laagje is, houd je hond eruit en spoel hem af als hij erin was."
+        },
+        {
+          "q": "Regels voor honden aan de meren van Zürich?",
+          "a": "Houd de hond aangelijnd bij mensen en dieren, ruim op en mijd de Badis en beschermde rietkragen. In de stad reizen honden met een ticket mee in het ov, wat de oeverparken makkelijk bereikbaar maakt."
         }
       ],
       "faqsIt": [
         {
-          "q": "I cani possono nuotare nel lago di Zurigo?",
-          "a": "Sì, ma non nelle principali spiagge balneabili. Da maggio a settembre i cani sono vietati nei Badis (le strutture balneari ufficiali). Sui tratti più tranquilli di entrambe le rive, soprattutto la passeggiata orientale del lago, ci sono punti d'accesso all'acqua per i cani. In inverno l'accesso migliora notevolmente."
+          "q": "Il mio cane può nuotare nel lago di Zurigo?",
+          "a": "Sì, dalle rive naturali non attrezzate e al guinzaglio. I bagni pubblici attrezzati (Badi) in genere non ammettono cani: usa piuttosto i parchi lungo il lago e i tratti più tranquilli dello Zürichsee, del Greifensee o del Türlersee."
         },
         {
-          "q": "Quale lago vicino a Zurigo è il più pet-friendly?",
-          "a": "Il Türlersee a sud di Zurigo è generalmente il lago più pet-friendly della regione. Anche il Greifensee è molto adatto. Entrambi sono raggiungibili entro 30 minuti con i mezzi pubblici o in auto."
+          "q": "Quale lago vicino a Zurigo è il migliore per un cane?",
+          "a": "Il Greifensee e il più piccolo Türlersee hanno rive naturali tranquille adatte a un cane, e ci sono tratti accessibili ai cani lungo lo Zürichsee. Resta al guinzaglio vicino alle persone e lontano dalle zone balneari o di riserva naturale segnalate."
         },
         {
-          "q": "Posso prendere un battello turistico sul lago di Zurigo con il mio cane?",
-          "a": "Sì. Sui battelli di linea ZVV del lago di Zurigo i cani sono ammessi secondo le regole standard ZVV: gratis in trasportino; i cani più grandi hanno bisogno di un biglietto a metà prezzo e della museruola. Una crociera completa sul lago o una gita a Rapperswil è tra le migliori attività pet-friendly da fare da Zurigo."
+          "q": "È sicuro far nuotare il cane nei laghi?",
+          "a": "Di solito sì, ma con clima caldo e acque ferme a fine estate attenzione alle fioriture di alghe azzurro-verdi (cianobatteri), tossiche per i cani. Se l'acqua appare torbida, verdastra o con una patina, tieni il cane fuori e sciacqualo se è entrato."
+        },
+        {
+          "q": "Regole per i cani ai laghi di Zurigo?",
+          "a": "Tieni il cane al guinzaglio vicino a persone e fauna, raccogli i bisogni ed evita i Badi e i canneti protetti. In città i cani viaggiano sui mezzi pubblici con biglietto, il che rende facili da raggiungere i parchi sul lago."
         }
       ]
     },

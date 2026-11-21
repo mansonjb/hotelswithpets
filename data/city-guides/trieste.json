@@ -3,7 +3,7 @@
   "name": "Trieste",
   "country": "Italy",
   "flag": "🇮🇹",
-  "lastUpdated": "2026-05-24",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Trieste",
@@ -468,9 +468,132 @@
       "introDe": "Triests Adria-Küste verfügt über mehrere offiziell ausgewiesene Hundestrände (Bau Beach ist die lokale Bezeichnung für spiaggia per cani), die meisten als kostenlose städtische Bereiche mit einfacher Ausstattung. Das Hauptziel ist Barcola Bau Beach, an der berühmten 4 km langen Uferpromenade der Stadt zwischen Cedas und Il Pane Quotidiano. Über die Bucht hinweg im Süden erweitern Lido Muggia in Muggia und Le Ginestre in Duino Aurisina die Auswahl. Die Wassertemperatur der Adria bleibt von Juni bis Oktober angenehm zum Schwimmen mit Hund.",
       "introNl": "Triëst's Adriatische kust heeft verschillende officieel aangewezen hondenstranden (Bau Beach is de lokale naam voor spiaggia per cani), meestal gratis gemeentelijke plekken met eenvoudige voorzieningen. De belangrijkste bestemming is Barcola Bau Beach, aan de beroemde 4 km lange boulevard van de stad tussen Cedas en Il Pane Quotidiano. Over de baai naar het zuiden breiden Lido Muggia in Muggia en Le Ginestre in Duino Aurisina de keuze uit. De watertemperatuur van de Adriatische Zee blijft van juni tot oktober aangenaam om met je hond te zwemmen.",
       "introIt": "La costa adriatica di Trieste ha diverse spiagge per cani ufficialmente designate (Bau Beach è il nome locale per spiaggia per cani), per lo più aree comunali gratuite con servizi essenziali. La destinazione principale è Barcola Bau Beach, sul celebre lungomare cittadino di 4 km tra Cedas e Il Pane Quotidiano. Oltre la baia verso sud, Lido Muggia a Muggia e Le Ginestre a Duino Aurisina ampliano la scelta. La temperatura del mare Adriatico resta piacevole per nuotare con il cane da giugno a ottobre.",
-      "faqsDe": [],
-      "faqsNl": [],
-      "faqsIt": []
+      "faqsDe": [
+        {
+          "q": "Hat Triest einen Hundestrand?",
+          "a": "Ja, mehrere. Triest hat eigene Bau Beaches (Hundestrände), darunter einen an der Uferpromenade von Barcola und die Bau Beach im nahen Muggia sowie Le Ginestre an der Küste von Duino-Aurisina. Das sind umzäunte oder markierte Bereiche, in denen Hunde schwimmen dürfen."
+        },
+        {
+          "q": "Wo ist der beste Hundestrand in Triest?",
+          "a": "Barcola ist am zentralsten, direkt an der berühmten Uferpromenade, praktisch ohne Auto. Die Bau Beach in Muggia auf der anderen Golfseite und Le Ginestre Richtung Duino sind ruhigere Alternativen. Alle sind für Hunde mit Meereszugang eingerichtet."
+        },
+        {
+          "q": "Darf mein Hund in Triest im Meer schwimmen?",
+          "a": "Ja, an den ausgewiesenen Bau Beaches, wo Hunde schwimmen dürfen. An den normalen Badezonen und den stabilimenti sind Hunde in der Saison meist nicht erlaubt, bleib also bei den Hundestränden oder den Felsabschnitten außerhalb der bewirtschafteten Zonen."
+        },
+        {
+          "q": "Tipps für die Hundestrände von Triest?",
+          "a": "Die Adria ist hier felsig und die berühmte Bora kann auffrischen, also wähle einen ruhigen Tag und bring Wasser und Schatten mit. Halte den Hund bis zum Hundebadebereich an der Leine, räume auf und prüfe bei der Ankunft die Regeln jedes Strandes."
+        }
+      ],
+      "faqsNl": [
+        {
+          "q": "Heeft Triëst een hondenstrand?",
+          "a": "Ja, meerdere. Triëst heeft eigen Bau Beaches (hondenstranden), waaronder een aan de boulevard van Barcola en de Bau Beach in het nabije Muggia, plus Le Ginestre aan de kust van Duino-Aurisina. Dit zijn omheinde of gemarkeerde zones waar honden mogen zwemmen."
+        },
+        {
+          "q": "Waar is het beste hondenstrand in Triëst?",
+          "a": "Barcola is het meest centraal, aan de beroemde boulevard, handig zonder auto. De Bau Beach van Muggia, aan de overkant van de golf, en Le Ginestre richting Duino zijn rustigere alternatieven. Alle zijn ingericht voor honden met toegang tot zee."
+        },
+        {
+          "q": "Mag mijn hond in zee zwemmen in Triëst?",
+          "a": "Ja, op de aangewezen Bau Beaches, waar honden mogen zwemmen. Op de gewone badzones en de stabilimenti zijn honden in het seizoen meestal niet toegestaan, dus blijf bij de hondenstranden of de rotsige stukken buiten de beheerde zones."
+        },
+        {
+          "q": "Tips voor de hondenstranden van Triëst?",
+          "a": "De Adriatische Zee is hier rotsig en de beroemde Bora-wind kan opsteken, dus kies een rustige dag en neem water en schaduw mee. Houd je hond aangelijnd tot de hondenzwemzone, ruim op en bekijk bij aankomst de eigen regels van elk strand."
+        }
+      ],
+      "faqsIt": [
+        {
+          "q": "Trieste ha una spiaggia per cani?",
+          "a": "Sì, diverse. Trieste ha Bau Beach dedicate (spiagge per cani), tra cui una sul lungomare di Barcola e la Bau Beach della vicina Muggia, oltre a Le Ginestre sulla costa di Duino-Aurisina. Sono aree recintate o segnalate fatte perché i cani possano nuotare."
+        },
+        {
+          "q": "Qual è la migliore spiaggia per cani a Trieste?",
+          "a": "Barcola è la più centrale, proprio sul famoso lungomare, comoda senza auto. La Bau Beach di Muggia, dall'altra parte del golfo, e Le Ginestre verso Duino sono alternative più tranquille. Tutte sono attrezzate per i cani con accesso al mare."
+        },
+        {
+          "q": "Il mio cane può nuotare in mare a Trieste?",
+          "a": "Sì, nelle Bau Beach designate, dove i cani possono nuotare. Nelle normali zone di balneazione e negli stabilimenti i cani di solito non sono ammessi in stagione, quindi resta nelle spiagge per cani o nei tratti rocciosi fuori dalle zone gestite."
+        },
+        {
+          "q": "Consigli per le spiagge per cani di Trieste?",
+          "a": "L'Adriatico qui è roccioso e la famosa Bora può alzarsi, quindi scegli una giornata calma e porta acqua e ombra. Tieni il cane al guinzaglio fino all'area di balneazione per cani, raccogli i bisogni e verifica all'arrivo le regole proprie di ogni spiaggia."
+        }
+      ],
+      "faqsEn": [
+        {
+          "q": "Does Trieste have a dog beach?",
+          "a": "Yes, several. Trieste has dedicated Bau Beaches (spiagge per cani), including one on the Barcola waterfront and the Bau Beach at nearby Muggia, plus Le Ginestre on the Duino-Aurisina coast. These are fenced or marked areas made for dogs to swim."
+        },
+        {
+          "q": "Where is the best dog beach in Trieste?",
+          "a": "Barcola is the most central, right on the city's famous seafront promenade, handy without a car. Muggia's Bau Beach, across the gulf, and Le Ginestre toward Duino are quieter alternatives. All are set up for dogs with sea access."
+        },
+        {
+          "q": "Can my dog swim in the sea at Trieste?",
+          "a": "Yes, at the designated Bau Beaches, where dogs may swim. On the ordinary bathing areas and the stabilimenti, dogs are usually not allowed in season, so stick to the dog beaches or the rocky stretches outside the managed zones."
+        },
+        {
+          "q": "Any tips for the Trieste dog beaches?",
+          "a": "The Adriatic here is rocky and the famous Bora wind can whip up, so pick a calm day and bring water and shade. Keep your dog leashed until you reach the dog-swim area, pick up, and check each beach's own rules on arrival."
+        }
+      ],
+      "faqsFr": [
+        {
+          "q": "Trieste a-t-elle une plage pour chiens?",
+          "a": "Oui, plusieurs. Trieste a des Bau Beaches dédiées (plages pour chiens), dont une sur le front de mer de Barcola et la Bau Beach de Muggia voisine, plus Le Ginestre sur la côte de Duino-Aurisina. Ce sont des zones clôturées ou balisées faites pour que les chiens se baignent."
+        },
+        {
+          "q": "Où est la meilleure plage pour chiens à Trieste?",
+          "a": "Barcola est la plus centrale, sur la célèbre promenade du bord de mer, pratique sans voiture. La Bau Beach de Muggia, de l'autre côté du golfe, et Le Ginestre vers Duino sont des alternatives plus calmes. Toutes sont aménagées pour les chiens avec accès à la mer."
+        },
+        {
+          "q": "Mon chien peut-il se baigner dans la mer à Trieste?",
+          "a": "Oui, aux Bau Beaches désignées, où les chiens peuvent nager. Sur les zones de baignade ordinaires et les stabilimenti, les chiens ne sont en général pas admis en saison: tenez-vous-en aux plages pour chiens ou aux portions rocheuses hors des zones aménagées."
+        },
+        {
+          "q": "Des conseils pour les plages canines de Trieste?",
+          "a": "L'Adriatique y est rocheuse et la fameuse Bora peut se lever: choisissez un jour calme et emportez eau et ombre. Gardez le chien en laisse jusqu'à la zone de baignade canine, ramassez, et vérifiez les règles propres à chaque plage à l'arrivée."
+        }
+      ],
+      "faqsEs": [
+        {
+          "q": "¿Tiene Trieste una playa para perros?",
+          "a": "Sí, varias. Trieste tiene Bau Beaches dedicadas (playas para perros), incluida una en el paseo marítimo de Barcola y la Bau Beach de la cercana Muggia, además de Le Ginestre en la costa de Duino-Aurisina. Son zonas valladas o señalizadas hechas para que los perros se bañen."
+        },
+        {
+          "q": "¿Dónde está la mejor playa para perros en Trieste?",
+          "a": "Barcola es la más céntrica, en el famoso paseo marítimo, cómoda sin coche. La Bau Beach de Muggia, al otro lado del golfo, y Le Ginestre hacia Duino son alternativas más tranquilas. Todas están acondicionadas para perros con acceso al mar."
+        },
+        {
+          "q": "¿Puede mi perro bañarse en el mar en Trieste?",
+          "a": "Sí, en las Bau Beaches designadas, donde los perros pueden nadar. En las zonas de baño normales y los stabilimenti, los perros no suelen admitirse en temporada, así que quédate en las playas para perros o en los tramos rocosos fuera de las zonas acondicionadas."
+        },
+        {
+          "q": "¿Algún consejo para las playas caninas de Trieste?",
+          "a": "El Adriático aquí es rocoso y la famosa Bora puede levantarse: elige un día tranquilo y lleva agua y sombra. Mantén al perro con correa hasta la zona de baño canina, recoge y mira las normas propias de cada playa al llegar."
+        }
+      ],
+      "faqsPt": [
+        {
+          "q": "Trieste tem uma praia para cães?",
+          "a": "Sim, várias. Trieste tem Bau Beaches dedicadas (praias para cães), incluindo uma na marginal de Barcola e a Bau Beach da vizinha Muggia, além de Le Ginestre na costa de Duino-Aurisina. São zonas vedadas ou sinalizadas feitas para os cães nadarem."
+        },
+        {
+          "q": "Onde fica a melhor praia para cães em Trieste?",
+          "a": "Barcola é a mais central, na famosa marginal, prática sem carro. A Bau Beach de Muggia, do outro lado do golfo, e Le Ginestre em direção a Duino são alternativas mais tranquilas. Todas estão preparadas para cães com acesso ao mar."
+        },
+        {
+          "q": "O meu cão pode nadar no mar em Trieste?",
+          "a": "Sim, nas Bau Beaches designadas, onde os cães podem nadar. Nas zonas de banho normais e nos stabilimenti, os cães em geral não são admitidos na época, por isso fique pelas praias para cães ou pelos troços rochosos fora das zonas ordenadas."
+        },
+        {
+          "q": "Alguma dica para as praias caninas de Trieste?",
+          "a": "O Adriático aqui é rochoso e a famosa Bora pode levantar-se: escolha um dia calmo e leve água e sombra. Mantenha o cão com trela até à zona de banho canina, recolha os dejetos e veja as regras próprias de cada praia à chegada."
+        }
+      ]
     },
     "vets": {
       "titleEn": "Emergency Vet in Trieste, Hospitals & Veterinary Clinics",

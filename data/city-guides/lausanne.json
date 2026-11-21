@@ -3,7 +3,7 @@
   "name": "Lausanne",
   "country": "Switzerland",
   "flag": "🇨🇭",
-  "lastUpdated": "2026-04-25",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Lausanne",
@@ -463,9 +463,132 @@
       "introDe": "Die Ufer des Genfersees bieten einige der schönsten hundegeeigneten Uferbereiche der Schweiz. Lausannes Hauptstrände (Bellerive, Vidy) verbieten Hunde in den ausgewiesenen Badezonen während des Sommers (Juni–August), aber die ausgedehnten Bereiche außerhalb dieser Zonen, insbesondere in Vidy, sind ganzjährig zugänglich. Die UNESCO-Weinberge von Lavaux östlich von Lausanne haben Uferwege, auf denen Hunde an der Leine durch eine der schönsten Weinlandschaften der Schweiz spazieren können. Ganzjährig bietet die Uferpromenade von Ouchy Hunden vollen Zugang zu 2 km Seeufer.",
       "introNl": "De oevers van het Meer van Genève bieden enkele van de mooiste hondvriendelijke oevergebieden van Zwitserland. Lausanne's hoofdstranden (Bellerive, Vidy) verbieden honden in de aangewezen zwemzones tijdens de zomer (juni-augustus), maar de uitgestrekte gebieden buiten die zones, vooral in Vidy, zijn het hele jaar door toegankelijk. De UNESCO-wijngaarden van Lavaux ten oosten van Lausanne hebben oeverpaden waar honden aan de lijn door een van de mooiste wijnlandschappen van Zwitserland kunnen wandelen. Het hele jaar door biedt de kadepromenade van Ouchy honden volledige toegang tot 2 km meeroever.",
       "introIt": "Le rive del Lago di Ginevra offrono alcuni dei fronti lago più accessibili ai cani della Svizzera. Le principali spiagge di Losanna (Bellerive, Vidy) vietano i cani nelle zone di balneazione designate durante l'estate (giugno-agosto), ma le ampie aree fuori da quelle zone, in particolare a Vidy, sono accessibili tutto l'anno. I vigneti UNESCO di Lavaux, a est di Losanna, hanno sentieri lungolago dove i cani al guinzaglio possono camminare attraverso uno dei paesaggi vinicoli più belli della Svizzera. Tutto l'anno, la passeggiata lungolago di Ouchy offre ai cani ben 2 km di accesso al lago.",
-      "faqsDe": [],
-      "faqsNl": [],
-      "faqsIt": []
+      "faqsDe": [
+        {
+          "q": "Darf ich meinen Hund in Lausanne an den Strand mitnehmen?",
+          "a": "Ja, ans Naturufer von Vidy und in die Uferparks, an der Leine. Die ausgebaute Anlage Bellerive ist kostenpflichtig (Bäder und Strand) und erlaubt in der Regel keine Hunde: nutze stattdessen das freie Ufer von Vidy und den Seeuferweg."
+        },
+        {
+          "q": "Wo darf mein Hund im Genfersee bei Lausanne schwimmen?",
+          "a": "Das Ufer von Vidy hat offene, hundetolerante Abschnitte, an denen ein angeleinter Hund ans Wasser kommt, abseits der betreuten Badezonen. Bleib von den markierten Badezonen und den Naturschutzabschnitten der Vidy-Feuchtgebiete fern."
+        },
+        {
+          "q": "Ist es sicher, wenn mein Hund im Genfersee schwimmt?",
+          "a": "Meist ja, aber bei warmem, stillem Spätsommer achte auf Blaualgenblüten, die für Hunde giftig sind. Wirkt das Wasser grünlich oder schaumig, halte deinen Hund fern und spüle ihn nach dem Baden ab."
+        },
+        {
+          "q": "Regeln für Hunde am See in Lausanne?",
+          "a": "Halte den Hund nahe Menschen und Vögeln an der Leine, räume auf und beachte die Schilder des Vidy-Reservats. Hunde fahren mit Ticket im Lausanner ÖV, so sind Ufer und die Weinberge über der Stadt leicht erreichbar."
+        }
+      ],
+      "faqsNl": [
+        {
+          "q": "Mag ik mijn hond mee naar het strand in Lausanne?",
+          "a": "Ja, naar de natuurlijke oever bij Vidy en de oeverparken, aangelijnd. Het aangelegde complex Bellerive is betaald (baden en strand) en staat doorgaans geen honden toe: gebruik liever de vrije oever van Vidy en het meerpad."
+        },
+        {
+          "q": "Waar kan mijn hond zwemmen in het meer van Genève bij Lausanne?",
+          "a": "De oever van Vidy heeft open, hondtolerante stukken waar een aangelijnde hond bij het water kan, weg van de beheerde zwemzones. Blijf weg van de gemarkeerde badzones en de natuurreservaatdelen van de Vidy-moerassen."
+        },
+        {
+          "q": "Is het veilig als mijn hond in het meer van Genève zwemt?",
+          "a": "Meestal wel, maar bij warm, stil laatzomerweer let op blauwalgbloei, giftig voor honden. Als het water groenig of schuimig is, houd je hond eruit en spoel hem na het zwemmen af."
+        },
+        {
+          "q": "Regels voor honden bij het meer in Lausanne?",
+          "a": "Houd de hond aangelijnd bij mensen en vogels, ruim op en respecteer de borden van het Vidy-reservaat. Honden reizen met een ticket mee in het ov van Lausanne, dus de oever en de wijngaarden boven de stad zijn makkelijk te bereiken."
+        }
+      ],
+      "faqsIt": [
+        {
+          "q": "Posso portare il mio cane in spiaggia a Losanna?",
+          "a": "Sì, sulla riva naturale di Vidy e nei parchi lungo il lago, al guinzaglio. Il complesso attrezzato di Bellerive è a pagamento (piscine e spiaggia) e in genere non ammette cani: usa piuttosto la riva libera di Vidy e il sentiero del lago."
+        },
+        {
+          "q": "Dove può nuotare il mio cane nel Lago Lemano a Losanna?",
+          "a": "La riva di Vidy ha tratti aperti che tollerano i cani dove un cane al guinzaglio può raggiungere l'acqua, lontano dalle zone di balneazione gestite. Resta fuori dalle zone balneari segnalate e dalle sezioni di riserva naturale delle paludi di Vidy."
+        },
+        {
+          "q": "È sicuro far nuotare il cane nel Lemano?",
+          "a": "Di solito sì, ma con clima caldo e acque ferme a fine estate attenzione alle fioriture di alghe azzurro-verdi, tossiche per i cani. Se l'acqua appare verdastra o schiumosa, tieni il cane fuori e sciacqualo dopo il bagno."
+        },
+        {
+          "q": "Regole per i cani in riva al lago a Losanna?",
+          "a": "Tieni il cane al guinzaglio vicino a persone e uccelli, raccogli i bisogni e rispetta i cartelli della riserva di Vidy. I cani viaggiano con biglietto sui mezzi di Losanna, così la riva e i vigneti sopra la città sono facili da raggiungere."
+        }
+      ],
+      "faqsEn": [
+        {
+          "q": "Can I take my dog to the beach in Lausanne?",
+          "a": "Yes, to the natural lakeside at Vidy and the parks along the shore, on a leash. The developed Bellerive lido is a paying pool-and-beach complex that generally does not allow dogs, so use the free Vidy shoreline and the lakeside path instead."
+        },
+        {
+          "q": "Where can my dog swim in Lake Geneva at Lausanne?",
+          "a": "The Vidy shore has open, dog-tolerant stretches where a leashed dog can reach the water, away from the managed swimming areas. Keep off the marked bathing zones and the nature-reserve sections of the Vidy wetlands."
+        },
+        {
+          "q": "Is it safe for my dog to swim in Lake Geneva?",
+          "a": "Usually, but in warm, calm late-summer spells watch for blue-green algae blooms, which are toxic to dogs. If the water looks greenish or scummy, keep your dog out and rinse it afterwards if it swam."
+        },
+        {
+          "q": "Any rules for dogs by the lake in Lausanne?",
+          "a": "Keep your dog on a leash near people and birdlife, pick up, and respect the Vidy nature reserve signs. Dogs travel on Lausanne's public transport with a ticket, so the shore and the vineyards above town are easy to reach."
+        }
+      ],
+      "faqsFr": [
+        {
+          "q": "Puis-je emmener mon chien à la plage à Lausanne?",
+          "a": "Oui, sur les rives naturelles de Vidy et dans les parcs du bord du lac, en laisse. Le complexe aménagé de Bellerive est payant (piscines et plage) et n'accepte en général pas les chiens: utilisez plutôt la rive libre de Vidy et le chemin du lac."
+        },
+        {
+          "q": "Où mon chien peut-il nager dans le Léman à Lausanne?",
+          "a": "La rive de Vidy a des portions ouvertes tolérant les chiens où un chien en laisse peut accéder à l'eau, à l'écart des zones de baignade surveillées. Restez hors des zones de baignade balisées et des sections de réserve naturelle des marais de Vidy."
+        },
+        {
+          "q": "Est-il sans danger pour mon chien de nager dans le Léman?",
+          "a": "En général oui, mais par temps chaud et calme en fin d'été, attention aux proliférations d'algues bleu-vert, toxiques pour les chiens. Si l'eau paraît verdâtre ou avec un film, gardez votre chien à l'écart et rincez-le après la baignade."
+        },
+        {
+          "q": "Des règles pour les chiens au bord du lac à Lausanne?",
+          "a": "Gardez le chien en laisse près des gens et des oiseaux, ramassez, et respectez les panneaux de la réserve de Vidy. Les chiens voyagent dans les transports lausannois avec un billet: la rive et les vignes au-dessus de la ville sont faciles d'accès."
+        }
+      ],
+      "faqsEs": [
+        {
+          "q": "¿Puedo llevar a mi perro a la playa en Lausana?",
+          "a": "Sí, a la orilla natural de Vidy y a los parques junto al lago, con correa. El complejo acondicionado de Bellerive es de pago (piscinas y playa) y no suele admitir perros: usa mejor la orilla libre de Vidy y el camino del lago."
+        },
+        {
+          "q": "¿Dónde puede nadar mi perro en el lago Lemán en Lausana?",
+          "a": "La orilla de Vidy tiene tramos abiertos que toleran perros donde uno con correa puede llegar al agua, lejos de las zonas de baño vigiladas. Mantente fuera de las zonas de baño señalizadas y de las secciones de reserva natural de los humedales de Vidy."
+        },
+        {
+          "q": "¿Es seguro que mi perro nade en el Lemán?",
+          "a": "Normalmente sí, pero con calor y aguas quietas a final de verano, cuidado con las floraciones de algas verdeazuladas, tóxicas para los perros. Si el agua se ve verdosa o con película, mantén al perro fuera y enjuágalo tras el baño."
+        },
+        {
+          "q": "¿Alguna norma para perros junto al lago en Lausana?",
+          "a": "Mantén al perro con correa cerca de la gente y las aves, recoge y respeta los carteles de la reserva de Vidy. Los perros viajan en el transporte de Lausana con billete, así que la orilla y los viñedos sobre la ciudad son fáciles de alcanzar."
+        }
+      ],
+      "faqsPt": [
+        {
+          "q": "Posso levar o meu cão à praia em Lausanne?",
+          "a": "Sim, à margem natural de Vidy e aos parques junto ao lago, com trela. O complexo ordenado de Bellerive é pago (piscinas e praia) e em geral não aceita cães: use antes a margem livre de Vidy e o caminho do lago."
+        },
+        {
+          "q": "Onde pode o meu cão nadar no lago Léman em Lausanne?",
+          "a": "A margem de Vidy tem troços abertos que toleram cães onde um cão com trela pode chegar à água, longe das zonas de banho vigiadas. Mantenha-se fora das zonas de banho sinalizadas e das secções de reserva natural dos pântanos de Vidy."
+        },
+        {
+          "q": "É seguro o meu cão nadar no Léman?",
+          "a": "Normalmente sim, mas com calor e águas paradas no fim do verão, atenção às florações de algas azul-esverdeadas, tóxicas para os cães. Se a água parecer esverdeada ou com película, mantenha o cão fora e lave-o após o banho."
+        },
+        {
+          "q": "Alguma regra para cães junto ao lago em Lausanne?",
+          "a": "Mantenha o cão com trela perto das pessoas e das aves, recolha os dejetos e respeite os avisos da reserva de Vidy. Os cães viajam nos transportes de Lausanne com bilhete, por isso a margem e as vinhas acima da cidade são fáceis de alcançar."
+        }
+      ]
     },
     "vets": {
       "titleEn": "Emergency Vets in Lausanne, Veterinary Clinics & Pet Care",

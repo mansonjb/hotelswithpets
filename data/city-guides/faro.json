@@ -3,7 +3,7 @@
   "name": "Faro",
   "country": "Portugal",
   "flag": "🇵🇹",
-  "lastUpdated": "2026-05-06",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Faro",
@@ -865,32 +865,56 @@
       ],
       "faqsEn": [
         {
-          "q": "How far is the nearest dog beach from Faro?",
-          "a": "15 min walk + bus 14/16 (20 min) to the western 'praia para cães' on Praia de Faro. For wild Atlantic sand, the Ilha Deserta is 35 min by Animaris ferry; Praia do Barril near Tavira is 35 km east by car or train."
+          "q": "Can I take my dog to the beach in Faro?",
+          "a": "Faro’s best dog room is on the sandbar islands, the Ilha Deserta and Praia do Barril, reached by ferry or little train, with long open stretches away from the concessions. Outside the official bathing season (roughly June to September) dogs are widely welcome on the open sand on a leash; concessioned Blue Flag beaches generally ban them in season. Always read the beach's edital sign."
         },
         {
-          "q": "Are dogs allowed on Algarve beaches in summer?",
-          "a": "Yes in marked 'praia para cães' zones (Praia de Faro west, Ilha Deserta, Praia do Barril east section). Outside these, dogs are excluded from main public beaches between June 1 and September 30 with on-the-spot 50 € fines."
+          "q": "Which beach near Faro is best for a dog?",
+          "a": "The Ilha Deserta and Praia do Barril sandbars give the most open space; check whether the ferry or the Barril train takes dogs before you rely on it. Keep your dog leashed, pick up, and stay clear of the roped-off supervised bathing zones and protected dunes in summer."
+        },
+        {
+          "q": "When is the bathing season in Portugal?",
+          "a": "There is no single national date: each beach's season is set by its own edital, usually from around June to September. That is when dog bans apply on concessioned beaches, so check the sign at the beach you visit."
+        },
+        {
+          "q": "Any tips for a dog beach day near Faro?",
+          "a": "Avoid the midday heat, bring water and shade, rinse paws after salt and hot sand, and keep a quiet leashed dog away from the busy concessions. Check whether any ferry or little train takes dogs before relying on it."
         }
       ],
       "faqsFr": [
         {
-          "q": "À quelle distance la plage canine la plus proche de Faro ?",
-          "a": "15 min à pied + bus 14/16 (20 min) jusqu'à la « praia para cães » occidentale de la Praia de Faro. Pour le sable atlantique sauvage, l'Ilha Deserta est à 35 min en ferry Animaris ; la Praia do Barril près de Tavira à 35 km à l'est en voiture ou en train."
+          "q": "Puis-je emmener mon chien à la plage à Faro?",
+          "a": "Faro’s best dog room is on the sandbar islands, the Ilha Deserta and Praia do Barril, reached by ferry or little train, with long open stretches away from the concessions. Hors saison balnéaire officielle (environ juin à septembre), les chiens sont largement admis sur le sable libre en laisse; les plages concessionnées à Pavillon Bleu les interdisent en général en saison. Lisez toujours l'edital affiché."
         },
         {
-          "q": "Les chiens sont-ils admis sur les plages de l'Algarve en été ?",
-          "a": "Oui dans les zones « praia para cães » signalées (Praia de Faro ouest, Ilha Deserta, section est de la Praia do Barril). En dehors, les chiens sont exclus des plages publiques principales du 1er juin au 30 septembre avec amendes de 50 € sur place."
+          "q": "Quelle plage près de Faro est la meilleure pour un chien?",
+          "a": "The Ilha Deserta and Praia do Barril sandbars give the most open space; check whether the ferry or the Barril train takes dogs before you rely on it. Gardez le chien en laisse, ramassez, et évitez les zones de baignade surveillées délimitées et les dunes protégées en été."
+        },
+        {
+          "q": "Quand a lieu la saison balnéaire au Portugal?",
+          "a": "Pas de date nationale unique: la saison de chaque plage est fixée par son edital, généralement d'environ juin à septembre. C'est là que s'appliquent les interdictions sur les plages concessionnées, vérifiez le panneau de la plage visitée."
+        },
+        {
+          "q": "Des conseils pour une journée plage avec un chien près de Faro?",
+          "a": "Évitez la chaleur de midi, emportez eau et ombre, rincez les pattes après le sel et le sable chaud, et gardez un chien calme en laisse loin des concessions animées. Vérifiez si un bac ou un petit train accepte les chiens avant d'y compter."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿A qué distancia está la playa canina más cercana de Faro?",
-          "a": "15 min andando + bus 14/16 (20 min) hasta la « praia para cães » occidental de la Praia de Faro. Para arena atlántica salvaje, la Ilha Deserta está a 35 min en ferry Animaris; la Praia do Barril cerca de Tavira a 35 km al este en coche o tren."
+          "q": "¿Puedo llevar a mi perro a la playa en Faro?",
+          "a": "Faro’s best dog room is on the sandbar islands, the Ilha Deserta and Praia do Barril, reached by ferry or little train, with long open stretches away from the concessions. Fuera de la temporada de baño oficial (más o menos de junio a septiembre), los perros son muy bienvenidos en la arena libre con correa; las playas concesionadas con Bandera Azul suelen prohibirlos en temporada. Lee siempre el edital."
         },
         {
-          "q": "¿Se admiten perros en las playas del Algarve en verano?",
-          "a": "Sí en zonas « praia para cães » señalizadas (Praia de Faro oeste, Ilha Deserta, sección este de la Praia do Barril). Fuera de ellas, los perros están excluidos de las playas públicas principales del 1 de junio al 30 de septiembre con multas de 50 € in situ."
+          "q": "¿Qué playa cerca de Faro es mejor para un perro?",
+          "a": "The Ilha Deserta and Praia do Barril sandbars give the most open space; check whether the ferry or the Barril train takes dogs before you rely on it. Mantén al perro con correa, recoge y aléjate de las zonas de baño vigiladas y las dunas protegidas en verano."
+        },
+        {
+          "q": "¿Cuándo es la temporada de baño en Portugal?",
+          "a": "No hay una fecha nacional única: la de cada playa la fija su edital, normalmente de aproximadamente junio a septiembre. Entonces se aplican las prohibiciones en las playas concesionadas, comprueba el cartel de la playa que visites."
+        },
+        {
+          "q": "¿Algún consejo para un día de playa con perro cerca de Faro?",
+          "a": "Evita el calor del mediodía, lleva agua y sombra, enjuaga las patas tras la sal y la arena caliente, y mantén un perro tranquilo con correa lejos de las concesiones concurridas. Comprueba si algún ferry o trenecito admite perros antes de contar con ello."
         }
       ],
       "titlePt": "Praias pet-friendly perto de Faro",
@@ -902,12 +926,20 @@
       ],
       "faqsPt": [
         {
-          "q": "A que distância de Faro fica a praia para cães mais próxima?",
-          "a": "15 min a pé mais o autocarro 14/16 (20 min) até à 'praia para cães' a oeste, na Praia de Faro. Para areia atlântica selvagem, a Ilha Deserta fica a 35 min de ferry da Animaris; a Praia do Barril, perto de Tavira, fica 35 km a leste, de carro ou comboio."
+          "q": "Posso levar o meu cão à praia em Faro?",
+          "a": "Faro’s best dog room is on the sandbar islands, the Ilha Deserta and Praia do Barril, reached by ferry or little train, with long open stretches away from the concessions. Fora da época balnear oficial (sensivelmente de junho a setembro), os cães são muito bem-vindos na areia livre com trela; as praias concessionadas com Bandeira Azul em geral proíbem-nos na época. Leia sempre o edital afixado."
         },
         {
-          "q": "Os cães são permitidos nas praias do Algarve no verão?",
-          "a": "Sim, nas zonas assinaladas como 'praia para cães' (Praia de Faro a oeste, Ilha Deserta, troço leste da Praia do Barril). Fora destas, os cães são excluídos das principais praias públicas entre 1 de junho e 30 de setembro, com coimas imediatas de 50 €."
+          "q": "Que praia perto de Faro é melhor para um cão?",
+          "a": "The Ilha Deserta and Praia do Barril sandbars give the most open space; check whether the ferry or the Barril train takes dogs before you rely on it. Mantenha o cão com trela, recolha os dejetos e afaste-se das zonas de banho vigiadas e das dunas protegidas no verão."
+        },
+        {
+          "q": "Quando é a época balnear em Portugal?",
+          "a": "Não há uma data nacional única: a de cada praia é definida pelo seu edital, normalmente de cerca de junho a setembro. É aí que se aplicam as proibições nas praias concessionadas, verifique o cartaz da praia que visitar."
+        },
+        {
+          "q": "Alguma dica para um dia de praia com cão perto de Faro?",
+          "a": "Evite o calor do meio-dia, leve água e sombra, lave as patas depois do sal e da areia quente, e mantenha um cão calmo com trela longe das concessões movimentadas. Veja se algum ferry ou comboio pequeno aceita cães antes de contar com ele."
         }
       ],
       "titleDe": "Hundefreundliche Strände bei Faro",
@@ -918,32 +950,56 @@
       "introIt": "L'Algarve ha diverse spiagge ufficialmente cane-friendly entro 30 minuti da Faro, le isole barriera della Ria Formosa offrono tratti di costa atlantica selvaggia, mentre la costa orientale dell'Algarve intorno a Tavira offre la sabbia più tranquilla per nuotare con il cane tutto l'anno.",
       "faqsDe": [
         {
-          "q": "Wie weit ist der nächste Hundestrand von Faro entfernt?",
-          "a": "15 Min. zu Fuß + Bus 14/16 (20 Min.) zur westlichen 'praia para cães' am Praia de Faro. Für wilden Atlantiksand ist die Ilha Deserta 35 Min. mit der Animaris-Fähre entfernt; der Praia do Barril bei Tavira liegt 35 km östlich, mit Auto oder Zug erreichbar."
+          "q": "Darf ich meinen Hund in Faro an den Strand mitnehmen?",
+          "a": "Faro’s best dog room is on the sandbar islands, the Ilha Deserta and Praia do Barril, reached by ferry or little train, with long open stretches away from the concessions. Außerhalb der offiziellen Badesaison (etwa Juni bis September) sind Hunde angeleint auf dem offenen Sand weithin willkommen; konzessionierte Blaue-Flagge-Strände verbieten sie in der Saison meist. Lies immer das edital-Schild."
         },
         {
-          "q": "Sind Hunde im Sommer an Algarve-Stränden erlaubt?",
-          "a": "Ja, in gekennzeichneten 'praia para cães'-Zonen (Praia de Faro West, Ilha Deserta, östlicher Abschnitt des Praia do Barril). Außerhalb dieser Zonen sind Hunde vom 1. Juni bis 30. September von den öffentlichen Hauptstränden ausgeschlossen, mit Bußgeldern von 50€ vor Ort."
+          "q": "Welcher Strand bei Faro ist am besten für einen Hund?",
+          "a": "The Ilha Deserta and Praia do Barril sandbars give the most open space; check whether the ferry or the Barril train takes dogs before you rely on it. Halte den Hund angeleint, räume auf und meide im Sommer die abgesperrten bewachten Badezonen und geschützten Dünen."
+        },
+        {
+          "q": "Wann ist die Badesaison in Portugal?",
+          "a": "Es gibt kein einheitliches nationales Datum: die jedes Strandes legt sein edital fest, meist von etwa Juni bis September. Dann gelten die Hundeverbote an konzessionierten Stränden, prüfe das Schild am besuchten Strand."
+        },
+        {
+          "q": "Tipps für einen Strandtag mit Hund bei Faro?",
+          "a": "Meide die Mittagshitze, bring Wasser und Schatten, spüle die Pfoten nach Salz und heißem Sand, und halte einen ruhigen angeleinten Hund fern von den vollen Konzessionen. Prüfe, ob eine Fähre oder Bimmelbahn Hunde mitnimmt."
         }
       ],
       "faqsNl": [
         {
-          "q": "Hoe ver is het dichtstbijzijnde hondenstrand vanaf Faro?",
-          "a": "15 min. lopen + bus 14/16 (20 min.) naar het westelijke 'praia para cães' bij Praia de Faro. Voor wild Atlantisch zand is Ilha Deserta 35 min. met de Animaris-veerboot; Praia do Barril bij Tavira ligt 35 km ten oosten, te bereiken met de auto of trein."
+          "q": "Mag ik mijn hond mee naar het strand in Faro?",
+          "a": "Faro’s best dog room is on the sandbar islands, the Ilha Deserta and Praia do Barril, reached by ferry or little train, with long open stretches away from the concessions. Buiten het officiële badseizoen (ongeveer juni tot september) zijn honden aangelijnd op het open zand ruim welkom; geconcessioneerde Blauwe Vlag-stranden verbieden ze meestal in het seizoen. Lees altijd het edital-bord."
         },
         {
-          "q": "Zijn honden toegestaan op Algarve-stranden in de zomer?",
-          "a": "Ja, in aangewezen 'praia para cães'-zones (Praia de Faro West, Ilha Deserta, oostelijk gedeelte van Praia do Barril). Buiten deze zones zijn honden van 1 juni tot 30 september uitgesloten van de belangrijkste openbare stranden, met boetes van 50€ ter plekke."
+          "q": "Welk strand bij Faro is het best voor een hond?",
+          "a": "The Ilha Deserta and Praia do Barril sandbars give the most open space; check whether the ferry or the Barril train takes dogs before you rely on it. Houd de hond aangelijnd, ruim op en blijf in de zomer weg van de afgezette bewaakte badzones en beschermde duinen."
+        },
+        {
+          "q": "Wanneer is het badseizoen in Portugal?",
+          "a": "Er is geen enkele nationale datum: dat van elk strand wordt bepaald door zijn edital, meestal van ongeveer juni tot september. Dan gelden de hondenverboden op geconcessioneerde stranden, controleer het bord bij het bezochte strand."
+        },
+        {
+          "q": "Tips voor een stranddag met een hond bij Faro?",
+          "a": "Vermijd de middaghitte, neem water en schaduw mee, spoel de pootjes na zout en heet zand, en houd een rustige aangelijnde hond weg van de drukke concessies. Kijk of een veerboot of treintje honden meeneemt."
         }
       ],
       "faqsIt": [
         {
-          "q": "Quanto è lontana la spiaggia per cani più vicina da Faro?",
-          "a": "15 min a piedi + autobus 14/16 (20 min) fino alla 'praia para caes' occidentale vicino a Praia de Faro. Per sabbia atlantica selvaggia, Ilha Deserta è a 35 min con il traghetto Animaris; Praia do Barril vicino a Tavira si trova 35 km a est, raggiungibile in auto o treno."
+          "q": "Posso portare il mio cane in spiaggia a Faro?",
+          "a": "Faro’s best dog room is on the sandbar islands, the Ilha Deserta and Praia do Barril, reached by ferry or little train, with long open stretches away from the concessions. Fuori dalla stagione balneare ufficiale (all'incirca da giugno a settembre) i cani sono ampiamente benvenuti sulla sabbia libera al guinzaglio; le spiagge concessionate con Bandiera Blu in genere li vietano in stagione. Leggi sempre il cartello edital."
         },
         {
-          "q": "I cani sono ammessi sulle spiagge dell'Algarve d'estate?",
-          "a": "Sì, nelle zone designate 'praia para caes' (Praia de Faro Ovest, Ilha Deserta, tratto orientale di Praia do Barril). Fuori da queste zone, i cani sono esclusi dalle principali spiagge pubbliche dal 1 giugno al 30 settembre, con multe di 50 EUR sul posto."
+          "q": "Quale spiaggia vicino a Faro è la migliore per un cane?",
+          "a": "The Ilha Deserta and Praia do Barril sandbars give the most open space; check whether the ferry or the Barril train takes dogs before you rely on it. Tieni il cane al guinzaglio, raccogli i bisogni e stai lontano dalle zone balneari sorvegliate e dalle dune protette in estate."
+        },
+        {
+          "q": "Quando è la stagione balneare in Portogallo?",
+          "a": "Non c'è una data nazionale unica: quella di ogni spiaggia è fissata dal suo edital, di solito da circa giugno a settembre. È allora che valgono i divieti sulle spiagge concessionate, controlla il cartello della spiaggia che visiti."
+        },
+        {
+          "q": "Consigli per una giornata in spiaggia con un cane vicino a Faro?",
+          "a": "Evita il caldo di mezzogiorno, porta acqua e ombra, sciacqua le zampe dopo sale e sabbia calda, e tieni un cane tranquillo al guinzaglio lontano dalle concessioni affollate. Verifica se un traghetto o un trenino accetta i cani."
         }
       ]
     },

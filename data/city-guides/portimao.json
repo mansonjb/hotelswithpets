@@ -3,7 +3,7 @@
   "name": "Portimão",
   "country": "Portugal",
   "flag": "🇵🇹",
-  "lastUpdated": "2026-06-19",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Portimão",
@@ -745,54 +745,94 @@
       ],
       "faqsEn": [
         {
-          "q": "Can my dog go on the beach in Portimão in summer?",
-          "a": "Not on the main concessioned Blue Flag beaches like Praia da Rocha and Praia dos Três Castelos, where dogs are banned during the June to September bathing season. Use non-concessioned coves such as Praia João de Arens or the non-concessioned stretch of Praia do Alvor instead."
+          "q": "Can I take my dog to the beach in Portimão?",
+          "a": "The non-concessioned stretch of Praia do Alvor and quieter corners near Praia João de Arens are the dog-friendlier spots, away from the busy Praia da Rocha concessions. Outside the official bathing season (roughly June to September) dogs are widely welcome on the open sand on a leash; concessioned Blue Flag beaches generally ban them in season. Always read the beach's edital sign."
         },
         {
-          "q": "Are there any dog beaches near Portimão?",
-          "a": "There is no large fenced dog beach in Portimão itself, but quieter non-concessioned beaches such as Praia João de Arens generally tolerate leashed dogs year-round. Always check for local signage, as municipal rules can change."
+          "q": "Which beach near Portimão is best for a dog?",
+          "a": "Head for the non-concessioned Alvor sands or the quieter coves rather than the busy central Praia da Rocha, especially in season. Keep your dog leashed, pick up, and stay clear of the roped-off supervised bathing zones and protected dunes in summer."
+        },
+        {
+          "q": "When is the bathing season in Portugal?",
+          "a": "There is no single national date: each beach's season is set by its own edital, usually from around June to September. That is when dog bans apply on concessioned beaches, so check the sign at the beach you visit."
+        },
+        {
+          "q": "Any tips for a dog beach day near Portimão?",
+          "a": "Avoid the midday heat, bring water and shade, rinse paws after salt and hot sand, and keep a quiet leashed dog away from the busy concessions. Check whether any ferry or little train takes dogs before relying on it."
         }
       ],
       "faqsFr": [
         {
-          "q": "Mon chien peut-il aller à la plage à Portimão en été ?",
-          "a": "Pas sur les grandes plages concédées Pavillon Bleu comme Praia da Rocha et Praia dos Três Castelos, où les chiens sont interdits pendant la saison balnéaire de juin à septembre. Privilégiez les criques non concédées comme Praia João de Arens ou la partie non concédée de Praia do Alvor."
+          "q": "Puis-je emmener mon chien à la plage à Portimão?",
+          "a": "The non-concessioned stretch of Praia do Alvor and quieter corners near Praia João de Arens are the dog-friendlier spots, away from the busy Praia da Rocha concessions. Hors saison balnéaire officielle (environ juin à septembre), les chiens sont largement admis sur le sable libre en laisse; les plages concessionnées à Pavillon Bleu les interdisent en général en saison. Lisez toujours l'edital affiché."
         },
         {
-          "q": "Y a-t-il des plages pour chiens près de Portimão ?",
-          "a": "Il n'y a pas de grande plage canine clôturée à Portimão même, mais les plages non concédées plus calmes comme Praia João de Arens tolèrent généralement les chiens en laisse toute l'année. Vérifiez toujours la signalétique locale, les règles municipales pouvant changer."
+          "q": "Quelle plage près de Portimão est la meilleure pour un chien?",
+          "a": "Head for the non-concessioned Alvor sands or the quieter coves rather than the busy central Praia da Rocha, especially in season. Gardez le chien en laisse, ramassez, et évitez les zones de baignade surveillées délimitées et les dunes protégées en été."
+        },
+        {
+          "q": "Quand a lieu la saison balnéaire au Portugal?",
+          "a": "Pas de date nationale unique: la saison de chaque plage est fixée par son edital, généralement d'environ juin à septembre. C'est là que s'appliquent les interdictions sur les plages concessionnées, vérifiez le panneau de la plage visitée."
+        },
+        {
+          "q": "Des conseils pour une journée plage avec un chien près de Portimão?",
+          "a": "Évitez la chaleur de midi, emportez eau et ombre, rincez les pattes après le sel et le sable chaud, et gardez un chien calme en laisse loin des concessions animées. Vérifiez si un bac ou un petit train accepte les chiens avant d'y compter."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Puede mi perro ir a la playa en Portimão en verano?",
-          "a": "No en las playas concesionadas con Bandera Azul como Praia da Rocha y Praia dos Três Castelos, donde los perros están prohibidos durante la temporada de baño de junio a septiembre. Usa calas no concesionadas como Praia João de Arens o el tramo no concesionado de Praia do Alvor."
+          "q": "¿Puedo llevar a mi perro a la playa en Portimão?",
+          "a": "The non-concessioned stretch of Praia do Alvor and quieter corners near Praia João de Arens are the dog-friendlier spots, away from the busy Praia da Rocha concessions. Fuera de la temporada de baño oficial (más o menos de junio a septiembre), los perros son muy bienvenidos en la arena libre con correa; las playas concesionadas con Bandera Azul suelen prohibirlos en temporada. Lee siempre el edital."
         },
         {
-          "q": "¿Hay playas para perros cerca de Portimão?",
-          "a": "No hay una gran playa canina vallada en la propia Portimão, pero las playas no concesionadas más tranquilas como Praia João de Arens suelen tolerar perros con correa todo el año. Comprueba siempre la señalización local, ya que las normas municipales pueden cambiar."
+          "q": "¿Qué playa cerca de Portimão es mejor para un perro?",
+          "a": "Head for the non-concessioned Alvor sands or the quieter coves rather than the busy central Praia da Rocha, especially in season. Mantén al perro con correa, recoge y aléjate de las zonas de baño vigiladas y las dunas protegidas en verano."
+        },
+        {
+          "q": "¿Cuándo es la temporada de baño en Portugal?",
+          "a": "No hay una fecha nacional única: la de cada playa la fija su edital, normalmente de aproximadamente junio a septiembre. Entonces se aplican las prohibiciones en las playas concesionadas, comprueba el cartel de la playa que visites."
+        },
+        {
+          "q": "¿Algún consejo para un día de playa con perro cerca de Portimão?",
+          "a": "Evita el calor del mediodía, lleva agua y sombra, enjuaga las patas tras la sal y la arena caliente, y mantén un perro tranquilo con correa lejos de las concesiones concurridas. Comprueba si algún ferry o trenecito admite perros antes de contar con ello."
         }
       ],
       "faqsPt": [
         {
-          "q": "O meu cão pode ir à praia em Portimão no verão?",
-          "a": "Não nas principais praias concessionadas com Bandeira Azul como a Praia da Rocha e a Praia dos Três Castelos, onde os cães são proibidos durante a época balnear de junho a setembro. Use enseadas não concessionadas como a Praia João de Arens ou o troço não concessionado da Praia do Alvor."
+          "q": "Posso levar o meu cão à praia em Portimão?",
+          "a": "The non-concessioned stretch of Praia do Alvor and quieter corners near Praia João de Arens are the dog-friendlier spots, away from the busy Praia da Rocha concessions. Fora da época balnear oficial (sensivelmente de junho a setembro), os cães são muito bem-vindos na areia livre com trela; as praias concessionadas com Bandeira Azul em geral proíbem-nos na época. Leia sempre o edital afixado."
         },
         {
-          "q": "Há praias para cães perto de Portimão?",
-          "a": "Não há uma grande praia para cães vedada na própria Portimão, mas as praias não concessionadas mais sossegadas como a Praia João de Arens costumam tolerar cães com trela todo o ano. Verifique sempre a sinalização local, pois as regras municipais podem mudar."
+          "q": "Que praia perto de Portimão é melhor para um cão?",
+          "a": "Head for the non-concessioned Alvor sands or the quieter coves rather than the busy central Praia da Rocha, especially in season. Mantenha o cão com trela, recolha os dejetos e afaste-se das zonas de banho vigiadas e das dunas protegidas no verão."
+        },
+        {
+          "q": "Quando é a época balnear em Portugal?",
+          "a": "Não há uma data nacional única: a de cada praia é definida pelo seu edital, normalmente de cerca de junho a setembro. É aí que se aplicam as proibições nas praias concessionadas, verifique o cartaz da praia que visitar."
+        },
+        {
+          "q": "Alguma dica para um dia de praia com cão perto de Portimão?",
+          "a": "Evite o calor do meio-dia, leve água e sombra, lave as patas depois do sal e da areia quente, e mantenha um cão calmo com trela longe das concessões movimentadas. Veja se algum ferry ou comboio pequeno aceita cães antes de contar com ele."
         }
       ],
       "titleDe": "Hundefreundliche Strände bei Portimão",
       "introDe": "Die wichtigsten Badeort-Strände wie Praia da Rocha und Praia dos Três Castelos sind konzessionierte Blaue-Flagge-Strände, an denen Hunde während der Badesaison, etwa Juni bis September, verboten sind. Hunde werden ganzjährig an ruhigeren nicht-konzessionierten Buchten und Abschnitten wie der Praia João de Arens und Teilen der Praia do Alvor toleriert, sofern keine Beschilderung sie verbietet.",
       "faqsDe": [
         {
-          "q": "Darf mein Hund im Sommer in Portimão an den Strand?",
-          "a": "Nicht an den wichtigsten konzessionierten Blaue-Flagge-Stränden wie Praia da Rocha und Praia dos Três Castelos, wo Hunde während der Badesaison von Juni bis September verboten sind. Nutzen Sie stattdessen nicht-konzessionierte Buchten wie Praia João de Arens oder den nicht-konzessionierten Abschnitt der Praia do Alvor."
+          "q": "Darf ich meinen Hund in Portimão an den Strand mitnehmen?",
+          "a": "The non-concessioned stretch of Praia do Alvor and quieter corners near Praia João de Arens are the dog-friendlier spots, away from the busy Praia da Rocha concessions. Außerhalb der offiziellen Badesaison (etwa Juni bis September) sind Hunde angeleint auf dem offenen Sand weithin willkommen; konzessionierte Blaue-Flagge-Strände verbieten sie in der Saison meist. Lies immer das edital-Schild."
         },
         {
-          "q": "Gibt es Hundestrände in der Nähe von Portimão?",
-          "a": "Es gibt in Portimão selbst keinen großen eingezäunten Hundestrand, aber ruhigere nicht-konzessionierte Strände wie Praia João de Arens tolerieren im Allgemeinen ganzjährig angeleinte Hunde. Prüfen Sie stets die örtliche Beschilderung, da sich die kommunalen Regeln ändern können."
+          "q": "Welcher Strand bei Portimão ist am besten für einen Hund?",
+          "a": "Head for the non-concessioned Alvor sands or the quieter coves rather than the busy central Praia da Rocha, especially in season. Halte den Hund angeleint, räume auf und meide im Sommer die abgesperrten bewachten Badezonen und geschützten Dünen."
+        },
+        {
+          "q": "Wann ist die Badesaison in Portugal?",
+          "a": "Es gibt kein einheitliches nationales Datum: die jedes Strandes legt sein edital fest, meist von etwa Juni bis September. Dann gelten die Hundeverbote an konzessionierten Stränden, prüfe das Schild am besuchten Strand."
+        },
+        {
+          "q": "Tipps für einen Strandtag mit Hund bei Portimão?",
+          "a": "Meide die Mittagshitze, bring Wasser und Schatten, spüle die Pfoten nach Salz und heißem Sand, und halte einen ruhigen angeleinten Hund fern von den vollen Konzessionen. Prüfe, ob eine Fähre oder Bimmelbahn Hunde mitnimmt."
         }
       ],
       "titleNl": "Hondvriendelijke stranden bij Portimão",
@@ -801,22 +841,38 @@
       "introIt": "Le principali spiagge della località balneare come Praia da Rocha e Praia dos Três Castelos sono spiagge Bandiera Blu concessionate dove i cani sono vietati durante la stagione balneare, circa da giugno a settembre. I cani sono tollerati tutto l'anno su baie e tratti più tranquilli e non concessionati come Praia João de Arens e parti di Praia do Alvor, purché non ci siano cartelli che li vietano.",
       "faqsNl": [
         {
-          "q": "Mag mijn hond 's zomers op het strand in Portimão?",
-          "a": "Niet op de belangrijkste geconcedeerde Blauwe Vlag-stranden zoals Praia da Rocha en Praia dos Três Castelos, waar honden verboden zijn tijdens het badseizoen van juni tot september. Gebruik in plaats daarvan niet-geconcedeerde baaien zoals Praia João de Arens of het niet-geconcedeerde gedeelte van Praia do Alvor."
+          "q": "Mag ik mijn hond mee naar het strand in Portimão?",
+          "a": "The non-concessioned stretch of Praia do Alvor and quieter corners near Praia João de Arens are the dog-friendlier spots, away from the busy Praia da Rocha concessions. Buiten het officiële badseizoen (ongeveer juni tot september) zijn honden aangelijnd op het open zand ruim welkom; geconcessioneerde Blauwe Vlag-stranden verbieden ze meestal in het seizoen. Lees altijd het edital-bord."
         },
         {
-          "q": "Zijn er hondenstranden bij Portimão?",
-          "a": "Er is geen groot omheind hondenstrand in Portimão zelf, maar rustigere, niet-geconcedeerde stranden zoals Praia João de Arens tolereren over het algemeen het hele jaar door aangelijnde honden. Controleer altijd de plaatselijke bebording, want gemeentelijke regels kunnen veranderen."
+          "q": "Welk strand bij Portimão is het best voor een hond?",
+          "a": "Head for the non-concessioned Alvor sands or the quieter coves rather than the busy central Praia da Rocha, especially in season. Houd de hond aangelijnd, ruim op en blijf in de zomer weg van de afgezette bewaakte badzones en beschermde duinen."
+        },
+        {
+          "q": "Wanneer is het badseizoen in Portugal?",
+          "a": "Er is geen enkele nationale datum: dat van elk strand wordt bepaald door zijn edital, meestal van ongeveer juni tot september. Dan gelden de hondenverboden op geconcessioneerde stranden, controleer het bord bij het bezochte strand."
+        },
+        {
+          "q": "Tips voor een stranddag met een hond bij Portimão?",
+          "a": "Vermijd de middaghitte, neem water en schaduw mee, spoel de pootjes na zout en heet zand, en houd een rustige aangelijnde hond weg van de drukke concessies. Kijk of een veerboot of treintje honden meeneemt."
         }
       ],
       "faqsIt": [
         {
-          "q": "Il mio cane può andare in spiaggia a Portimão in estate?",
-          "a": "Non sulle principali spiagge concessionate Bandiera Blu come Praia da Rocha e Praia dos Três Castelos, dove i cani sono vietati durante la stagione balneare da giugno a settembre. Usa invece baie non concessionate come Praia João de Arens o la parte non concessionata di Praia do Alvor."
+          "q": "Posso portare il mio cane in spiaggia a Portimão?",
+          "a": "The non-concessioned stretch of Praia do Alvor and quieter corners near Praia João de Arens are the dog-friendlier spots, away from the busy Praia da Rocha concessions. Fuori dalla stagione balneare ufficiale (all'incirca da giugno a settembre) i cani sono ampiamente benvenuti sulla sabbia libera al guinzaglio; le spiagge concessionate con Bandiera Blu in genere li vietano in stagione. Leggi sempre il cartello edital."
         },
         {
-          "q": "Ci sono spiagge per cani vicino a Portimão?",
-          "a": "Non c'è una grande spiaggia recintata per cani a Portimão stessa, ma le spiagge più tranquille e non concessionate come Praia João de Arens tollerano generalmente cani al guinzaglio tutto l'anno. Controlla sempre i cartelli locali, perché le regole comunali possono cambiare."
+          "q": "Quale spiaggia vicino a Portimão è la migliore per un cane?",
+          "a": "Head for the non-concessioned Alvor sands or the quieter coves rather than the busy central Praia da Rocha, especially in season. Tieni il cane al guinzaglio, raccogli i bisogni e stai lontano dalle zone balneari sorvegliate e dalle dune protette in estate."
+        },
+        {
+          "q": "Quando è la stagione balneare in Portogallo?",
+          "a": "Non c'è una data nazionale unica: quella di ogni spiaggia è fissata dal suo edital, di solito da circa giugno a settembre. È allora che valgono i divieti sulle spiagge concessionate, controlla il cartello della spiaggia che visiti."
+        },
+        {
+          "q": "Consigli per una giornata in spiaggia con un cane vicino a Portimão?",
+          "a": "Evita il caldo di mezzogiorno, porta acqua e ombra, sciacqua le zampe dopo sale e sabbia calda, e tieni un cane tranquillo al guinzaglio lontano dalle concessioni affollate. Verifica se un traghetto o un trenino accetta i cani."
         }
       ]
     },

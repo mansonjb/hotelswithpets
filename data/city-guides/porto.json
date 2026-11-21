@@ -3,7 +3,7 @@
   "name": "Porto",
   "country": "Portugal",
   "flag": "🇵🇹",
-  "lastUpdated": "2026-04-18",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Porto",
@@ -641,20 +641,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Can my dog swim at Porto beaches in summer?",
-          "a": "At non-concessioned beaches like Praia de Matosinhos and Praia da Madalena, dogs can access the water year-round. During the peak bathing season (July–August), avoid the most congested areas during 10:00–19:00. At concessioned beaches, dogs are only allowed before 09:00 and after 20:00 during June–September."
+          "q": "Can I take my dog to the beach in Porto?",
+          "a": "Porto’s city beaches like Matosinhos and Madalena are concessioned, so they suit a dog mainly off-season; look to the open stretches south toward Espinho for more room. Outside the official bathing season (roughly June to September) dogs are widely welcome on the open sand on a leash; concessioned Blue Flag beaches generally ban them in season. Always read the beach's edital sign."
+        },
+        {
+          "q": "Which beach near Porto is best for a dog?",
+          "a": "Matosinhos and Madalena are the handy urban options off-season; for summer, the quieter non-concessioned sands south of the city give a dog more room. Keep your dog leashed, pick up, and stay clear of the roped-off supervised bathing zones and protected dunes in summer."
+        },
+        {
+          "q": "When is the bathing season in Portugal?",
+          "a": "There is no single national date: each beach's season is set by its own edital, usually from around June to September. That is when dog bans apply on concessioned beaches, so check the sign at the beach you visit."
+        },
+        {
+          "q": "Any tips for a dog beach day near Porto?",
+          "a": "Avoid the midday heat, bring water and shade, rinse paws after salt and hot sand, and keep a quiet leashed dog away from the busy concessions. Check whether any ferry or little train takes dogs before relying on it."
         }
       ],
       "faqsFr": [
         {
-          "q": "Mon chien peut-il se baigner sur les plages de Porto en été ?",
-          "a": "Sur les plages non concédées comme la Praia de Matosinhos et la Praia da Madalena, les chiens peuvent accéder à l'eau à l'année. En pleine saison estivale (juillet–août), évitez les zones les plus fréquentées entre 10h et 19h. Sur les plages concédées, les chiens ne sont autorisés qu'avant 9h et après 20h de juin à septembre."
+          "q": "Puis-je emmener mon chien à la plage à Porto?",
+          "a": "Porto’s city beaches like Matosinhos and Madalena are concessioned, so they suit a dog mainly off-season; look to the open stretches south toward Espinho for more room. Hors saison balnéaire officielle (environ juin à septembre), les chiens sont largement admis sur le sable libre en laisse; les plages concessionnées à Pavillon Bleu les interdisent en général en saison. Lisez toujours l'edital affiché."
+        },
+        {
+          "q": "Quelle plage près de Porto est la meilleure pour un chien?",
+          "a": "Matosinhos and Madalena are the handy urban options off-season; for summer, the quieter non-concessioned sands south of the city give a dog more room. Gardez le chien en laisse, ramassez, et évitez les zones de baignade surveillées délimitées et les dunes protégées en été."
+        },
+        {
+          "q": "Quand a lieu la saison balnéaire au Portugal?",
+          "a": "Pas de date nationale unique: la saison de chaque plage est fixée par son edital, généralement d'environ juin à septembre. C'est là que s'appliquent les interdictions sur les plages concessionnées, vérifiez le panneau de la plage visitée."
+        },
+        {
+          "q": "Des conseils pour une journée plage avec un chien près de Porto?",
+          "a": "Évitez la chaleur de midi, emportez eau et ombre, rincez les pattes après le sel et le sable chaud, et gardez un chien calme en laisse loin des concessions animées. Vérifiez si un bac ou un petit train accepte les chiens avant d'y compter."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Puede mi perro bañarse en las playas de Oporto en verano?",
-          "a": "En las playas no concesionadas como Praia de Matosinhos y Praia da Madalena, los perros pueden acceder al agua todo el año. En plena temporada de verano (julio–agosto), evita las zonas más concurridas entre las 10:00 y las 19:00. En las playas concesionadas, los perros solo están permitidos antes de las 9:00 y después de las 20:00 de junio a septiembre."
+          "q": "¿Puedo llevar a mi perro a la playa en Porto?",
+          "a": "Porto’s city beaches like Matosinhos and Madalena are concessioned, so they suit a dog mainly off-season; look to the open stretches south toward Espinho for more room. Fuera de la temporada de baño oficial (más o menos de junio a septiembre), los perros son muy bienvenidos en la arena libre con correa; las playas concesionadas con Bandera Azul suelen prohibirlos en temporada. Lee siempre el edital."
+        },
+        {
+          "q": "¿Qué playa cerca de Porto es mejor para un perro?",
+          "a": "Matosinhos and Madalena are the handy urban options off-season; for summer, the quieter non-concessioned sands south of the city give a dog more room. Mantén al perro con correa, recoge y aléjate de las zonas de baño vigiladas y las dunas protegidas en verano."
+        },
+        {
+          "q": "¿Cuándo es la temporada de baño en Portugal?",
+          "a": "No hay una fecha nacional única: la de cada playa la fija su edital, normalmente de aproximadamente junio a septiembre. Entonces se aplican las prohibiciones en las playas concesionadas, comprueba el cartel de la playa que visites."
+        },
+        {
+          "q": "¿Algún consejo para un día de playa con perro cerca de Porto?",
+          "a": "Evita el calor del mediodía, lleva agua y sombra, enjuaga las patas tras la sal y la arena caliente, y mantén un perro tranquilo con correa lejos de las concesiones concurridas. Comprueba si algún ferry o trenecito admite perros antes de contar con ello."
         }
       ],
       "titlePt": "Praias Dog-Friendly Perto do Porto",
@@ -666,16 +702,40 @@
       ],
       "faqsPt": [
         {
-          "q": "O meu cão pode nadar nas praias do Porto no verão?",
-          "a": "Nas praias sem concessão, como a Praia de Matosinhos e a Praia da Madalena, os cães podem ir à água todo o ano. No pico da época balnear (julho e agosto), evite as zonas mais cheias entre as 10:00 e as 19:00. Nas praias concessionadas, os cães só são admitidos antes das 09:00 e depois das 20:00 entre junho e setembro."
+          "q": "Posso levar o meu cão à praia em Porto?",
+          "a": "Porto’s city beaches like Matosinhos and Madalena are concessioned, so they suit a dog mainly off-season; look to the open stretches south toward Espinho for more room. Fora da época balnear oficial (sensivelmente de junho a setembro), os cães são muito bem-vindos na areia livre com trela; as praias concessionadas com Bandeira Azul em geral proíbem-nos na época. Leia sempre o edital afixado."
+        },
+        {
+          "q": "Que praia perto de Porto é melhor para um cão?",
+          "a": "Matosinhos and Madalena are the handy urban options off-season; for summer, the quieter non-concessioned sands south of the city give a dog more room. Mantenha o cão com trela, recolha os dejetos e afaste-se das zonas de banho vigiadas e das dunas protegidas no verão."
+        },
+        {
+          "q": "Quando é a época balnear em Portugal?",
+          "a": "Não há uma data nacional única: a de cada praia é definida pelo seu edital, normalmente de cerca de junho a setembro. É aí que se aplicam as proibições nas praias concessionadas, verifique o cartaz da praia que visitar."
+        },
+        {
+          "q": "Alguma dica para um dia de praia com cão perto de Porto?",
+          "a": "Evite o calor do meio-dia, leve água e sombra, lave as patas depois do sal e da areia quente, e mantenha um cão calmo com trela longe das concessões movimentadas. Veja se algum ferry ou comboio pequeno aceita cães antes de contar com ele."
         }
       ],
       "titleDe": "Hundefreundliche Strände in der Nähe von Porto",
       "introDe": "Die portugiesischen Strandregeln unterscheiden klar zwischen konzessionierten Stränden (mit Rettungsschwimmern und sommerlichen Einschränkungen) und nicht konzessionierten Stränden (ohne Infrastruktur, Hunde ganzjährig erlaubt). Portos Atlantikküste verfügt über mehrere gut erreichbare, nicht konzessionierte Strände, an denen Hunde außerhalb der offiziellen Badesaison (1. Juni bis 30. September) frei laufen können. Im Sommer sind Hunde an den meisten Stränden mit Infrastruktur nur früh morgens (vor 09:00 Uhr) und abends (nach 20:00 Uhr) erlaubt. Die beiden unten genannten Strände sind laut Petfriendlyportugal und lokalen Gemeindequellen ganzjährig als hundefreundlich bestätigt.",
       "faqsDe": [
         {
-          "q": "Kann mein Hund im Sommer an Portos Stränden schwimmen?",
-          "a": "An nicht konzessionierten Stränden wie Praia de Matosinhos und Praia da Madalena haben Hunde ganzjährig Zugang zum Wasser. Während der Hauptbadesaison (Juli–August) sollten Sie die am stärksten frequentierten Bereiche zwischen 10:00 und 19:00 Uhr meiden. An konzessionierten Stränden sind Hunde von Juni bis September nur vor 09:00 Uhr und nach 20:00 Uhr erlaubt."
+          "q": "Darf ich meinen Hund in Porto an den Strand mitnehmen?",
+          "a": "Porto’s city beaches like Matosinhos and Madalena are concessioned, so they suit a dog mainly off-season; look to the open stretches south toward Espinho for more room. Außerhalb der offiziellen Badesaison (etwa Juni bis September) sind Hunde angeleint auf dem offenen Sand weithin willkommen; konzessionierte Blaue-Flagge-Strände verbieten sie in der Saison meist. Lies immer das edital-Schild."
+        },
+        {
+          "q": "Welcher Strand bei Porto ist am besten für einen Hund?",
+          "a": "Matosinhos and Madalena are the handy urban options off-season; for summer, the quieter non-concessioned sands south of the city give a dog more room. Halte den Hund angeleint, räume auf und meide im Sommer die abgesperrten bewachten Badezonen und geschützten Dünen."
+        },
+        {
+          "q": "Wann ist die Badesaison in Portugal?",
+          "a": "Es gibt kein einheitliches nationales Datum: die jedes Strandes legt sein edital fest, meist von etwa Juni bis September. Dann gelten die Hundeverbote an konzessionierten Stränden, prüfe das Schild am besuchten Strand."
+        },
+        {
+          "q": "Tipps für einen Strandtag mit Hund bei Porto?",
+          "a": "Meide die Mittagshitze, bring Wasser und Schatten, spüle die Pfoten nach Salz und heißem Sand, und halte einen ruhigen angeleinten Hund fern von den vollen Konzessionen. Prüfe, ob eine Fähre oder Bimmelbahn Hunde mitnimmt."
         }
       ],
       "titleNl": "Hondvriendelijke stranden bij Porto",
@@ -684,14 +744,38 @@
       "introIt": "Le regole portoghesi sulle spiagge tracciano un confine netto tra spiagge concessionate (con bagnini e restrizioni estive) e spiagge non concessionate (senza servizi, cani ammessi tutto l'anno). La costa atlantica di Porto ha diverse spiagge non concessionate facilmente raggiungibili dove i cani possono correre liberi fuori dalla stagione balneare ufficiale (1 giugno-30 settembre). D'estate, nella maggior parte delle spiagge con qualche infrastruttura i cani sono limitati alla mattina presto (prima delle 09:00) e alla sera (dopo le 20:00). Le due spiagge qui sotto sono confermate pet friendly tutto l'anno secondo Petfriendlyportugal e fonti comunali locali.",
       "faqsNl": [
         {
-          "q": "Kan mijn hond 's zomers zwemmen op de stranden van Porto?",
-          "a": "Bij niet-geconcedeerde stranden zoals Praia de Matosinhos en Praia da Madalena hebben honden het hele jaar toegang tot het water. Vermijd tijdens het hoogseizoen (juli-augustus) de drukste gebieden tussen 10:00 en 19:00 uur. Bij geconcedeerde stranden zijn honden van juni tot september alleen toegestaan voor 09:00 uur en na 20:00 uur."
+          "q": "Mag ik mijn hond mee naar het strand in Porto?",
+          "a": "Porto’s city beaches like Matosinhos and Madalena are concessioned, so they suit a dog mainly off-season; look to the open stretches south toward Espinho for more room. Buiten het officiële badseizoen (ongeveer juni tot september) zijn honden aangelijnd op het open zand ruim welkom; geconcessioneerde Blauwe Vlag-stranden verbieden ze meestal in het seizoen. Lees altijd het edital-bord."
+        },
+        {
+          "q": "Welk strand bij Porto is het best voor een hond?",
+          "a": "Matosinhos and Madalena are the handy urban options off-season; for summer, the quieter non-concessioned sands south of the city give a dog more room. Houd de hond aangelijnd, ruim op en blijf in de zomer weg van de afgezette bewaakte badzones en beschermde duinen."
+        },
+        {
+          "q": "Wanneer is het badseizoen in Portugal?",
+          "a": "Er is geen enkele nationale datum: dat van elk strand wordt bepaald door zijn edital, meestal van ongeveer juni tot september. Dan gelden de hondenverboden op geconcessioneerde stranden, controleer het bord bij het bezochte strand."
+        },
+        {
+          "q": "Tips voor een stranddag met een hond bij Porto?",
+          "a": "Vermijd de middaghitte, neem water en schaduw mee, spoel de pootjes na zout en heet zand, en houd een rustige aangelijnde hond weg van de drukke concessies. Kijk of een veerboot of treintje honden meeneemt."
         }
       ],
       "faqsIt": [
         {
-          "q": "Il mio cane può nuotare d'estate sulle spiagge di Porto?",
-          "a": "Nelle spiagge non concessionate come Praia de Matosinhos e Praia da Madalena i cani hanno accesso all'acqua tutto l'anno. Durante l'alta stagione (luglio-agosto) evita le zone più affollate tra le 10:00 e le 19:00. Nelle spiagge concessionate i cani sono ammessi da giugno a settembre solo prima delle 09:00 e dopo le 20:00."
+          "q": "Posso portare il mio cane in spiaggia a Porto?",
+          "a": "Porto’s city beaches like Matosinhos and Madalena are concessioned, so they suit a dog mainly off-season; look to the open stretches south toward Espinho for more room. Fuori dalla stagione balneare ufficiale (all'incirca da giugno a settembre) i cani sono ampiamente benvenuti sulla sabbia libera al guinzaglio; le spiagge concessionate con Bandiera Blu in genere li vietano in stagione. Leggi sempre il cartello edital."
+        },
+        {
+          "q": "Quale spiaggia vicino a Porto è la migliore per un cane?",
+          "a": "Matosinhos and Madalena are the handy urban options off-season; for summer, the quieter non-concessioned sands south of the city give a dog more room. Tieni il cane al guinzaglio, raccogli i bisogni e stai lontano dalle zone balneari sorvegliate e dalle dune protette in estate."
+        },
+        {
+          "q": "Quando è la stagione balneare in Portogallo?",
+          "a": "Non c'è una data nazionale unica: quella di ogni spiaggia è fissata dal suo edital, di solito da circa giugno a settembre. È allora che valgono i divieti sulle spiagge concessionate, controlla il cartello della spiaggia che visiti."
+        },
+        {
+          "q": "Consigli per una giornata in spiaggia con un cane vicino a Porto?",
+          "a": "Evita il caldo di mezzogiorno, porta acqua e ombra, sciacqua le zampe dopo sale e sabbia calda, e tieni un cane tranquillo al guinzaglio lontano dalle concessioni affollate. Verifica se un traghetto o un trenino accetta i cani."
         }
       ]
     },

@@ -3,7 +3,7 @@
   "name": "Gijón",
   "country": "Spain",
   "flag": "🇪🇸",
-  "lastUpdated": "2026-06-23",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants & Sidrerías in Gijón",
@@ -136,9 +136,132 @@
       "introDe": "Gijón zählt zu den wirklich hundefreundlichsten Städten an Spaniens Nordküste, und seine Cider-Kultur baut auf entspannten Außenterrassen auf, wo ein wohlerzogener Hund zu Ihren Füßen normal ist. Viele Sidrerías in und um das alte Fischerviertel Cimavilla heißen Hunde auf der Terrasse willkommen, und manche lassen ruhige Hunde auch hinein. Fragen Sie immer vorher nach und halten Sie Ihren Hund in Tischnähe angeleint, denn das traditionelle Ritual des Sidra-Einschenkens bringt viel Bewegung um Sie herum mit sich.",
       "introNl": "Gijón behoort tot de echt hondvriendelijkste steden aan de noordkust van Spanje, en de cidercultuur bouwt voort op ontspannen buitenterrassen, waar een welopgevoede hond aan jouw voeten heel normaal is. Veel sidrerías in en rond de oude vissersbuurt Cimavilla heten honden welkom op het terras, en sommige laten rustige honden ook binnen. Vraag altijd vooraf en houd jouw hond aangelijnd dicht bij de tafel, want het traditionele ritueel van het cider inschenken brengt veel beweging om je heen met zich mee.",
       "introIt": "Gijón è tra le città più davvero pet friendly della costa nord della Spagna, e la cultura del sidro si basa su terrazze rilassate, dove un cane ben educato ai tuoi piedi è la normalità. Molte sidrerie dentro e intorno al vecchio quartiere dei pescatori di Cimavilla accolgono i cani in terrazza, e alcune fanno entrare anche i cani tranquilli. Chiedi sempre prima e tieni il tuo cane al guinzaglio vicino al tavolo, perché il rituale tradizionale di versare il sidro comporta molto movimento intorno a te.",
-      "faqsDe": [],
-      "faqsNl": [],
-      "faqsIt": []
+      "faqsDe": [
+        {
+          "q": "Sind die Restaurants von Gijón hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: wie überall in Spanien ist ein ruhiger angeleinter Hund im Freien willkommen, vor allem rund um die Altstadt Cimadevilla und ihre Sidrerías. Im Innenraum deutlich seltener. Bestätige es bei der Reservierung."
+        },
+        {
+          "q": "Wo isst man in Gijón am besten mit Hund?",
+          "a": "Die Terrassen rund um die Altstadt Cimadevilla und ihre Sidrerías sind am einfachsten für einen Außentisch mit Hund und setzen dich mitten in die Stadt."
+        },
+        {
+          "q": "Darf mein Hund in Gijón mit ins Restaurant?",
+          "a": "Meist nicht; spanische Restaurants halten Hunde aus Hygienegründen auf der Terrasse. Bei Kälte oder Regen ruf vorher an: einige Orte lassen einen kleinen ruhigen Hund hinein."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Gijón?",
+          "a": "Früher ist ruhiger und im Sommer kühler für die Pfoten auf dem Stein. Spanische Terrassen füllen sich spät, ein früherer Tisch gibt mehr Platz."
+        }
+      ],
+      "faqsNl": [
+        {
+          "q": "Zijn de restaurants van Gijón hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: zoals overal in Spanje is een rustige aangelijnde hond buiten welkom, vooral rond de oude stad Cimadevilla en de sidrerías. Binnen veel minder gebruikelijk. Bevestig het bij het reserveren."
+        },
+        {
+          "q": "Waar kun je het best met een hond eten in Gijón?",
+          "a": "De terrassen rond de oude stad Cimadevilla en de sidrerías zijn het makkelijkst voor een buitentafel met hond, en zetten je midden in de stad."
+        },
+        {
+          "q": "Mag mijn hond binnen in een restaurant in Gijón?",
+          "a": "Meestal niet; Spaanse restaurants houden honden om hygiëne buiten op het terras. Bij kou of regen bel vooraf: enkele plekken laten een kleine, rustige hond binnen."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Gijón?",
+          "a": "Vroeger is rustiger en in de zomer koeler voor de pootjes op steen. Spaanse terrassen lopen laat vol, een vroegere tafel geeft meer ruimte."
+        }
+      ],
+      "faqsIt": [
+        {
+          "q": "I ristoranti di Gijón accettano i cani?",
+          "a": "In terrazza di solito sì: come in tutta la Spagna, un cane tranquillo al guinzaglio è benvenuto all'aperto, soprattutto intorno a il centro storico di Cimadevilla e le sue sidrerías. All'interno molto meno comune. Conferma al momento della prenotazione."
+        },
+        {
+          "q": "Dove mangiare con un cane a Gijón?",
+          "a": "Le terrazze intorno a il centro storico di Cimadevilla e le sue sidrerías sono le più facili per un tavolo all'aperto con un cane, e ti mettono nel cuore della città."
+        },
+        {
+          "q": "Il mio cane può entrare in un ristorante a Gijón?",
+          "a": "Di solito no; i ristoranti spagnoli tengono i cani in terrazza per igiene. Col freddo o la pioggia telefona prima: alcuni locali ammettono un cane piccolo e tranquillo dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Gijón?",
+          "a": "Prima è più tranquillo e, d'estate, più fresco per le zampe sulla pietra. Le terrazze spagnole si riempiono tardi, un tavolo più presto dà più spazio."
+        }
+      ],
+      "faqsEn": [
+        {
+          "q": "Are Gijón's restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes, as across Spain a calm leashed dog is welcome at an outdoor table, especially around the Cimadevilla old town and its sidrerías. Indoors is far less common. Confirm with the venue when you book."
+        },
+        {
+          "q": "Where is best to eat with a dog in Gijón?",
+          "a": "The terraces around the Cimadevilla old town and its sidrerías are the easiest places to find an outdoor table that suits a dog, and they put you in the heart of the city."
+        },
+        {
+          "q": "Can my dog come inside a restaurant in Gijón?",
+          "a": "Usually not; Spanish restaurants generally keep dogs on the outdoor terrace for food-hygiene reasons. In cold or wet weather, call ahead, as a few places allow a small, calm dog indoors."
+        },
+        {
+          "q": "Best time to dine with a dog in Gijón?",
+          "a": "Earlier is calmer, and in summer cooler for paws on stone. Spanish terraces fill late, so an earlier table gives your dog more space and a quieter setting."
+        }
+      ],
+      "faqsFr": [
+        {
+          "q": "Les restaurants de Gijón acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: comme partout en Espagne, un chien calme en laisse est bienvenu en extérieur, surtout autour de la vieille ville de Cimadevilla et ses sidrerías. En salle, c'est bien plus rare. Confirmez à la réservation."
+        },
+        {
+          "q": "Où manger avec un chien à Gijón?",
+          "a": "Les terrasses autour de la vieille ville de Cimadevilla et ses sidrerías sont les plus faciles pour une table en extérieur adaptée à un chien, au cœur de la ville."
+        },
+        {
+          "q": "Mon chien peut-il entrer dans un restaurant à Gijón?",
+          "a": "En général non; les restaurants espagnols gardent les chiens en terrasse pour l'hygiène. Par temps froid ou pluvieux, appelez à l'avance: quelques lieux acceptent un petit chien calme en salle."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Gijón?",
+          "a": "Plus tôt, c'est plus calme et, en été, plus frais pour les coussinets sur la pierre. Les terrasses espagnoles se remplissent tard, une table plus tôt offre plus d'espace."
+        }
+      ],
+      "faqsEs": [
+        {
+          "q": "¿Los restaurantes de Gijón admiten perros?",
+          "a": "En las terrazas normalmente sí: como en toda España, un perro tranquilo con correa es bienvenido al aire libre, sobre todo alrededor de el casco antiguo de Cimadevilla y sus sidrerías. En el interior es mucho menos habitual. Confírmalo al reservar."
+        },
+        {
+          "q": "¿Dónde comer con perro en Gijón?",
+          "a": "Las terrazas alrededor de el casco antiguo de Cimadevilla y sus sidrerías son lo más fácil para una mesa al aire libre que venga bien a un perro, y te sitúan en el corazón de la ciudad."
+        },
+        {
+          "q": "¿Puede entrar mi perro en un restaurante de Gijón?",
+          "a": "Normalmente no; los restaurantes españoles suelen mantener a los perros en la terraza por higiene. Con frío o lluvia, llama antes: algunos sitios admiten un perro pequeño y tranquilo dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Gijón?",
+          "a": "Pronto es más tranquilo y, en verano, más fresco para las almohadillas sobre la piedra. Las terrazas españolas se llenan tarde, una mesa más temprana da más espacio."
+        }
+      ],
+      "faqsPt": [
+        {
+          "q": "Os restaurantes de Gijón aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: como em toda a Espanha, um cão calmo com trela é bem-vindo ao ar livre, sobretudo à volta de o centro histórico de Cimadevilla e as suas sidrerías. No interior é muito menos comum. Confirme ao reservar."
+        },
+        {
+          "q": "Onde comer com cão em Gijón?",
+          "a": "As esplanadas à volta de o centro histórico de Cimadevilla e as suas sidrerías são o mais fácil para uma mesa ao ar livre adequada a um cão, e colocam-no no coração da cidade."
+        },
+        {
+          "q": "O meu cão pode entrar num restaurante em Gijón?",
+          "a": "Normalmente não; os restaurantes espanhóis costumam manter os cães na esplanada por higiene. Com frio ou chuva, ligue antes: alguns locais admitem um cão pequeno e calmo lá dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Gijón?",
+          "a": "Cedo é mais tranquilo e, no verão, mais fresco para as patas na pedra. As esplanadas espanholas enchem tarde, uma mesa mais cedo dá mais espaço."
+        }
+      ]
     },
     "parks": {
       "titleEn": "Best Parks & Green Spaces for Dogs in Gijón",

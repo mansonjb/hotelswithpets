@@ -3,7 +3,7 @@
   "name": "Santander",
   "country": "Spain",
   "flag": "🇪🇸",
-  "lastUpdated": "2026-06-10",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Santander",
@@ -150,19 +150,138 @@
         "O Mercado de la Esperanza (manhãs de terça a sábado) tem bancas de charcutaria e marisco; os cães com trela são tolerados nos corredores exteriores, útil para abastecer um piquenique antes de uma paragem no parque da Magdalena.",
         "As esplanadas à beira-mar ao longo do Paseo Pereda e do Paseo Marítimo são, na sua maioria, acolhedoras para cães fora de época; em julho e agosto, reserve com antecedência e escolha horários ao início da noite para evitar as multidões."
       ],
-      "faqsEn": [],
-      "faqsFr": [],
-      "faqsEs": [],
-      "faqsPt": [],
+      "faqsEn": [
+        {
+          "q": "Are Santander's restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes, as across Spain a calm leashed dog is welcome at an outdoor table, especially around the Sardinero promenade and the old centre. Indoors is far less common. Confirm with the venue when you book."
+        },
+        {
+          "q": "Where is best to eat with a dog in Santander?",
+          "a": "The terraces around the Sardinero promenade and the old centre are the easiest places to find an outdoor table that suits a dog, and they put you in the heart of the city."
+        },
+        {
+          "q": "Can my dog come inside a restaurant in Santander?",
+          "a": "Usually not; Spanish restaurants generally keep dogs on the outdoor terrace for food-hygiene reasons. In cold or wet weather, call ahead, as a few places allow a small, calm dog indoors."
+        },
+        {
+          "q": "Best time to dine with a dog in Santander?",
+          "a": "Earlier is calmer, and in summer cooler for paws on stone. Spanish terraces fill late, so an earlier table gives your dog more space and a quieter setting."
+        }
+      ],
+      "faqsFr": [
+        {
+          "q": "Les restaurants de Santander acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: comme partout en Espagne, un chien calme en laisse est bienvenu en extérieur, surtout autour de la promenade du Sardinero et le vieux centre. En salle, c'est bien plus rare. Confirmez à la réservation."
+        },
+        {
+          "q": "Où manger avec un chien à Santander?",
+          "a": "Les terrasses autour de la promenade du Sardinero et le vieux centre sont les plus faciles pour une table en extérieur adaptée à un chien, au cœur de la ville."
+        },
+        {
+          "q": "Mon chien peut-il entrer dans un restaurant à Santander?",
+          "a": "En général non; les restaurants espagnols gardent les chiens en terrasse pour l'hygiène. Par temps froid ou pluvieux, appelez à l'avance: quelques lieux acceptent un petit chien calme en salle."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Santander?",
+          "a": "Plus tôt, c'est plus calme et, en été, plus frais pour les coussinets sur la pierre. Les terrasses espagnoles se remplissent tard, une table plus tôt offre plus d'espace."
+        }
+      ],
+      "faqsEs": [
+        {
+          "q": "¿Los restaurantes de Santander admiten perros?",
+          "a": "En las terrazas normalmente sí: como en toda España, un perro tranquilo con correa es bienvenido al aire libre, sobre todo alrededor de el paseo del Sardinero y el centro antiguo. En el interior es mucho menos habitual. Confírmalo al reservar."
+        },
+        {
+          "q": "¿Dónde comer con perro en Santander?",
+          "a": "Las terrazas alrededor de el paseo del Sardinero y el centro antiguo son lo más fácil para una mesa al aire libre que venga bien a un perro, y te sitúan en el corazón de la ciudad."
+        },
+        {
+          "q": "¿Puede entrar mi perro en un restaurante de Santander?",
+          "a": "Normalmente no; los restaurantes españoles suelen mantener a los perros en la terraza por higiene. Con frío o lluvia, llama antes: algunos sitios admiten un perro pequeño y tranquilo dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Santander?",
+          "a": "Pronto es más tranquilo y, en verano, más fresco para las almohadillas sobre la piedra. Las terrazas españolas se llenan tarde, una mesa más temprana da más espacio."
+        }
+      ],
+      "faqsPt": [
+        {
+          "q": "Os restaurantes de Santander aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: como em toda a Espanha, um cão calmo com trela é bem-vindo ao ar livre, sobretudo à volta de o passeio do Sardinero e o centro antigo. No interior é muito menos comum. Confirme ao reservar."
+        },
+        {
+          "q": "Onde comer com cão em Santander?",
+          "a": "As esplanadas à volta de o passeio do Sardinero e o centro antigo são o mais fácil para uma mesa ao ar livre adequada a um cão, e colocam-no no coração da cidade."
+        },
+        {
+          "q": "O meu cão pode entrar num restaurante em Santander?",
+          "a": "Normalmente não; os restaurantes espanhóis costumam manter os cães na esplanada por higiene. Com frio ou chuva, ligue antes: alguns locais admitem um cão pequeno e calmo lá dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Santander?",
+          "a": "Cedo é mais tranquilo e, no verão, mais fresco para as patas na pedra. As esplanadas espanholas enchem tarde, uma mesa mais cedo dá mais espaço."
+        }
+      ],
       "titleDe": "Hundefreundliche Restaurants in Santander",
       "titleNl": "Hondvriendelijke restaurants in Santander",
       "titleIt": "Ristoranti pet-friendly a Santander",
       "introDe": "Santander, die 170.000-Einwohner-Hauptstadt Kantabriens an ihrer gleichnamigen Bucht, ist eine der einladendsten Hundestädte an Spaniens Nordküste. Die kantabrische Einstellung zu Hunden ist bekanntermaßen entspannt: Terrassen entlang des Paseo Pereda, Pintxos-Bars in der Casco Antiguo und Fischrestaurants beim Mercado de la Esperanza heißen angeleinte Hunde an den Außentischen routinemäßig willkommen. Die lokale Spezialität Cocido montañés (ein herzhafter Bergeintopf) und Rabas (Tintenfischringe) sind bei jedem Besuch ein Muss.",
       "introNl": "Santander, de hoofdstad van Cantabrië met 170.000 inwoners aan de gelijknamige baai, is een van de meest gastvrije hondensteden aan de noordkust van Spanje. De Cantabrische houding tegenover honden staat bekend als ontspannen: terrassen langs de Paseo Pereda, pintxobars in de Casco Antiguo en visrestaurants bij de Mercado de la Esperanza verwelkomen aangelijnde honden aan de buitentafels vrijwel standaard. De lokale specialiteit cocido montañés (een stevige bergstoofpot) en rabas (inktvisringen) zijn bij elk bezoek een must.",
       "introIt": "Santander, capitale della Cantabria con 170.000 abitanti affacciata sull'omonima baia, è una delle città più accoglienti per i cani sulla costa settentrionale spagnola. L'atteggiamento cantabrico verso i cani è noto per essere rilassato: le terrazze lungo il Paseo Pereda, i bar di pintxos nel Casco Antiguo e i ristoranti di pesce vicino al Mercado de la Esperanza accolgono quasi sempre cani al guinzaglio ai tavoli esterni. La specialità locale cocido montañés (un ricco stufato di montagna) e le rabas (anelli di calamaro) sono un must a ogni visita.",
-      "faqsDe": [],
-      "faqsNl": [],
-      "faqsIt": []
+      "faqsDe": [
+        {
+          "q": "Sind die Restaurants von Santander hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: wie überall in Spanien ist ein ruhiger angeleinter Hund im Freien willkommen, vor allem rund um die Promenade El Sardinero und das alte Zentrum. Im Innenraum deutlich seltener. Bestätige es bei der Reservierung."
+        },
+        {
+          "q": "Wo isst man in Santander am besten mit Hund?",
+          "a": "Die Terrassen rund um die Promenade El Sardinero und das alte Zentrum sind am einfachsten für einen Außentisch mit Hund und setzen dich mitten in die Stadt."
+        },
+        {
+          "q": "Darf mein Hund in Santander mit ins Restaurant?",
+          "a": "Meist nicht; spanische Restaurants halten Hunde aus Hygienegründen auf der Terrasse. Bei Kälte oder Regen ruf vorher an: einige Orte lassen einen kleinen ruhigen Hund hinein."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Santander?",
+          "a": "Früher ist ruhiger und im Sommer kühler für die Pfoten auf dem Stein. Spanische Terrassen füllen sich spät, ein früherer Tisch gibt mehr Platz."
+        }
+      ],
+      "faqsNl": [
+        {
+          "q": "Zijn de restaurants van Santander hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: zoals overal in Spanje is een rustige aangelijnde hond buiten welkom, vooral rond de Sardinero-boulevard en het oude centrum. Binnen veel minder gebruikelijk. Bevestig het bij het reserveren."
+        },
+        {
+          "q": "Waar kun je het best met een hond eten in Santander?",
+          "a": "De terrassen rond de Sardinero-boulevard en het oude centrum zijn het makkelijkst voor een buitentafel met hond, en zetten je midden in de stad."
+        },
+        {
+          "q": "Mag mijn hond binnen in een restaurant in Santander?",
+          "a": "Meestal niet; Spaanse restaurants houden honden om hygiëne buiten op het terras. Bij kou of regen bel vooraf: enkele plekken laten een kleine, rustige hond binnen."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Santander?",
+          "a": "Vroeger is rustiger en in de zomer koeler voor de pootjes op steen. Spaanse terrassen lopen laat vol, een vroegere tafel geeft meer ruimte."
+        }
+      ],
+      "faqsIt": [
+        {
+          "q": "I ristoranti di Santander accettano i cani?",
+          "a": "In terrazza di solito sì: come in tutta la Spagna, un cane tranquillo al guinzaglio è benvenuto all'aperto, soprattutto intorno a il lungomare del Sardinero e il centro vecchio. All'interno molto meno comune. Conferma al momento della prenotazione."
+        },
+        {
+          "q": "Dove mangiare con un cane a Santander?",
+          "a": "Le terrazze intorno a il lungomare del Sardinero e il centro vecchio sono le più facili per un tavolo all'aperto con un cane, e ti mettono nel cuore della città."
+        },
+        {
+          "q": "Il mio cane può entrare in un ristorante a Santander?",
+          "a": "Di solito no; i ristoranti spagnoli tengono i cani in terrazza per igiene. Col freddo o la pioggia telefona prima: alcuni locali ammettono un cane piccolo e tranquillo dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Santander?",
+          "a": "Prima è più tranquillo e, d'estate, più fresco per le zampe sulla pietra. Le terrazze spagnole si riempiono tardi, un tavolo più presto dà più spazio."
+        }
+      ]
     },
     "parks": {
       "titleEn": "Dog-Friendly Parks in Santander",

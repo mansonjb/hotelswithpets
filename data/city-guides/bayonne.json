@@ -3,7 +3,7 @@
   "name": "Bayonne",
   "country": "France",
   "flag": "🇫🇷",
-  "lastUpdated": "2026-06-01",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Bayonne",
@@ -469,9 +469,132 @@
       "introDe": "Bayonne selbst liegt 5 km landeinwärts an der Adour-Mündung, sodass der nächste Sandstrand in der Nachbargemeinde Anglet liegt. Die baskische Küste verhängt ein striktes Sommerverbot für Hunde vom 15. Juni bis 15. September an allen überwachten Stränden; Bayonner Hundebesitzer fahren dann südlich der Bidassoa zum Plage des Deux Jumeaux in Hendaye, oder warten die Rückkehr im Herbst ab, wenn der gesamte 4 km lange Sandstrand von Anglet wieder für angeleinte Hunde öffnet.",
       "introNl": "Bayonne zelf ligt 5 km landinwaarts bij de monding van de Adour, dus het dichtstbijzijnde zandstrand ligt in de buurgemeente Anglet. De Baskische kust kent een strikt zomerverbod voor honden van 15 juni tot 15 september op alle bewaakte stranden; hondenbaasjes uit Bayonne rijden dan naar het zuiden van de Bidassoa naar de Plage des Deux Jumeaux in Hendaye, of wachten tot de herfst, wanneer het volledige 4 km lange zandstrand van Anglet weer opengaat voor aangelijnde honden.",
       "introIt": "Bayonne stessa si trova a 5 km nell'entroterra rispetto alla foce dell'Adour, quindi la spiaggia di sabbia più vicina è nel comune confinante di Anglet. La costa basca applica un divieto estivo rigido per i cani dal 15 giugno al 15 settembre su tutte le spiagge sorvegliate; chi ha un cane a Bayonne allora va a sud della Bidasoa, alla Plage des Deux Jumeaux a Hendaye, oppure aspetta l'autunno, quando l'intera spiaggia di 4 km di Anglet riapre ai cani al guinzaglio.",
-      "faqsDe": [],
-      "faqsNl": [],
-      "faqsIt": []
+      "faqsDe": [
+        {
+          "q": "Darf ich meinen Hund in Bayonne an den Strand mitnehmen?",
+          "a": "Bayonnes Strände sind die von Anglet nebenan, die Chambre d’Amour und Cavaliers, am offenen Atlantik. An der französischen Atlantikküste verbieten die meisten Stadtstrände Hunde in der Sommersaison per Verfügung: ein Hund ist außerhalb der Saison oder an ruhigeren, unbewachten Abschnitten viel einfacher. Lies das arrêté-Schild."
+        },
+        {
+          "q": "Braucht mein Hund in Bayonne einen Maulkorb?",
+          "a": "Nur Hunde der Kategorie 1 und 2 (die französische Liste der Angriffs- und Wachhunde) müssen in der Öffentlichkeit Maulkorb und Leine tragen, nicht jeder große Hund. Ist dein Hund nicht in diesen Kategorien, ist kein Maulkorb nötig, eine Leine am Strand aber schon."
+        },
+        {
+          "q": "Wann sind Hunde an den Stränden verboten?",
+          "a": "Meist während der offiziellen Badesaison, etwa Mitte Juni bis Mitte September, per Verfügung. Daten und Ausnahmen variieren je Strand, prüfe das arrêté oder die mairie vorab."
+        },
+        {
+          "q": "Tipps für einen Strandtag mit Hund in Bayonne?",
+          "a": "Komm früh oder spät gegen Hitze und Menge, bring Wasser und Schatten, halte den Hund an der Leine und abseits markierter Badezonen, und achte auf die starke atlantische Strömung: halte den Hund aus den Wellen."
+        }
+      ],
+      "faqsNl": [
+        {
+          "q": "Mag ik mijn hond mee naar het strand in Bayonne?",
+          "a": "De stranden van Bayonne zijn die van Anglet ernaast, de Chambre d’Amour en Cavaliers, aan de open Atlantische Oceaan. Aan de Franse Atlantische kust verbieden de meeste stadsstranden honden in het zomerseizoen bij gemeentelijk besluit: een hond is veel makkelijker buiten het seizoen of op de rustigere, onbewaakte stukken. Lees het arrêté-bord."
+        },
+        {
+          "q": "Heeft mijn hond een muilkorf nodig in Bayonne?",
+          "a": "Alleen honden van categorie 1 en 2 (de Franse lijst van aanvals- en waakhonden) moeten in het openbaar een muilkorf en lijn dragen, niet elke grote hond. Zit je hond niet in die categorieën, dan is een muilkorf niet verplicht, een lijn op het strand wel."
+        },
+        {
+          "q": "Wanneer zijn honden verboden op de stranden?",
+          "a": "Meestal tijdens het officiële badseizoen, ongeveer half juni tot half september, bij gemeentelijk besluit. Data en uitzonderingen verschillen per strand, controleer het arrêté of de mairie vooraf."
+        },
+        {
+          "q": "Tips voor een stranddag met een hond in Bayonne?",
+          "a": "Kom vroeg of laat tegen de hitte en drukte, neem water en schaduw mee, houd de hond aangelijnd en weg van gemarkeerde badzones, en let op de sterke Atlantische stroming: houd een hond uit de branding."
+        }
+      ],
+      "faqsIt": [
+        {
+          "q": "Posso portare il mio cane in spiaggia a Bayonne?",
+          "a": "Le spiagge di Bayonne sono quelle di Anglet accanto, la Chambre d’Amour e Cavaliers, sull’Atlantico aperto. Sulla costa atlantica francese la maggior parte delle spiagge cittadine vieta i cani nella stagione estiva per ordinanza: un cane è molto più facile fuori stagione o nei tratti più tranquilli non sorvegliati. Leggi il cartello arrêté."
+        },
+        {
+          "q": "Il mio cane ha bisogno della museruola a Bayonne?",
+          "a": "Solo i cani di categoria 1 e 2 (la lista francese di razze da attacco e guardia) devono portare museruola e guinzaglio in pubblico, non ogni cane grande. Se il tuo cane non è in quelle categorie, la museruola non è richiesta, ma il guinzaglio in spiaggia sì."
+        },
+        {
+          "q": "Quando sono vietati i cani in spiaggia?",
+          "a": "Di solito durante la stagione balneare ufficiale, all'incirca da metà giugno a metà settembre, per ordinanza. Date ed eccezioni variano per spiaggia, controlla l'arrêté o la mairie prima di andare."
+        },
+        {
+          "q": "Consigli per una giornata in spiaggia con un cane a Bayonne?",
+          "a": "Vai presto o tardi contro caldo e folla, porta acqua e ombra, tieni il cane al guinzaglio e lontano dalle zone balneari segnalate, e attenzione alle forti correnti atlantiche: tieni il cane fuori dalle onde."
+        }
+      ],
+      "faqsEn": [
+        {
+          "q": "Can I take my dog to the beach in Bayonne?",
+          "a": "Bayonne’s beaches are the Anglet strands next door, the Chambre d’Amour and Cavaliers, on the open Atlantic. On the French Atlantic coast most town beaches ban dogs during the summer season by municipal order, so a dog is far easier out of season or on the quieter, unsupervised stretches. Read the beach's arrêté sign."
+        },
+        {
+          "q": "Does my dog need a muzzle in Bayonne?",
+          "a": "Only category 1 and 2 dogs (the French list of attack and guard breeds) must be muzzled and leashed in public, not every large dog. If your dog is not in those categories a muzzle is not required, though a leash is expected on the beach."
+        },
+        {
+          "q": "When are dogs banned from the beaches?",
+          "a": "Typically during the official bathing season, roughly mid-June to mid-September, set by municipal order. Dates and exceptions vary by beach, so check the posted arrêté or the mairie before you go."
+        },
+        {
+          "q": "Any tips for a dog beach day in Bayonne?",
+          "a": "Come early or late to dodge the heat and crowds, bring water and shade, keep your dog leashed and off the marked bathing zones, and mind the strong Atlantic currents, keep a dog out of the surf."
+        }
+      ],
+      "faqsFr": [
+        {
+          "q": "Puis-je emmener mon chien à la plage à Bayonne?",
+          "a": "Les plages de Bayonne sont celles d’Anglet juste à côté, la Chambre d’Amour et les Cavaliers, sur l’Atlantique ouvert. Sur la côte atlantique, la plupart des plages de ville interdisent les chiens en saison estivale par arrêté municipal: un chien est bien plus simple hors saison ou sur les portions plus calmes non surveillées. Lisez l'arrêté affiché."
+        },
+        {
+          "q": "Mon chien a-t-il besoin d'une muselière à Bayonne?",
+          "a": "Seuls les chiens de 1re et 2e catégorie (liste française des chiens d'attaque et de garde) doivent être muselés et tenus en laisse en public, pas tous les grands chiens. Si votre chien n'est pas dans ces catégories, la muselière n'est pas exigée, mais la laisse est attendue sur la plage."
+        },
+        {
+          "q": "Quand les chiens sont-ils interdits des plages?",
+          "a": "En général pendant la saison balnéaire officielle, environ de mi-juin à mi-septembre, fixée par arrêté municipal. Les dates et exceptions varient selon la plage, vérifiez l'arrêté affiché ou la mairie avant d'y aller."
+        },
+        {
+          "q": "Des conseils pour une journée plage avec un chien à Bayonne?",
+          "a": "Venez tôt ou tard pour éviter la chaleur et la foule, emportez eau et ombre, gardez le chien en laisse et hors des zones de baignade balisées, et attention aux forts courants atlantiques: gardez le chien hors des vagues."
+        }
+      ],
+      "faqsEs": [
+        {
+          "q": "¿Puedo llevar a mi perro a la playa en Bayonne?",
+          "a": "Las playas de Bayona son las de Anglet al lado, la Chambre d’Amour y Cavaliers, en el Atlántico abierto. En la costa atlántica francesa, la mayoría de las playas urbanas prohíben los perros en temporada de verano por orden municipal: un perro es mucho más fácil fuera de temporada o en los tramos más tranquilos sin vigilancia. Lee el cartel del arrêté."
+        },
+        {
+          "q": "¿Mi perro necesita bozal en Bayonne?",
+          "a": "Solo los perros de 1ª y 2ª categoría (la lista francesa de razas de ataque y guarda) deben llevar bozal y correa en público, no todos los perros grandes. Si tu perro no está en esas categorías, no se exige bozal, aunque sí correa en la playa."
+        },
+        {
+          "q": "¿Cuándo se prohíben los perros en las playas?",
+          "a": "Normalmente durante la temporada de baño oficial, más o menos de mediados de junio a mediados de septiembre, por orden municipal. Fechas y excepciones varían por playa, consulta el arrêté o la mairie antes de ir."
+        },
+        {
+          "q": "¿Algún consejo para un día de playa con perro en Bayonne?",
+          "a": "Ve pronto o tarde para evitar el calor y la gente, lleva agua y sombra, mantén al perro con correa y fuera de las zonas de baño señalizadas, y cuidado con las fuertes corrientes atlánticas: mantén al perro fuera de las olas."
+        }
+      ],
+      "faqsPt": [
+        {
+          "q": "Posso levar o meu cão à praia em Bayonne?",
+          "a": "As praias de Bayonne são as de Anglet ao lado, a Chambre d’Amour e Cavaliers, no Atlântico aberto. Na costa atlântica francesa, a maioria das praias urbanas proíbe os cães na época de verão por despacho municipal: um cão é muito mais fácil fora de época ou nos troços mais tranquilos sem vigilância. Leia o aviso do arrêté."
+        },
+        {
+          "q": "O meu cão precisa de açaime em Bayonne?",
+          "a": "Só os cães de 1ª e 2ª categoria (a lista francesa de raças de ataque e guarda) têm de usar açaime e trela em público, não todos os cães grandes. Se o seu cão não está nessas categorias, o açaime não é exigido, embora a trela seja esperada na praia."
+        },
+        {
+          "q": "Quando são proibidos os cães nas praias?",
+          "a": "Normalmente durante a época balnear oficial, sensivelmente de meados de junho a meados de setembro, por despacho municipal. Datas e exceções variam por praia, consulte o arrêté ou a mairie antes de ir."
+        },
+        {
+          "q": "Alguma dica para um dia de praia com cão em Bayonne?",
+          "a": "Vá cedo ou tarde para evitar o calor e a multidão, leve água e sombra, mantenha o cão com trela e fora das zonas de banho sinalizadas, e cuidado com as fortes correntes atlânticas: mantenha o cão fora das ondas."
+        }
+      ]
     },
     "vets": {
       "titleEn": "Pet-Friendly Vets in Bayonne",

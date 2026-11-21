@@ -3,7 +3,7 @@
   "name": "Oviedo",
   "country": "Spain",
   "flag": "🇪🇸",
-  "lastUpdated": "2026-06-19",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Oviedo",
@@ -150,19 +150,138 @@
         "O Mercado del Fontán (de manhã) vende charcutaria, queijos e produtos asturianos; os cães com trela são tolerados nos corredores exteriores, ideal para abastecer um piquenique antes de uma paragem no Campo de San Francisco.",
         "As porções asturianas são muito grandes, sobretudo o cachopo e a fabada; partilhar os pratos deixa espaço para um almoço descontraído na esplanada com o cão aos seus pés."
       ],
-      "faqsEn": [],
-      "faqsFr": [],
-      "faqsEs": [],
-      "faqsPt": [],
+      "faqsEn": [
+        {
+          "q": "Are Oviedo's cider houses dog-friendly?",
+          "a": "On their outdoor terraces usually yes: the sidrerías of Calle Gascona and the old town generally welcome a calm leashed dog at an outdoor table, which suits the lively, casual cider-pouring scene. Indoors is less common, so confirm."
+        },
+        {
+          "q": "Where is best to eat with a dog in Oviedo?",
+          "a": "Calle Gascona, the famous cider street, and the terraces around the old town and the cathedral are the easiest spots for an outdoor table with a dog, and they are the heart of Oviedo's food scene."
+        },
+        {
+          "q": "Can my dog come inside a sidrería in Oviedo?",
+          "a": "Usually not; like Spanish restaurants generally, dogs are kept to the terrace for hygiene. In Asturias' wet, cool weather a few places may allow a small calm dog inside, so call ahead."
+        },
+        {
+          "q": "Any tips for cider houses with a dog?",
+          "a": "Cider pouring (escanciado) and busy terraces mean movement and noise, so keep your dog leashed and settled beside you, away from the pourers. An earlier, quieter table is kinder to a nervous dog."
+        }
+      ],
+      "faqsFr": [
+        {
+          "q": "Les sidrerías d'Oviedo acceptent-elles les chiens?",
+          "a": "En terrasse, le plus souvent oui: les sidrerías de la Calle Gascona et de la vieille ville accueillent en général un chien calme en laisse en extérieur, ce qui va bien à l'ambiance animée du cidre. En salle, c'est moins courant, confirmez."
+        },
+        {
+          "q": "Où manger avec un chien à Oviedo?",
+          "a": "La Calle Gascona, la célèbre rue du cidre, et les terrasses autour de la vieille ville et de la cathédrale sont les plus faciles pour une table en extérieur avec un chien, au cœur de la scène gastronomique d'Oviedo."
+        },
+        {
+          "q": "Mon chien peut-il entrer dans une sidrería à Oviedo?",
+          "a": "En général non; comme dans les restaurants espagnols, les chiens restent en terrasse pour l'hygiène. Par le temps humide et frais des Asturies, quelques lieux acceptent un petit chien calme en salle, appelez à l'avance."
+        },
+        {
+          "q": "Des conseils pour les sidrerías avec un chien?",
+          "a": "Le versage du cidre (escanciado) et les terrasses animées signifient mouvement et bruit: gardez le chien en laisse et installé près de vous, loin des serveurs. Une table plus tôt et plus calme convient mieux à un chien craintif."
+        }
+      ],
+      "faqsEs": [
+        {
+          "q": "¿Las sidrerías de Oviedo admiten perros?",
+          "a": "En la terraza normalmente sí: las sidrerías de la calle Gascona y del casco antiguo suelen admitir un perro tranquilo con correa al aire libre, lo que encaja con el ambiente animado del escanciado. En el interior es menos habitual, confírmalo."
+        },
+        {
+          "q": "¿Dónde comer con perro en Oviedo?",
+          "a": "La calle Gascona, la famosa calle de la sidra, y las terrazas del casco antiguo y la catedral son lo más fácil para una mesa al aire libre con perro, y son el corazón de la escena gastronómica de Oviedo."
+        },
+        {
+          "q": "¿Puede entrar mi perro en una sidrería de Oviedo?",
+          "a": "Normalmente no; como en los restaurantes españoles, los perros se quedan en la terraza por higiene. Con el clima húmedo y fresco de Asturias, algunos sitios admiten un perro pequeño y tranquilo dentro, así que llama antes."
+        },
+        {
+          "q": "¿Algún consejo para las sidrerías con perro?",
+          "a": "El escanciado y las terrazas concurridas implican movimiento y ruido: mantén al perro con correa y junto a ti, lejos de los camareros. Una mesa más temprana y tranquila es más amable con un perro nervioso."
+        }
+      ],
+      "faqsPt": [
+        {
+          "q": "As sidrerías de Oviedo aceitam cães?",
+          "a": "Na esplanada normalmente sim: as sidrerías da rua Gascona e do centro histórico costumam aceitar um cão calmo com trela ao ar livre, o que combina com o ambiente animado da sidra. No interior é menos comum, confirme."
+        },
+        {
+          "q": "Onde comer com cão em Oviedo?",
+          "a": "A rua Gascona, a famosa rua da sidra, e as esplanadas do centro histórico e da catedral são o mais fácil para uma mesa ao ar livre com cão, e são o coração da cena gastronómica de Oviedo."
+        },
+        {
+          "q": "O meu cão pode entrar numa sidrería em Oviedo?",
+          "a": "Normalmente não; como nos restaurantes espanhóis, os cães ficam na esplanada por higiene. Com o clima húmido e fresco das Astúrias, alguns locais aceitam um cão pequeno e calmo lá dentro, por isso ligue antes."
+        },
+        {
+          "q": "Alguma dica para as sidrerías com cão?",
+          "a": "O escanciado e as esplanadas movimentadas significam movimento e ruído: mantenha o cão com trela e junto de si, longe dos empregados. Uma mesa mais cedo e tranquila é mais amável para um cão nervoso."
+        }
+      ],
       "titleDe": "Hundefreundliche Restaurants in Oviedo",
       "titleNl": "Hondvriendelijke restaurants in Oviedo",
       "titleIt": "Ristoranti pet-friendly a Oviedo",
       "introDe": "Oviedo, die 220.000-Einwohner-Hauptstadt Asturiens im grünen Norden Spaniens, ist geprägt von der geselligen Cidre-Kultur der Calle Gascona, dem `Bulevar de la Sidra`, wo Kellner sidra natural escanciada aus großer Höhe in Gläser gießen, auf Terrassen, die angeleinte Hunde regelmäßig willkommen heißen. Die Casco Antiguo rund um die Plaza del Fontán und den Mercado del Fontán ist kompakt, autofrei und mit Hund leicht zu erkunden, und die asturische Küche (fabada asturiana, cachopo, queso Cabrales) ist wie geschaffen für lange gemeinsame Mittagessen an Tischen im Freien.",
       "introNl": "Oviedo, de hoofdstad van Asturië met 220.000 inwoners in het groene noorden van Spanje, wordt gekenmerkt door de gezellige cidrecultuur van de Calle Gascona, de `Bulevar de la Sidra`, waar obers sidra natural escanciada van grote hoogte in glazen schenken, op terrassen die aangelijnde honden geregeld verwelkomen. De Casco Antiguo rond de Plaza del Fontán en de Mercado del Fontán is compact, autovrij en met hond makkelijk te verkennen, en de Asturische keuken (fabada asturiana, cachopo, queso Cabrales) is als geschapen voor lange, gedeelde lunches aan tafels buiten.",
       "introIt": "Oviedo, capitale delle Asturie con 220.000 abitanti nel verde nord della Spagna, si distingue per l'accogliente cultura del sidro della Calle Gascona, il `Bulevar de la Sidra`, dove i camerieri versano il sidra natural escanciada da grande altezza nei bicchieri, su terrazze che accolgono regolarmente cani al guinzaglio. Il Casco Antiguo intorno a Plaza del Fontán e al Mercado del Fontán è compatto, senza auto e facile da esplorare con un cane, e la cucina asturiana (fabada asturiana, cachopo, formaggio Cabrales) sembra fatta apposta per lunghi pranzi condivisi ai tavoli all'aperto.",
-      "faqsDe": [],
-      "faqsNl": [],
-      "faqsIt": []
+      "faqsDe": [
+        {
+          "q": "Sind Oviedos Cidre-Häuser hundefreundlich?",
+          "a": "Auf ihren Außenterrassen meist ja: die Sidrerías der Calle Gascona und der Altstadt lassen in der Regel einen ruhigen angeleinten Hund im Freien zu, was zur lebhaften Cidre-Szene passt. Im Innenraum seltener, also bestätigen."
+        },
+        {
+          "q": "Wo isst man in Oviedo am besten mit Hund?",
+          "a": "Die Calle Gascona, die berühmte Cidre-Straße, und die Terrassen rund um Altstadt und Kathedrale sind am einfachsten für einen Außentisch mit Hund und bilden das Herz der Food-Szene von Oviedo."
+        },
+        {
+          "q": "Darf mein Hund in eine Sidrería in Oviedo?",
+          "a": "Meist nicht; wie in spanischen Restaurants bleiben Hunde aus Hygienegründen auf der Terrasse. Beim feuchten, kühlen Wetter Asturiens lassen einige Orte einen kleinen ruhigen Hund hinein, ruf also vorher an."
+        },
+        {
+          "q": "Tipps für Cidre-Häuser mit Hund?",
+          "a": "Das Cidre-Einschenken (escanciado) und die vollen Terrassen bringen Bewegung und Lärm: halte den Hund angeleint und bei dir, abseits der Kellner. Ein früherer, ruhigerer Tisch ist netter zu einem nervösen Hund."
+        }
+      ],
+      "faqsNl": [
+        {
+          "q": "Zijn de cederhuizen van Oviedo hondvriendelijk?",
+          "a": "Op hun buitenterrassen meestal wel: de sidrerías van de Calle Gascona en de oude stad laten doorgaans een rustige aangelijnde hond buiten toe, wat past bij de levendige cidersfeer. Binnen minder gebruikelijk, dus bevestig."
+        },
+        {
+          "q": "Waar kun je het best met een hond eten in Oviedo?",
+          "a": "De Calle Gascona, de beroemde ciderstraat, en de terrassen rond de oude stad en de kathedraal zijn het makkelijkst voor een buitentafel met hond, en vormen het hart van de eetscene van Oviedo."
+        },
+        {
+          "q": "Mag mijn hond binnen in een sidrería in Oviedo?",
+          "a": "Meestal niet; zoals in Spaanse restaurants blijven honden om hygiëne op het terras. Bij het natte, koele weer van Asturië laten enkele plekken een kleine rustige hond binnen, dus bel vooraf."
+        },
+        {
+          "q": "Tips voor cederhuizen met een hond?",
+          "a": "Het ciderschenken (escanciado) en drukke terrassen betekenen beweging en lawaai: houd de hond aangelijnd en bij je, weg van de obers. Een vroegere, rustiger tafel is vriendelijker voor een nerveuze hond."
+        }
+      ],
+      "faqsIt": [
+        {
+          "q": "Le sidrerie di Oviedo accettano i cani?",
+          "a": "Sulle loro terrazze di solito sì: le sidrerías di Calle Gascona e del centro storico ammettono in genere un cane tranquillo al guinzaglio all'aperto, cosa che si adatta alla vivace scena del sidro. All'interno meno comune, quindi conferma."
+        },
+        {
+          "q": "Dove mangiare con un cane a Oviedo?",
+          "a": "Calle Gascona, la famosa via del sidro, e le terrazze attorno al centro storico e alla cattedrale sono le più facili per un tavolo all'aperto con un cane, e sono il cuore della scena gastronomica di Oviedo."
+        },
+        {
+          "q": "Il mio cane può entrare in una sidrería a Oviedo?",
+          "a": "Di solito no; come nei ristoranti spagnoli, i cani restano in terrazza per igiene. Con il clima umido e fresco delle Asturie alcuni locali ammettono un cane piccolo e tranquillo dentro, quindi telefona prima."
+        },
+        {
+          "q": "Consigli per le sidrerie con un cane?",
+          "a": "Lo scanciado e le terrazze affollate portano movimento e rumore: tieni il cane al guinzaglio e vicino a te, lontano dai camerieri. Un tavolo più presto e tranquillo è più gentile verso un cane nervoso."
+        }
+      ]
     },
     "parks": {
       "titleEn": "Dog-Friendly Parks in Oviedo",

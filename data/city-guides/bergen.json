@@ -3,7 +3,7 @@
   "name": "Bergen",
   "country": "Norway",
   "flag": "🇳🇴",
-  "lastUpdated": "2026-04-27",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Dog-Friendly Restaurants in Bergen",
@@ -107,44 +107,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Are dogs allowed in Bergen restaurants?",
-          "a": "There is no Norwegian law banning or allowing dogs, every restaurant decides individually. Bergen is one of the most dog-tolerant cities in the country; most independent cafés and pubs welcome dogs, especially outside."
+          "q": "Are Bergen's restaurants dog-friendly?",
+          "a": "Many cafés and more relaxed restaurants welcome a calm, leashed dog, and some allow dogs indoors given Bergen's wet, cool climate, which is less common further south. Fine-dining rooms are the exception. Always ask when you book or arrive."
         },
         {
-          "q": "Do Bergen cafés provide water bowls?",
-          "a": "Most do, especially in the touristy Bryggen and Marken areas. Ask for “vann til hunden” (water for the dog), never refused."
+          "q": "Can my dog come inside a restaurant in Bergen?",
+          "a": "Often yes, more so than in southern Europe: with Bergen's rain and cold, cafés and casual spots frequently allow a well-behaved dog indoors at the owner's discretion. Confirm first, as it is a choice each venue makes, not a right."
         },
         {
-          "q": "Can I take my dog inside a restaurant in winter?",
-          "a": "Many places allow it, especially in the off-peak hours (lunch, late evenings). Bergen winters are wet and cold, ask politely; locals understand."
+          "q": "Where is easiest to eat out with a dog in Bergen?",
+          "a": "Around Bryggen and the harbour, and the cafés near Torgallmenningen, where casual, dog-tolerant places cluster. On a dry day the outdoor tables are easy; on a wet one, look for a café that takes dogs inside."
+        },
+        {
+          "q": "Any etiquette for dining with a dog in Bergen?",
+          "a": "Keep your dog leashed and tucked beside your table out of walkways, bring a mat so it settles, and carry water. Norwegians are generally relaxed about dogs, but a quiet, tidy dog is what keeps venues welcoming."
         }
       ],
       "faqsFr": [
         {
-          "q": "Les chiens sont-ils autorisés dans les restaurants de Bergen ?",
-          "a": "Aucune loi norvégienne ne l’interdit ou ne l’autorise, chaque restaurant décide. Bergen est l’une des villes les plus tolérantes du pays ; la plupart des cafés indépendants et des pubs accueillent les chiens, surtout en extérieur."
+          "q": "Les restaurants de Bergen acceptent-ils les chiens?",
+          "a": "Beaucoup de cafés et de restaurants décontractés accueillent un chien calme en laisse, et certains l'admettent en salle vu le climat humide et frais de Bergen, ce qui est moins courant plus au sud. Les tables gastronomiques font exception. Demandez toujours à la réservation ou à l'arrivée."
         },
         {
-          "q": "Les cafés de Bergen fournissent-ils des gamelles d’eau ?",
-          "a": "La plupart oui, surtout dans les zones touristiques Bryggen et Marken. Demandez « vann til hunden » (eau pour le chien), jamais refusé."
+          "q": "Mon chien peut-il entrer dans un restaurant à Bergen?",
+          "a": "Souvent oui, plus qu'en Europe du Sud: avec la pluie et le froid de Bergen, les cafés et adresses décontractées acceptent fréquemment un chien bien élevé en salle, au gré du gérant. Confirmez d'abord, c'est un choix de chaque établissement."
         },
         {
-          "q": "Puis-je emmener mon chien à l’intérieur d’un restaurant en hiver ?",
-          "a": "Beaucoup d’endroits acceptent, surtout en heures creuses (déjeuner, fin de soirée). Les hivers bergenois sont humides et froids, demandez poliment ; les locaux comprennent."
+          "q": "Où est-il le plus simple de manger avec un chien à Bergen?",
+          "a": "Autour de Bryggen et du port, et dans les cafés près de Torgallmenningen, où se concentrent les adresses décontractées tolérant les chiens. Par temps sec, les terrasses sont faciles; par temps de pluie, cherchez un café qui accepte les chiens en salle."
+        },
+        {
+          "q": "Des règles de savoir-vivre pour dîner avec un chien à Bergen?",
+          "a": "Gardez le chien en laisse et contre votre table hors des passages, apportez un tapis pour qu'il s'installe, et de l'eau. Les Norvégiens sont plutôt détendus avec les chiens, mais un chien calme et propre est ce qui garde les lieux accueillants."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Se admiten perros en los restaurantes de Bergen?",
-          "a": "No hay ley noruega que lo prohiba ni lo permita, cada restaurante decide. Bergen es una de las ciudades más tolerantes del país; la mayoría de los cafés independientes y pubs admite perros, sobre todo fuera."
+          "q": "¿Los restaurantes de Bergen admiten perros?",
+          "a": "Muchas cafeterías y restaurantes informales admiten un perro tranquilo con correa, y algunos lo permiten en el interior por el clima húmedo y fresco de Bergen, algo menos habitual más al sur. Las salas de alta cocina son la excepción. Pregunta siempre al reservar o llegar."
         },
         {
-          "q": "¿Ofrecen bol de agua los cafés de Bergen?",
-          "a": "La mayoría sí, sobre todo en las zonas turísticas Bryggen y Marken. Pide «vann til hunden» (agua para el perro), nunca lo niegan."
+          "q": "¿Puede entrar mi perro en un restaurante de Bergen?",
+          "a": "A menudo sí, más que en el sur de Europa: con la lluvia y el frío de Bergen, las cafeterías y locales informales suelen admitir un perro educado en el interior, a criterio del dueño. Confírmalo antes, es una decisión de cada local."
         },
         {
-          "q": "¿Puedo llevar mi perro dentro de un restaurante en invierno?",
-          "a": "Muchos lugares lo admiten, especialmente en horas valle (almuerzo, noches tardías). Los inviernos bergeses son húmedos y fríos, pregunta cortésmente; los locales comprenden."
+          "q": "¿Dónde es más fácil comer con perro en Bergen?",
+          "a": "En torno a Bryggen y el puerto, y en las cafeterías cerca de Torgallmenningen, donde se concentran los locales informales que toleran perros. En día seco, las terrazas son fáciles; en día de lluvia, busca una cafetería que admita perros dentro."
+        },
+        {
+          "q": "¿Alguna etiqueta para comer con perro en Bergen?",
+          "a": "Mantén al perro con correa y junto a tu mesa fuera de los pasos, lleva una manta para que se acomode y agua. Los noruegos suelen ser relajados con los perros, pero un perro tranquilo y limpio es lo que mantiene a los locales acogedores."
         }
       ],
       "titlePt": "Restaurantes que aceitam cães em Bergen",
@@ -156,16 +168,20 @@
       ],
       "faqsPt": [
         {
-          "q": "Os cães são permitidos nos restaurantes de Bergen?",
-          "a": "Não há lei norueguesa que proíba ou autorize cães, cada restaurante decide individualmente. Bergen é uma das cidades mais tolerantes a cães do país; a maioria dos cafés e pubs independentes acolhe cães, sobretudo lá fora."
+          "q": "Os restaurantes de Bergen aceitam cães?",
+          "a": "Muitos cafés e restaurantes informais aceitam um cão calmo com trela, e alguns permitem-no no interior devido ao clima húmido e fresco de Bergen, algo menos comum mais a sul. As salas de alta cozinha são a exceção. Pergunte sempre ao reservar ou chegar."
         },
         {
-          "q": "Os cafés de Bergen fornecem taças de água?",
-          "a": "A maioria fornece, sobretudo nas zonas turísticas de Bryggen e Marken. Peça 'vann til hunden' (água para o cão), nunca é recusado."
+          "q": "O meu cão pode entrar num restaurante em Bergen?",
+          "a": "Muitas vezes sim, mais do que no sul da Europa: com a chuva e o frio de Bergen, os cafés e espaços informais aceitam frequentemente um cão educado no interior, ao critério do dono. Confirme antes, é uma decisão de cada espaço."
         },
         {
-          "q": "Posso levar o meu cão para dentro de um restaurante no inverno?",
-          "a": "Muitos sítios aceitam-no, sobretudo nas horas de menor afluência (almoço, fim de noite). Os invernos de Bergen são húmidos e frios, pergunte com educação; os locais compreendem."
+          "q": "Onde é mais fácil comer com cão em Bergen?",
+          "a": "À volta de Bryggen e do porto, e nos cafés perto de Torgallmenningen, onde se concentram os espaços informais que toleram cães. Em dia seco, as esplanadas são fáceis; em dia de chuva, procure um café que aceite cães lá dentro."
+        },
+        {
+          "q": "Alguma etiqueta para comer com cão em Bergen?",
+          "a": "Mantenha o cão com trela e junto à sua mesa fora das passagens, leve uma manta para ele se acomodar e água. Os noruegueses costumam ser descontraídos com cães, mas um cão calmo e limpo é o que mantém os espaços acolhedores."
         }
       ],
       "titleDe": "Hundefreundliche Restaurants in Bergen",
@@ -176,44 +192,56 @@
       "introIt": "Bergen ha la cultura dei caffè più rilassata della Norvegia nei confronti dei cani. I locali sul porto di Bryggen, i caffè nel vicolo Skostredet e il quartiere di Sandviken accolgono tutti cani al guinzaglio sulle loro terrazze esterne, e molti caffè anche all'interno, soprattutto nei mesi freddi quando stare fuori non è praticabile.",
       "faqsDe": [
         {
-          "q": "Sind Hunde in Restaurants in Bergen erlaubt?",
-          "a": "Es gibt kein norwegisches Gesetz, das Hunde verbietet oder erlaubt, jedes Restaurant entscheidet selbst. Bergen ist eine der haustiertolerantesten Städte des Landes; die meisten unabhängigen Cafés und Pubs heißen Hunde willkommen, besonders draußen."
+          "q": "Sind Bergens Restaurants hundefreundlich?",
+          "a": "Viele Cafés und entspannte Restaurants heißen einen ruhigen, angeleinten Hund willkommen, und manche erlauben ihn wegen Bergens feuchtem, kühlem Klima auch im Innenraum, was weiter südlich seltener ist. Gehobene Restaurants sind die Ausnahme. Frag immer beim Reservieren oder Ankommen."
         },
         {
-          "q": "Stellen Cafés in Bergen Wassernäpfe bereit?",
-          "a": "Die meisten schon, besonders in den touristischen Vierteln Bryggen und Marken. Fragen Sie nach „vann til hunden\" (Wasser für den Hund), wird nie abgelehnt."
+          "q": "Darf mein Hund in Bergen mit ins Restaurant?",
+          "a": "Oft ja, mehr als in Südeuropa: bei Bergens Regen und Kälte lassen Cafés und lockere Lokale einen braven Hund häufig im Innenraum zu, nach Ermessen des Wirts. Bestätige es vorher, es ist die Entscheidung jedes Lokals."
         },
         {
-          "q": "Kann ich meinen Hund im Winter mit ins Restaurant nehmen?",
-          "a": "Viele Lokale erlauben das, besonders zu ruhigeren Zeiten (Mittag, später Abend). Die Winter in Bergen sind nass und kalt, fragen Sie höflich, die Einheimischen haben Verständnis."
+          "q": "Wo isst man in Bergen am einfachsten mit Hund?",
+          "a": "Rund um Bryggen und den Hafen sowie in den Cafés nahe Torgallmenningen, wo sich hundetolerante, lockere Lokale häufen. An trockenen Tagen sind die Außentische einfach; bei Regen such ein Café, das Hunde hineinlässt."
+        },
+        {
+          "q": "Benimmregeln fürs Essen mit Hund in Bergen?",
+          "a": "Halte den Hund angeleint und dicht an deinem Tisch abseits der Wege, bring eine Decke mit, damit er sich hinlegt, und Wasser. Norweger sind mit Hunden meist entspannt, doch ein ruhiger, sauberer Hund hält die Lokale einladend."
         }
       ],
       "faqsNl": [
         {
-          "q": "Mogen honden in restaurants in Bergen?",
-          "a": "Er is geen Noorse wet die honden verbiedt of toestaat, elk restaurant beslist zelf. Bergen is een van de huisdiertolerantste steden van het land; de meeste onafhankelijke cafés en pubs verwelkomen honden, zeker buiten."
+          "q": "Zijn de restaurants van Bergen hondvriendelijk?",
+          "a": "Veel cafés en informele restaurants verwelkomen een rustige, aangelijnde hond, en sommige laten hem binnen toe vanwege Bergens natte, koele klimaat, wat verder zuidelijk minder gebruikelijk is. Fine-dining zalen zijn de uitzondering. Vraag altijd bij het reserveren of aankomen."
         },
         {
-          "q": "Bieden cafés in Bergen waterbakjes aan?",
-          "a": "De meeste wel, zeker in de toeristische wijken Bryggen en Marken. Vraag naar \"vann til hunden\" (water voor de hond), dat wordt nooit geweigerd."
+          "q": "Mag mijn hond binnen in een restaurant in Bergen?",
+          "a": "Vaak wel, meer dan in Zuid-Europa: met Bergens regen en kou laten cafés en informele zaken een brave hond vaak binnen toe, naar keuze van de uitbater. Bevestig het eerst, het is een keuze van elke zaak."
         },
         {
-          "q": "Kan ik mijn hond 's winters mee het restaurant in nemen?",
-          "a": "Veel zaken staan dat toe, zeker op rustigere momenten (lunch, late avond). De winters in Bergen zijn nat en koud, vraag beleefd, de locals hebben er begrip voor."
+          "q": "Waar is het makkelijkst om met een hond te eten in Bergen?",
+          "a": "Rond Bryggen en de haven, en in de cafés bij Torgallmenningen, waar hondtolerante, informele zaken samenkomen. Op een droge dag zijn de terrassen makkelijk; op een natte dag zoek een café dat honden binnen toelaat."
+        },
+        {
+          "q": "Enige etiquette voor eten met een hond in Bergen?",
+          "a": "Houd de hond aangelijnd en bij je tafel buiten de looppaden, neem een matje mee zodat hij gaat liggen, en water. Noren zijn meestal ontspannen met honden, maar een rustige, schone hond houdt de zaken gastvrij."
         }
       ],
       "faqsIt": [
         {
-          "q": "I cani sono ammessi nei ristoranti di Bergen?",
-          "a": "Non esiste una legge norvegese che vieti o permetta i cani, ogni ristorante decide da sé. Bergen è una delle città più tolleranti del paese verso gli animali; la maggior parte dei caffè e pub indipendenti accoglie i cani, soprattutto all'aperto."
+          "q": "I ristoranti di Bergen accettano i cani?",
+          "a": "Molti caffè e ristoranti informali accolgono un cane tranquillo al guinzaglio, e alcuni lo ammettono all'interno dato il clima umido e fresco di Bergen, cosa meno comune più a sud. Le sale di alta cucina sono l'eccezione. Chiedi sempre al momento della prenotazione o all'arrivo."
         },
         {
-          "q": "I caffè di Bergen offrono ciotole d'acqua?",
-          "a": "La maggior parte sì, soprattutto nei quartieri turistici di Bryggen e Marken. Chiedi \"vann til hunden\" (acqua per il cane), non ti verrà mai rifiutata."
+          "q": "Il mio cane può entrare in un ristorante a Bergen?",
+          "a": "Spesso sì, più che nel Sud Europa: con la pioggia e il freddo di Bergen, i caffè e i locali informali ammettono spesso un cane educato all'interno, a discrezione del gestore. Conferma prima, è una scelta di ogni locale."
         },
         {
-          "q": "Posso portare il mio cane dentro al ristorante in inverno?",
-          "a": "Molti locali lo permettono, soprattutto nei momenti più tranquilli (pranzo, tarda serata). Gli inverni a Bergen sono umidi e freddi, chiedi gentilmente, i locali capiscono."
+          "q": "Dove è più facile mangiare con un cane a Bergen?",
+          "a": "Intorno a Bryggen e al porto, e nei caffè vicino a Torgallmenningen, dove si concentrano i locali informali che tollerano i cani. In una giornata asciutta i tavoli all'aperto sono facili; in una piovosa cerca un caffè che accetti i cani dentro."
+        },
+        {
+          "q": "Qualche galateo per mangiare con un cane a Bergen?",
+          "a": "Tieni il cane al guinzaglio e vicino al tavolo fuori dai passaggi, porta un tappetino perché si sistemi e dell'acqua. I norvegesi sono di solito rilassati con i cani, ma un cane tranquillo e pulito è ciò che mantiene i locali accoglienti."
         }
       ]
     },

@@ -3,7 +3,7 @@
   "name": "Burgos",
   "country": "Spain",
   "flag": "🇪🇸",
-  "lastUpdated": "2026-05-30",
+  "lastUpdated": "2026-11-21",
   "guides": {
     "restaurants": {
       "titleEn": "Pet-Friendly Restaurants in Burgos",
@@ -145,32 +145,56 @@
       ],
       "faqsEn": [
         {
-          "q": "Can I take my dog inside restaurants in Burgos?",
-          "a": "Indoor admission is the exception rather than the rule. Terraces are widely dog-friendly across the historic centre; confirm at the door before sitting inside."
+          "q": "Are Burgos restaurants dog-friendly?",
+          "a": "On outdoor terraces usually yes, as across Spain a calm leashed dog is welcome at an outdoor table, especially along the Paseo del Espolón and the old-town squares. Indoors is far less common. Confirm with the venue."
         },
         {
-          "q": "Where are the best dog-friendly terraces in Burgos?",
-          "a": "The Paseo del Espolón terrace row and the Plaza Mayor cafés are the classic options, with shaded outdoor seating and a steady pet-friendly clientele."
+          "q": "Where is best to eat with a dog in Burgos?",
+          "a": "The terraces along the Paseo del Espolón by the river and the bars around the cathedral and Plaza Mayor are the easiest places to find an outdoor table that suits a dog, and they put you among the city's best strolls."
+        },
+        {
+          "q": "Can my dog come inside a restaurant in Burgos?",
+          "a": "Usually not; Spanish restaurants generally keep dogs on the outdoor terrace for food-hygiene reasons. In cold Burgos winters, call ahead, as a few bars allow a small, calm dog inside."
+        },
+        {
+          "q": "Best time to dine with a dog in Burgos?",
+          "a": "Earlier is calmer and, in summer, cooler for paws on the stone. Burgos terraces fill late; an earlier table gives your dog more space and a quieter setting."
         }
       ],
       "faqsFr": [
         {
-          "q": "Puis-je rentrer en salle avec mon chien à Burgos?",
-          "a": "L'admission en salle reste l'exception. Les terrasses sont largement pet-friendly dans le centre historique; confirmez à la porte avant de vous installer à l'intérieur."
+          "q": "Les restaurants de Burgos acceptent-ils les chiens?",
+          "a": "En terrasse, le plus souvent oui: comme partout en Espagne, un chien calme en laisse est bienvenu en extérieur, surtout le long du Paseo del Espolón et sur les places de la vieille ville. En salle, c'est bien plus rare. Confirmez avec l'établissement."
         },
         {
-          "q": "Où trouver les meilleures terrasses pet-friendly à Burgos?",
-          "a": "Les terrasses du Paseo del Espolón et les cafés de la Plaza Mayor sont les options classiques, avec assise extérieure ombragée et clientèle pet-friendly régulière."
+          "q": "Où manger avec un chien à Burgos?",
+          "a": "Les terrasses du Paseo del Espolón au bord de la rivière et les bars autour de la cathédrale et de la Plaza Mayor sont les plus faciles pour une table en extérieur adaptée à un chien, au cœur des plus belles balades de la ville."
+        },
+        {
+          "q": "Mon chien peut-il entrer dans un restaurant à Burgos?",
+          "a": "En général non; les restaurants espagnols gardent les chiens en terrasse pour raisons d'hygiène. Par l'hiver froid de Burgos, appelez à l'avance: quelques bars acceptent un petit chien calme en salle."
+        },
+        {
+          "q": "Meilleur moment pour dîner avec un chien à Burgos?",
+          "a": "Plus tôt, c'est plus calme et, en été, plus frais pour les coussinets sur la pierre. Les terrasses de Burgos se remplissent tard; une table plus tôt offre plus d'espace et un cadre plus tranquille."
         }
       ],
       "faqsEs": [
         {
-          "q": "¿Puedo entrar con mi perro en los restaurantes de Burgos?",
-          "a": "La admisión en interior es la excepción. Las terrazas son ampliamente pet-friendly en el centro histórico; confirme en la puerta antes de sentarse dentro."
+          "q": "¿Los restaurantes de Burgos admiten perros?",
+          "a": "En las terrazas normalmente sí: como en toda España, un perro tranquilo con correa es bienvenido al aire libre, sobre todo en el Paseo del Espolón y en las plazas del casco antiguo. En el interior es mucho menos habitual. Confírmalo con el local."
         },
         {
-          "q": "¿Dónde están las mejores terrazas pet-friendly de Burgos?",
-          "a": "Las terrazas del Paseo del Espolón y los cafés de la Plaza Mayor son las opciones clásicas, con asientos exteriores con sombra y clientela pet-friendly habitual."
+          "q": "¿Dónde comer con perro en Burgos?",
+          "a": "Las terrazas del Paseo del Espolón junto al río y los bares alrededor de la catedral y la Plaza Mayor son lo más fácil para una mesa al aire libre que venga bien a un perro, y te sitúan en los mejores paseos de la ciudad."
+        },
+        {
+          "q": "¿Puede entrar mi perro en un restaurante de Burgos?",
+          "a": "Normalmente no; los restaurantes españoles suelen mantener a los perros en la terraza por higiene. En los fríos inviernos de Burgos, llama antes: algunos bares admiten un perro pequeño y tranquilo dentro."
+        },
+        {
+          "q": "¿Mejor hora para cenar con perro en Burgos?",
+          "a": "Pronto es más tranquilo y, en verano, más fresco para las almohadillas sobre la piedra. Las terrazas de Burgos se llenan tarde; una mesa más temprana da más espacio y un ambiente más calmado."
         }
       ],
       "titlePt": "Restaurantes Pet-Friendly em Burgos",
@@ -182,12 +206,20 @@
       ],
       "faqsPt": [
         {
-          "q": "Posso levar o meu cão para dentro dos restaurantes em Burgos?",
-          "a": "A admissão no interior é a exceção e não a regra. As esplanadas são amplamente acolhedoras de cães por todo o centro histórico; confirme à porta antes de se sentar lá dentro."
+          "q": "Os restaurantes de Burgos aceitam cães?",
+          "a": "Nas esplanadas normalmente sim: como em toda a Espanha, um cão calmo com trela é bem-vindo ao ar livre, sobretudo no Paseo del Espolón e nas praças do centro histórico. No interior é muito menos comum. Confirme com o espaço."
         },
         {
-          "q": "Onde ficam as melhores esplanadas que aceitam cães em Burgos?",
-          "a": "A fila de esplanadas do Paseo del Espolón e os cafés da Plaza Mayor são as opções clássicas, com lugares exteriores à sombra e uma clientela pet-friendly constante."
+          "q": "Onde comer com cão em Burgos?",
+          "a": "As esplanadas do Paseo del Espolón junto ao rio e os bares à volta da catedral e da Plaza Mayor são o mais fácil para uma mesa ao ar livre adequada a um cão, e colocam-no nos melhores passeios da cidade."
+        },
+        {
+          "q": "O meu cão pode entrar num restaurante em Burgos?",
+          "a": "Normalmente não; os restaurantes espanhóis costumam manter os cães na esplanada por higiene. Nos invernos frios de Burgos, ligue antes: alguns bares admitem um cão pequeno e calmo lá dentro."
+        },
+        {
+          "q": "Melhor hora para jantar com cão em Burgos?",
+          "a": "Cedo é mais tranquilo e, no verão, mais fresco para as patas na pedra. As esplanadas de Burgos enchem tarde; uma mesa mais cedo dá mais espaço e um ambiente mais calmo."
         }
       ],
       "titleDe": "Haustierfreundliche Restaurants in Burgos",
@@ -198,32 +230,56 @@
       "introIt": "Burgos ha una cultura delle terrazze castigliana rilassata in cui i cani sono ampiamente benvenuti nei tavoli esterni, soprattutto nel centro storico intorno alla Catedral e lungo il Paseo del Espolón. La città sta costruendo attivamente un'identità pet-friendly, e l'associazione locale Pet Friendly Burgos tiene una lista crescente di locali accoglienti. L'accesso all'interno è più l'eccezione che la regola, quindi pianifica con le terrazze e chiedi alla porta per i posti interni.",
       "faqsDe": [
         {
-          "q": "Kann ich meinen Hund in Restaurants in Burgos mit hineinnehmen?",
-          "a": "Der Zutritt im Innenbereich ist eher die Ausnahme als die Regel. Terrassen sind im gesamten historischen Zentrum weithin hundefreundlich; fragen Sie an der Tür nach, bevor Sie drinnen Platz nehmen."
+          "q": "Sind die Restaurants von Burgos hundefreundlich?",
+          "a": "Auf Außenterrassen meist ja: wie überall in Spanien ist ein ruhiger angeleinter Hund im Freien willkommen, vor allem am Paseo del Espolón und auf den Plätzen der Altstadt. Im Innenraum deutlich seltener. Bestätige es beim Lokal."
         },
         {
-          "q": "Wo sind die besten haustierfreundlichen Terrassen in Burgos?",
-          "a": "Die Terrassenreihe am Paseo del Espolón und die Cafés an der Plaza Mayor sind die klassischen Optionen, mit schattigen Außenplätzen und einer beständig haustierfreundlichen Kundschaft."
+          "q": "Wo isst man in Burgos am besten mit Hund?",
+          "a": "Die Terrassen am Paseo del Espolón am Fluss und die Bars rund um die Kathedrale und die Plaza Mayor sind am einfachsten für einen Außentisch mit Hund und setzen dich mitten in die schönsten Spaziergänge der Stadt."
+        },
+        {
+          "q": "Darf mein Hund in Burgos mit ins Restaurant?",
+          "a": "Meist nicht; spanische Restaurants halten Hunde aus Hygienegründen auf der Terrasse. In den kalten Wintern von Burgos ruf vorher an: einige Bars lassen einen kleinen, ruhigen Hund hinein."
+        },
+        {
+          "q": "Beste Zeit zum Essen mit Hund in Burgos?",
+          "a": "Früher ist ruhiger und im Sommer kühler für die Pfoten auf dem Stein. Die Terrassen von Burgos füllen sich spät; ein früherer Tisch gibt mehr Platz und eine ruhigere Umgebung."
         }
       ],
       "faqsNl": [
         {
-          "q": "Mag ik mijn hond meenemen naar binnen in restaurants in Burgos?",
-          "a": "Toegang binnen is eerder uitzondering dan regel. Terrassen zijn in het hele historische centrum breed hondvriendelijk; vraag bij de deur voordat je binnen plaatsneemt."
+          "q": "Zijn de restaurants van Burgos hondvriendelijk?",
+          "a": "Op buitenterrassen meestal wel: zoals overal in Spanje is een rustige aangelijnde hond buiten welkom, vooral aan de Paseo del Espolón en op de pleinen van de oude stad. Binnen veel minder gebruikelijk. Bevestig het bij de zaak."
         },
         {
-          "q": "Waar zijn de beste huisdiervriendelijke terrassen in Burgos?",
-          "a": "De rij terrassen aan de Paseo del Espolón en de cafés aan de Plaza Mayor zijn de klassieke opties, met schaduwrijke buitenplekken en een van oudsher huisdiervriendelijke klantenkring."
+          "q": "Waar kun je het best met een hond eten in Burgos?",
+          "a": "De terrassen aan de Paseo del Espolón bij de rivier en de bars rond de kathedraal en de Plaza Mayor zijn het makkelijkst voor een buitentafel met hond, en zetten je midden in de mooiste wandelingen van de stad."
+        },
+        {
+          "q": "Mag mijn hond binnen in een restaurant in Burgos?",
+          "a": "Meestal niet; Spaanse restaurants houden honden om hygiëne buiten op het terras. In de koude winters van Burgos bel vooraf: enkele bars laten een kleine, rustige hond binnen."
+        },
+        {
+          "q": "Beste tijd om met een hond te eten in Burgos?",
+          "a": "Vroeger is rustiger en in de zomer koeler voor de pootjes op de steen. De terrassen van Burgos lopen laat vol; een vroegere tafel geeft meer ruimte en een rustiger sfeer."
         }
       ],
       "faqsIt": [
         {
-          "q": "Posso portare il mio cane all'interno dei ristoranti a Burgos?",
-          "a": "L'accesso all'interno è più l'eccezione che la regola. Le terrazze in tutto il centro storico sono ampiamente pet-friendly; chiedi alla porta prima di sederti dentro."
+          "q": "I ristoranti di Burgos accettano i cani?",
+          "a": "In terrazza di solito sì: come in tutta la Spagna, un cane tranquillo al guinzaglio è benvenuto all'aperto, soprattutto lungo il Paseo del Espolón e nelle piazze del centro storico. All'interno molto meno comune. Conferma con il locale."
         },
         {
-          "q": "Quali sono le migliori terrazze pet-friendly a Burgos?",
-          "a": "La fila di terrazze sul Paseo del Espolón e i caffè della Plaza Mayor sono le opzioni classiche, con posti esterni ombreggiati e una clientela storicamente pet-friendly."
+          "q": "Dove mangiare con un cane a Burgos?",
+          "a": "Le terrazze del Paseo del Espolón lungo il fiume e i bar attorno alla cattedrale e alla Plaza Mayor sono i più facili per un tavolo all'aperto con un cane, e ti mettono tra le passeggiate più belle della città."
+        },
+        {
+          "q": "Il mio cane può entrare in un ristorante a Burgos?",
+          "a": "Di solito no; i ristoranti spagnoli tengono i cani in terrazza per igiene. Nei freddi inverni di Burgos telefona prima: alcuni bar ammettono un cane piccolo e tranquillo dentro."
+        },
+        {
+          "q": "Momento migliore per cenare con un cane a Burgos?",
+          "a": "Prima è più tranquillo e, d'estate, più fresco per le zampe sulla pietra. Le terrazze di Burgos si riempiono tardi; un tavolo più presto dà più spazio e un ambiente più calmo."
         }
       ]
     },

@@ -8,6 +8,7 @@ import destinationsData from '@/data/destinations.json'
 import { getLocalizedCountryName } from '@/lib/countries'
 import { getLocalizedCityName } from '@/lib/cityNames'
 import { INSURANCE_SLUGS, isInsuranceSlug, insuranceHref, INSURANCE_LABEL } from '@/lib/insuranceSlugs'
+import { PROFESSIONALS_SLUGS, isProfessionalsSlug } from '@/lib/professionalsSlugs'
 import PawLogo from '@/components/ui/PawLogo'
 import { buttonClasses } from '@/components/ui/Button'
 
@@ -66,6 +67,10 @@ export default function Header({ locale, dict }: HeaderProps) {
     // across instead of producing a 404 (e.g. /fr/assurance-animaux -> /en/pet-insurance).
     if (segments[2] && isInsuranceSlug(segments[2])) {
       segments[2] = INSURANCE_SLUGS[newLocale]
+    }
+    // The professionals page also uses a localized slug per language.
+    if (segments[2] && isProfessionalsSlug(segments[2])) {
+      segments[2] = PROFESSIONALS_SLUGS[newLocale]
     }
     return segments.join('') === '' ? `/${newLocale}` : segments.join('/')
   }

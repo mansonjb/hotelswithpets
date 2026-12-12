@@ -4,6 +4,7 @@ import destinations from '@/data/destinations.json'
 import categories from '@/data/categories.json'
 import hotels from '@/data/hotels.json'
 import { getAllCountries } from '@/lib/countries'
+import { PROFESSIONALS_SLUGS } from '@/lib/professionalsSlugs'
 
 export const SITEMAP_LOCALES = ['en', 'fr', 'es', 'pt', 'de', 'nl', 'it'] as const
 export type SitemapLocale = (typeof SITEMAP_LOCALES)[number]
@@ -48,6 +49,9 @@ export function sitemapEntriesForLocale(locale: SitemapLocale): SitemapEntry[] {
 
   // About page
   entries.push({ url: `${BASE_URL}/${locale}/about`, lastModified: BUILD_DATE, changeFrequency: 'monthly', priority: 0.5 })
+
+  // Professionals page (localized slug per locale)
+  entries.push({ url: `${BASE_URL}/${locale}/${PROFESSIONALS_SLUGS[locale as keyof typeof PROFESSIONALS_SLUGS]}`, lastModified: BUILD_DATE, changeFrequency: 'monthly', priority: 0.5 })
 
   // FR-only affiliate/accessory pages
   if (locale === 'fr') {

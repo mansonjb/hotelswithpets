@@ -3,6 +3,7 @@ import type { Locale } from '@/app/[locale]/dictionaries'
 import { getLocalizedCountryName } from '@/lib/countries'
 import { getLocalizedCityName } from '@/lib/cityNames'
 import { insuranceHref, INSURANCE_LABEL } from '@/lib/insuranceSlugs'
+import { professionalsHref, PROFESSIONALS_LABEL } from '@/lib/professionalsSlugs'
 import PawLogo from '@/components/ui/PawLogo'
 
 interface FooterProps {
@@ -78,6 +79,7 @@ export default function Footer({ locale, dict }: FooterProps) {
             <h3 className="eyebrow text-lime mb-4">{footer.company}</h3>
             <ul className="space-y-2 text-sm">
               <li><Link href={`/${locale}/about`} className="hover:text-lime transition-colors">{footer.about}</Link></li>
+              <li><Link href={professionalsHref(locale)} className="hover:text-lime transition-colors">{PROFESSIONALS_LABEL[locale] ?? PROFESSIONALS_LABEL.en}</Link></li>
               <li><Link href={`/${locale}/affiliate-disclosure`} className="hover:text-lime transition-colors">{footer.disclosure}</Link></li>
               <li><Link href={`/${locale}/privacy`} className="hover:text-lime transition-colors">{footer.privacy ?? 'Privacy Policy'}</Link></li>
               <li><Link href={`/${locale}/contact`} className="hover:text-lime transition-colors">{locale === 'fr' ? 'Contact' : locale === 'es' ? 'Contacto' : locale === 'pt' ? 'Contacto' : locale === 'nl' ? 'Contact' : locale === 'de' ? 'Kontakt' : locale === 'it' ? 'Contatti' : 'Contact'}</Link></li>

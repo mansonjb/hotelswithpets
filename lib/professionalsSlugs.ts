@@ -67,11 +67,12 @@ export function professionalsLanguages(): Record<string, string> {
  *   pt -> https://tooolly.com/pt/melhores/<slug-pt>
  */
 export const TOOOLLY_URLS: Partial<Record<Locale, string>> = {
-  // fr: 'https://tooolly.com/fr/meilleurs/<slug-fr>',
-  // en: 'https://tooolly.com/best/<slug-en>',
-  // de: 'https://tooolly.com/de/beste/<slug-de>',
-  // es: 'https://tooolly.com/es/mejores/<slug-es>',
-  // pt: 'https://tooolly.com/pt/melhores/<slug-pt>',
+  en: 'https://tooolly.com/best/veterinary-practice-software',
+  fr: 'https://tooolly.com/fr/meilleurs/logiciel-veterinaire',
+  de: 'https://tooolly.com/de/beste/tierarztsoftware',
+  es: 'https://tooolly.com/es/mejores/software-veterinario',
+  pt: 'https://tooolly.com/pt/melhores/software-veterinario',
+  // it and nl have no Tooolly equivalent: tooollyUrl() falls back to the EN guide.
 }
 
 /** Resolved Tooolly URL for a locale, with EN fallback, or null when not live. */

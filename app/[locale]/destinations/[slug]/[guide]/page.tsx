@@ -816,14 +816,14 @@ export default async function GuideDetailPage({
     : []
 
   const guideLabels: Record<GuideSlug, Record<string, string>> = {
-    restaurants: { en: 'Restaurants', fr: 'Restaurants', es: 'Restaurantes', de: 'Restaurants' },
-    parks:       { en: 'Parks & Walks', fr: 'Parcs & Balades', es: 'Parques y Paseos', de: 'Parks & Spaziergänge' },
-    transport:   { en: 'Transport', fr: 'Transport', es: 'Transporte', de: 'Nahverkehr' },
-    beaches:     { en: 'Beaches', fr: 'Plages', es: 'Playas', de: 'Strände' },
-    vets:        { en: 'Vets', fr: 'Vétérinaires', es: 'Veterinarios', de: 'Tierärzte' },
-    tips:        { en: 'Local Tips', fr: 'Conseils locaux', es: 'Consejos locales', de: 'Lokale Tipps' },
-    attractions: { en: 'Attractions', fr: 'À visiter', es: 'Qué ver', de: 'Sehenswürdigkeiten' },
-    petsitting:  { en: 'Pet Sitting', fr: 'Garde animaux', es: 'Cuidado de mascotas', de: 'Haustierbetreuung' },
+    restaurants: { en: 'Restaurants', fr: 'Restaurants', es: 'Restaurantes', pt: 'Restaurantes', de: 'Restaurants', nl: 'Restaurants', it: 'Ristoranti' },
+    parks:       { en: 'Parks & Walks', fr: 'Parcs & Balades', es: 'Parques y Paseos', pt: 'Parques e Passeios', de: 'Parks & Spaziergänge', nl: 'Parken & Wandelingen', it: 'Parchi e Passeggiate' },
+    transport:   { en: 'Transport', fr: 'Transport', es: 'Transporte', pt: 'Transportes', de: 'Nahverkehr', nl: 'Vervoer', it: 'Trasporti' },
+    beaches:     { en: 'Beaches', fr: 'Plages', es: 'Playas', pt: 'Praias', de: 'Strände', nl: 'Stranden', it: 'Spiagge' },
+    vets:        { en: 'Vets', fr: 'Vétérinaires', es: 'Veterinarios', pt: 'Veterinários', de: 'Tierärzte', nl: 'Dierenartsen', it: 'Veterinari' },
+    tips:        { en: 'Local Tips', fr: 'Conseils locaux', es: 'Consejos locales', pt: 'Dicas locais', de: 'Lokale Tipps', nl: 'Lokale tips', it: 'Consigli locali' },
+    attractions: { en: 'Attractions', fr: 'À visiter', es: 'Qué ver', pt: 'O que visitar', de: 'Sehenswürdigkeiten', nl: 'Bezienswaardigheden', it: 'Da visitare' },
+    petsitting:  { en: 'Pet Sitting', fr: 'Garde animaux', es: 'Cuidado de mascotas', pt: 'Pet sitting', de: 'Haustierbetreuung', nl: 'Oppas voor huisdieren', it: 'Pet sitting' },
   }
 
   // Schema

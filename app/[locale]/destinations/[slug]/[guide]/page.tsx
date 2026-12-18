@@ -141,6 +141,10 @@ interface GuideData {
   introNl?: string
   introIt?: string
   places?: GuidePlace[]
+  // Per-section freshness stamp (ISO date) + the sources every fact was checked against.
+  // Set by the editorial rework; when absent the city-level lastUpdated is used.
+  verifiedAt?: string
+  sources?: Array<{ label: string; url: string }>
   rules?: Array<{ mode: string; modeFr?: string; modeEs?: string; modePt?: string; modeDe?: string; policy: string; policyFr?: string; policyEs?: string; policyPt?: string; policyDe?: string; tip: string; tipFr?: string; tipEs?: string; tipPt?: string; tipDe?: string }>
   sections?: GuideSection[]
   tipsEn?: string[]
@@ -163,11 +167,15 @@ interface GuideData {
     euPetsEs?: string
     euPetsPt?: string
     euPetsDe?: string
+    euPetsNl?: string
+    euPetsIt?: string
     nonEuPets: string
     nonEuPetsFr?: string
     nonEuPetsEs?: string
     nonEuPetsPt?: string
     nonEuPetsDe?: string
+    nonEuPetsNl?: string
+    nonEuPetsIt?: string
     emergencyContacts?: string[]
   }
 }
@@ -503,6 +511,10 @@ function uiLabels(locale: string) {
     hotelsTitle: (city: string) => `Pet-Friendly Hotels in ${city}`,
     hotelsSubtitle: 'Our top-rated pet-friendly hotels, handpicked and verified.',
     entryTitle: 'Pet Entry Requirements',
+    verifiedOn: 'Verified',
+    sourcesTitle: 'Verified sources',
+    sourcesNote: 'Every rule, date, price and phone number on this page was checked against the sources below by our editor.',
+    methodology: 'How we verify →',
   }
   if (locale === 'fr') return {
     ...en,
@@ -533,6 +545,10 @@ function uiLabels(locale: string) {
     hotelsTitle: (city: string) => `Hôtels pet-friendly à ${city}`,
     hotelsSubtitle: 'Les meilleurs hôtels acceptant les animaux, sélectionnés et vérifiés.',
     entryTitle: 'Conditions d\'entrée pour les animaux',
+    verifiedOn: 'Vérifié le',
+    sourcesTitle: 'Sources vérifiées',
+    sourcesNote: 'Chaque règle, date, prix et numéro de téléphone de cette page a été contrôlé par notre rédaction sur les sources ci-dessous.',
+    methodology: 'Notre méthode de vérification →',
   }
   if (locale === 'es') return {
     ...en,
@@ -563,6 +579,44 @@ function uiLabels(locale: string) {
     hotelsTitle: (city: string) => `Hoteles con mascotas en ${city}`,
     hotelsSubtitle: 'Los mejores hoteles que admiten mascotas, seleccionados y verificados.',
     entryTitle: 'Requisitos de entrada para mascotas',
+    verifiedOn: 'Verificado el',
+    sourcesTitle: 'Fuentes verificadas',
+    sourcesNote: 'Cada norma, fecha, precio y número de teléfono de esta página ha sido comprobado por nuestra redacción en las fuentes siguientes.',
+    methodology: 'Cómo verificamos →',
+  }
+  if (locale === 'pt') return {
+    ...en,
+    updated: 'Atualizado em',
+    cityOverview: '← Visão geral da cidade',
+    offLeash: 'Sem trela ✓',
+    enSpoken: 'Fala-se inglês',
+    offLeashZone: 'Zona sem trela:',
+    rules: 'Regras:',
+    viewOnMaps: 'Ver no Google Maps →',
+    visitWebsite: 'Site oficial →',
+    nearbyHotels: 'Hotéis que aceitam animais nas proximidades →',
+    modeHeader: 'Meio',
+    policyHeader: 'Condições',
+    tipHeader: 'Dica',
+    euPets: 'Animais da UE:',
+    nonEuPets: 'Animais de fora da UE:',
+    emergencyContacts: 'Contactos de emergência:',
+    perNight: '/noite',
+    admissionFee: 'Entrada:',
+    dogPolicy: 'Política para cães:',
+    serviceType: 'Serviço:',
+    seeAllHotels: 'Ver todos os hotéis →',
+    compareBooking: 'Comparar no Booking.com →',
+    moreGuides: (city: string) => `Mais guias para ${city}`,
+    quickTips: '💡 Dicas práticas',
+    faqTitle: 'Perguntas frequentes',
+    hotelsTitle: (city: string) => `Hotéis que aceitam animais em ${city}`,
+    hotelsSubtitle: 'Os nossos hotéis que aceitam animais mais bem avaliados, escolhidos a dedo e verificados.',
+    entryTitle: 'Requisitos de entrada para animais',
+    verifiedOn: 'Verificado em',
+    sourcesTitle: 'Fontes verificadas',
+    sourcesNote: 'Cada regra, data, preço e número de telefone desta página foi confirmado pela nossa redação nas fontes abaixo.',
+    methodology: 'Como verificamos →',
   }
   if (locale === 'de') return {
     ...en,
@@ -593,6 +647,10 @@ function uiLabels(locale: string) {
     hotelsTitle: (city: string) => `Haustierfreundliche Hotels in ${city}`,
     hotelsSubtitle: 'Unsere bestbewerteten haustierfreundlichen Hotels, handverlesen und geprüft.',
     entryTitle: 'Einreisebestimmungen für Haustiere',
+    verifiedOn: 'Geprüft am',
+    sourcesTitle: 'Geprüfte Quellen',
+    sourcesNote: 'Jede Regel, jedes Datum, jeder Preis und jede Telefonnummer auf dieser Seite wurde von unserer Redaktion anhand der folgenden Quellen geprüft.',
+    methodology: 'So prüfen wir →',
   }
   if (locale === 'nl') return {
     ...en,
@@ -623,6 +681,10 @@ function uiLabels(locale: string) {
     hotelsTitle: (city: string) => `Hondvriendelijke hotels in ${city}`,
     hotelsSubtitle: 'Onze best beoordeelde hondvriendelijke hotels, handmatig geselecteerd en gecontroleerd.',
     entryTitle: 'Inreisvoorwaarden voor huisdieren',
+    verifiedOn: 'Gecontroleerd op',
+    sourcesTitle: 'Gecontroleerde bronnen',
+    sourcesNote: 'Elke regel, datum, prijs en elk telefoonnummer op deze pagina is door onze redactie gecontroleerd aan de hand van onderstaande bronnen.',
+    methodology: 'Zo controleren we →',
   }
   if (locale === 'it') return {
     ...en,
@@ -653,6 +715,10 @@ function uiLabels(locale: string) {
     hotelsTitle: (city: string) => `Hotel pet-friendly a ${city}`,
     hotelsSubtitle: 'I nostri hotel pet-friendly meglio valutati, selezionati a mano e verificati.',
     entryTitle: 'Requisiti di ingresso per animali',
+    verifiedOn: 'Verificato il',
+    sourcesTitle: 'Fonti verificate',
+    sourcesNote: 'Ogni regola, data, prezzo e numero di telefono di questa pagina è stato controllato dalla nostra redazione sulle fonti qui sotto.',
+    methodology: 'Come verifichiamo →',
   }
   return en
 }
@@ -772,13 +838,17 @@ export default async function GuideDetailPage({
     ],
   }
 
+  // A reworked section carries its own verification date; others fall back to the city stamp.
+  const sectionDate = guideData.verifiedAt ?? cityGuide.lastUpdated
+  const sectionSources = Array.isArray(guideData.sources) ? guideData.sources.filter(src => src && src.label && src.url) : []
+
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: title,
     description: intro.slice(0, 155),
     datePublished: cityGuide.lastUpdated,
-    dateModified: cityGuide.lastUpdated,
+    dateModified: sectionDate,
     image: imageUrl(`/images/destinations/${slug}.jpg`),
     author: { '@type': 'Person', name: 'Jean-Baptiste Manson', url: `${SITE_URL}/${locale}/about`, jobTitle: 'Founder & Editor' },
     publisher: { '@type': 'Organization', name: 'HotelsWithPets.com', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png`, width: 192, height: 192 } },
@@ -798,7 +868,7 @@ export default async function GuideDetailPage({
   const allezHref = buildAllezDestLink(dest.name, dest.country, `guide-${guide}`, 3)
 
   // Format date locale-aware
-  const formattedDate = new Date(cityGuide.lastUpdated).toLocaleDateString(
+  const formattedDate = new Date(sectionDate).toLocaleDateString(
     locale === 'fr' ? 'fr-FR' : locale === 'es' ? 'es-ES' : locale === 'pt' ? 'pt-PT' : locale === 'de' ? 'de-DE' : locale === 'nl' ? 'nl-NL' : locale === 'it' ? 'it-IT' : 'en-GB',
     { day: 'numeric', month: 'long', year: 'numeric' }
   )
@@ -831,7 +901,7 @@ export default async function GuideDetailPage({
                 <span>{dest.flag}</span>
                 <span>{dest.name}, {dest.country}</span>
                 <span>·</span>
-                <span>{ui.updated} {formattedDate}</span>
+                <span>{guideData.verifiedAt ? ui.verifiedOn : ui.updated} {formattedDate}</span>
               </div>
             </div>
           </div>
@@ -1060,7 +1130,7 @@ export default async function GuideDetailPage({
                 const seasonText = getPlaceField(place, 'season', locale)
 
                 const localizedName = localizePlaceName(place, locale)
-                // Tip cards are concept entries (Currency & cost, Best season…), not real
+                // Tip cards are concept entries (Currency & cost, Best season, etc.), not real
                 // places - Google Places returns irrelevant brand logos for these queries
                 // (e.g. a Ria money-transfer logo for "Currency & cost"). Skip the photo
                 // header on the tips guide entirely.
@@ -1337,11 +1407,11 @@ export default async function GuideDetailPage({
             <div className="space-y-3 text-sm text-slate">
               <div>
                 <strong>{ui.euPets}</strong>{' '}
-                {loc(guideData.entryRequirements.euPets, guideData.entryRequirements.euPetsFr, guideData.entryRequirements.euPetsEs, locale, undefined, guideData.entryRequirements.euPetsDe)}
+                {loc(guideData.entryRequirements.euPets, guideData.entryRequirements.euPetsFr, guideData.entryRequirements.euPetsEs, locale, guideData.entryRequirements.euPetsPt, guideData.entryRequirements.euPetsDe, guideData.entryRequirements.euPetsNl, guideData.entryRequirements.euPetsIt)}
               </div>
               <div>
                 <strong>{ui.nonEuPets}</strong>{' '}
-                {loc(guideData.entryRequirements.nonEuPets, guideData.entryRequirements.nonEuPetsFr, guideData.entryRequirements.nonEuPetsEs, locale, undefined, guideData.entryRequirements.nonEuPetsDe)}
+                {loc(guideData.entryRequirements.nonEuPets, guideData.entryRequirements.nonEuPetsFr, guideData.entryRequirements.nonEuPetsEs, locale, guideData.entryRequirements.nonEuPetsPt, guideData.entryRequirements.nonEuPetsDe, guideData.entryRequirements.nonEuPetsNl, guideData.entryRequirements.nonEuPetsIt)}
               </div>
               {Array.isArray(guideData.entryRequirements.emergencyContacts) && (
                 <div>
@@ -1427,6 +1497,25 @@ export default async function GuideDetailPage({
                 </details>
               ))}
             </div>
+          </section>
+        )}
+
+        {/* ── Verified sources (E-E-A-T): only on sections that went through the editorial rework ── */}
+        {sectionSources.length > 0 && (
+          <section className="mb-12 border-t-[1.6px] border-ink pt-6">
+            <h2 className="text-xl font-bold text-ink mb-2">{ui.sourcesTitle}</h2>
+            <p className="text-sm text-slate mb-4 leading-relaxed">
+              {ui.sourcesNote} {ui.verifiedOn} {formattedDate}.{' '}
+              <Link href={`/${locale}/about`} className="font-semibold text-ink underline underline-offset-2">{ui.methodology}</Link>
+            </p>
+            <ul className="space-y-1.5 text-sm">
+              {sectionSources.map((src, i) => (
+                <li key={i} className="flex items-start gap-2">
+                  <span className="text-slate flex-shrink-0">{i + 1}.</span>
+                  <a href={src.url} target="_blank" rel="noopener noreferrer nofollow" className="text-ink underline underline-offset-2 break-words">{src.label}</a>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
 

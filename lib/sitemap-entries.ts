@@ -50,6 +50,11 @@ export function sitemapEntriesForLocale(locale: SitemapLocale): SitemapEntry[] {
   // About page
   entries.push({ url: `${BASE_URL}/${locale}/about`, lastModified: BUILD_DATE, changeFrequency: 'monthly', priority: 0.5 })
 
+  // Owner listing: Apartamento La Fortaleza, San Vicente de la Barquera (ES only for now)
+  if (locale === 'es') {
+    entries.push({ url: `${BASE_URL}/es/stays/apartamento-la-fortaleza`, lastModified: BUILD_DATE, changeFrequency: 'monthly', priority: 0.6 })
+  }
+
   // Professionals page (localized slug per locale)
   entries.push({ url: `${BASE_URL}/${locale}/${PROFESSIONALS_SLUGS[locale as keyof typeof PROFESSIONALS_SLUGS]}`, lastModified: BUILD_DATE, changeFrequency: 'monthly', priority: 0.5 })
 

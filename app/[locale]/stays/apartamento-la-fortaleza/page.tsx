@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { hasLocale } from '@/app/[locale]/dictionaries'
@@ -212,25 +213,23 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             </div>
           </div>
 
-          {/* Gallery (owner photos pending) */}
-          <div className="grid grid-cols-2 md:grid-cols-[2fr_1fr_1fr] gap-3 mt-7">
-            {[
-              { label: 'Fotos facilitadas por el titular (por confirmar)', tall: true },
-              { label: 'Salón' },
-              { label: 'Terraza' },
-              { label: 'Dormitorio' },
-              { label: 'Entorno' },
-            ].map((g, i) => (
-              <div
-                key={i}
-                className={`border-[1.6px] border-ink rounded-2xl flex items-center justify-center text-slate font-mono text-[11px] uppercase tracking-[0.08em] text-center p-2.5 min-h-[150px] ${
-                  g.tall ? 'md:row-span-2 md:min-h-[312px]' : ''
-                }`}
-                style={{ background: HATCH }}
-              >
-                {g.label}
-              </div>
-            ))}
+          {/* Gallery: owner photo received (salón), more to come */}
+          <div className="grid md:grid-cols-2 gap-3 mt-7 items-stretch">
+            <div className="relative border-[1.6px] border-ink rounded-2xl overflow-hidden bg-white shadow-hard-sm min-h-[320px]">
+              <Image
+                src="/images/stays/la-fortaleza-salon.jpg"
+                alt="Salón del Apartamento La Fortaleza con piano y zona de comedor"
+                fill
+                sizes="(max-width: 820px) 100vw, 520px"
+                className="object-cover"
+              />
+            </div>
+            <div
+              className="border-[1.6px] border-ink rounded-2xl flex items-center justify-center text-slate font-mono text-[11px] uppercase tracking-[0.08em] text-center p-2.5 min-h-[320px]"
+              style={{ background: HATCH }}
+            >
+              Más fotos próximamente
+            </div>
           </div>
         </header>
 

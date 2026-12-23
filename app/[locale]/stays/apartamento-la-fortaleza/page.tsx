@@ -110,9 +110,6 @@ const Arrow = ({ stroke = '#fff' }: { stroke?: string }) => (
   </svg>
 )
 
-const HATCH =
-  'repeating-linear-gradient(45deg,#f1efe8,#f1efe8 12px,#ece9e0 12px,#ece9e0 24px)'
-
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
   if (!hasLocale(locale)) notFound()
@@ -213,22 +210,25 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             </div>
           </div>
 
-          {/* Gallery: owner photo received (salón), more to come */}
+          {/* Gallery: owner photos (salón) */}
           <div className="grid md:grid-cols-2 gap-3 mt-7 items-stretch">
             <div className="relative border-[1.6px] border-ink rounded-2xl overflow-hidden bg-white shadow-hard-sm min-h-[320px]">
               <Image
-                src="/images/stays/la-fortaleza-salon.jpg"
-                alt="Salón del Apartamento La Fortaleza con piano y zona de comedor"
+                src="/images/stays/la-fortaleza-salon-2.jpg"
+                alt="Salón y comedor del Apartamento La Fortaleza"
                 fill
                 sizes="(max-width: 820px) 100vw, 520px"
                 className="object-cover"
               />
             </div>
-            <div
-              className="border-[1.6px] border-ink rounded-2xl flex items-center justify-center text-slate font-mono text-[11px] uppercase tracking-[0.08em] text-center p-2.5 min-h-[320px]"
-              style={{ background: HATCH }}
-            >
-              Más fotos próximamente
+            <div className="relative border-[1.6px] border-ink rounded-2xl overflow-hidden bg-white shadow-hard-sm min-h-[320px]">
+              <Image
+                src="/images/stays/la-fortaleza-salon.jpg"
+                alt="Salón del Apartamento La Fortaleza con piano"
+                fill
+                sizes="(max-width: 820px) 100vw, 520px"
+                className="object-cover"
+              />
             </div>
           </div>
         </header>
